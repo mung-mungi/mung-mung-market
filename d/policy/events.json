@@ -1203,38 +1203,6 @@
   "media": "이란인터내셔널"
  },
  {
-  "month": "2026-11",
-  "status": "발생",
-  "tier": "small",
-  "has_detail": false,
-  "nasdaq_pct": null,
-  "id": "e101",
-  "date": "2026-11-01",
-  "category": "AI·전력 정책",
-  "thread": "AI 규제",
-  "title": "오픈AI, 선거 직후 \"AI 속도 제한\" 공세 — 데이터센터는 \"AI 컴퓨트 캠퍼스\"로",
-  "summary": "악시오스에 따르면 오픈AI는 중간선거 직후 정책·홍보 공세를 시작합니다. 가장 강력한 AI 시스템에 의무 안전장치, 즉 \"속도 제한\"을 두자는 구상을 내놓습니다. 데이터센터를 \"AI 컴퓨트 캠퍼스\"로 부르고, 주민이 사업 방식과 혜택에 의견을 내는 주 법안도 제안합니다. 데이터센터 반발이 초당적으로 커지자 업계가 규제 논의를 먼저 잡으려는 움직임입니다.",
-  "mkt_note": "주말 — 장 없음",
-  "source_url": "https://implicator.ai/openai-plans-post-midterms-policy-pr-blitz-pushing-mandatory",
-  "media": "임플리케이터(악시오스 인용)"
- },
- {
-  "id": "e105",
-  "date": "2026-11-01",
-  "month": "2026-11",
-  "category": "이란 전쟁·유가",
-  "title": "트럼프 유세서 \"언젠가 이란에 망치를\" — 참모 책임론 보도도",
-  "summary": "트럼프는 아이오와 유세에서 이란과 끝내지 않은 이유는 인명을 구하고 싶어서라며 \"언젠가는 망치를 내려야 한다\"고 말했습니다. 시점은 밝히지 않았습니다. 애틀랜틱은 트럼프가 선거 전에 전쟁을 끝내지 못한 책임을 물을 참모를 찾고 있다고 보도했고, 백악관은 헤그세스와 케인에 대한 신뢰를 강조했습니다. 외교에 시간을 주겠다는 보도와 달리 공습 카드는 그대로라는 뜻입니다.",
-  "nasdaq_pct": null,
-  "mkt_note": "주말 — 장 없음",
-  "status": "발생",
-  "source_url": "https://gulfnews.com/world/americas/middle-east-conflict-trump-threatens-iran-with-military-action-as-tehran-warns-new-war-could-last-longer-1.500732180",
-  "media": "걸프뉴스",
-  "tier": "small",
-  "thread": "미국 공습 옵션",
-  "has_detail": false
- },
- {
   "id": "e48",
   "date": "2026-11-01",
   "month": "2026-11",
@@ -1344,6 +1312,38 @@
   "media": "뉴스퀵",
   "tier": "small",
   "thread": "후티-사우디 전선",
+  "has_detail": false
+ },
+ {
+  "month": "2026-11",
+  "status": "발생",
+  "tier": "small",
+  "has_detail": false,
+  "nasdaq_pct": null,
+  "id": "e101",
+  "date": "2026-11-01",
+  "category": "AI·전력 정책",
+  "thread": "AI 규제",
+  "title": "오픈AI, 선거 직후 \"AI 속도 제한\" 공세 — 데이터센터는 \"AI 컴퓨트 캠퍼스\"로",
+  "summary": "악시오스에 따르면 오픈AI는 중간선거 직후 정책·홍보 공세를 시작합니다. 가장 강력한 AI 시스템에 의무 안전장치, 즉 \"속도 제한\"을 두자는 구상을 내놓습니다. 데이터센터를 \"AI 컴퓨트 캠퍼스\"로 부르고, 주민이 사업 방식과 혜택에 의견을 내는 주 법안도 제안합니다. 데이터센터 반발이 초당적으로 커지자 업계가 규제 논의를 먼저 잡으려는 움직임입니다.",
+  "mkt_note": "주말 — 장 없음",
+  "source_url": "https://implicator.ai/openai-plans-post-midterms-policy-pr-blitz-pushing-mandatory",
+  "media": "임플리케이터(악시오스 인용)"
+ },
+ {
+  "id": "e105",
+  "date": "2026-11-01",
+  "month": "2026-11",
+  "category": "이란 전쟁·유가",
+  "title": "트럼프 유세서 \"언젠가 이란에 망치를\" — 참모 책임론 보도도",
+  "summary": "트럼프는 아이오와 유세에서 이란과 끝내지 않은 이유는 인명을 구하고 싶어서라며 \"언젠가는 망치를 내려야 한다\"고 말했습니다. 시점은 밝히지 않았습니다. 애틀랜틱은 트럼프가 선거 전에 전쟁을 끝내지 못한 책임을 물을 참모를 찾고 있다고 보도했고, 백악관은 헤그세스와 케인에 대한 신뢰를 강조했습니다. 외교에 시간을 주겠다는 보도와 달리 공습 카드는 그대로라는 뜻입니다.",
+  "nasdaq_pct": null,
+  "mkt_note": "주말 — 장 없음",
+  "status": "발생",
+  "source_url": "https://gulfnews.com/world/americas/middle-east-conflict-trump-threatens-iran-with-military-action-as-tehran-warns-new-war-could-last-longer-1.500732180",
+  "media": "걸프뉴스",
+  "tier": "small",
+  "thread": "미국 공습 옵션",
   "has_detail": false
  },
  {
@@ -1498,6 +1498,38 @@
   "thread": "미국 공습 옵션",
   "has_detail": false,
   "time": "22:46"
+ },
+ {
+  "id": "e96",
+  "date": "2026-11-02",
+  "month": "2026-11",
+  "category": "이란 전쟁·유가",
+  "title": "유가 7.6% 급락 마감 — 브렌트 104달러대, 서부텍사스유 96달러대",
+  "summary": "브렌트유는 7.63% 내린 104.77달러, 서부텍사스유는 7.36% 내린 96.46달러에 마쳤습니다. 트럼프가 공습 재개보다 외교에 시간을 주려 한다는 보도와 해협 2일 재개안 협의가 이유입니다. 주말 유조선 피격이 이어졌는데도 공습 우려 후퇴가 더 크게 반영됐습니다. 두 유종은 10월 한 달 15% 가까이 오른 뒤입니다. 골드만삭스는 12월 브렌트 평균 전망을 90달러에서 105달러로 올렸고, 10월 상승분 대부분을 배럴당 약 27달러의 지정학 위험 프리미엄으로 봤습니다.",
+  "nasdaq_pct": -1.07,
+  "mkt_note": "나스닥 -1.07%",
+  "status": "발생",
+  "source_url": "https://finimize.com/content/oil-sank-over-7-as-us-iran-talks-looked-more-real",
+  "media": "피니마이즈",
+  "tier": "small",
+  "thread": "유가·공급 대응",
+  "has_detail": false
+ },
+ {
+  "month": "2026-11",
+  "status": "발생",
+  "tier": "small",
+  "has_detail": false,
+  "nasdaq_pct": -1.07,
+  "id": "e99",
+  "date": "2026-11-02",
+  "category": "이란 전쟁·유가",
+  "thread": "미국 공습 옵션",
+  "title": "이스라엘 라몬 공항에 미 급유기 25대 위성 포착 보도 — 미·이스라엘은 미확인",
+  "summary": "걸프뉴스는 10/31 위성사진에서 이스라엘 라몬 공항에 미 공군 공중급유기가 최소 25대 보인다는 보도를 전했습니다. 미국과 이스라엘 당국은 확인하지 않았습니다. 항모 시어도어 루스벨트 전단과 강습상륙함 마킨아일랜드 전단도 중동으로 이동 중입니다. 트럼프는 토요일 이번 주 전쟁 복귀를 예상하느냐는 질문에 \"그렇다 해도 말해 주겠나\"라고 답했습니다. 외교 우선 보도와 달리 공습 준비는 계속되고 있어 유가 하락이 뒤집힐 여지가 있습니다.",
+  "mkt_note": "나스닥 -1.07%",
+  "source_url": "https://gulfnews.com/uae/us-israel-iran-war-what-uae-residents-need-to-know-today-nov-2-2026-1.500732326",
+  "media": "걸프뉴스"
  },
  {
   "month": "2026-11",
@@ -1673,38 +1705,6 @@
   "thread": "한국 AI·반도체 예산"
  },
  {
-  "id": "e96",
-  "date": "2026-11-02",
-  "month": "2026-11",
-  "category": "이란 전쟁·유가",
-  "title": "유가 7.6% 급락 마감 — 브렌트 104달러대, 서부텍사스유 96달러대",
-  "summary": "브렌트유는 7.63% 내린 104.77달러, 서부텍사스유는 7.36% 내린 96.46달러에 마쳤습니다. 트럼프가 공습 재개보다 외교에 시간을 주려 한다는 보도와 해협 2일 재개안 협의가 이유입니다. 주말 유조선 피격이 이어졌는데도 공습 우려 후퇴가 더 크게 반영됐습니다. 두 유종은 10월 한 달 15% 가까이 오른 뒤입니다. 골드만삭스는 12월 브렌트 평균 전망을 90달러에서 105달러로 올렸고, 10월 상승분 대부분을 배럴당 약 27달러의 지정학 위험 프리미엄으로 봤습니다.",
-  "nasdaq_pct": -1.07,
-  "mkt_note": "나스닥 -1.07%",
-  "status": "발생",
-  "source_url": "https://finimize.com/content/oil-sank-over-7-as-us-iran-talks-looked-more-real",
-  "media": "피니마이즈",
-  "tier": "small",
-  "thread": "유가·공급 대응",
-  "has_detail": false
- },
- {
-  "month": "2026-11",
-  "status": "발생",
-  "tier": "small",
-  "has_detail": false,
-  "nasdaq_pct": -1.07,
-  "id": "e99",
-  "date": "2026-11-02",
-  "category": "이란 전쟁·유가",
-  "thread": "미국 공습 옵션",
-  "title": "이스라엘 라몬 공항에 미 급유기 25대 위성 포착 보도 — 미·이스라엘은 미확인",
-  "summary": "걸프뉴스는 10/31 위성사진에서 이스라엘 라몬 공항에 미 공군 공중급유기가 최소 25대 보인다는 보도를 전했습니다. 미국과 이스라엘 당국은 확인하지 않았습니다. 항모 시어도어 루스벨트 전단과 강습상륙함 마킨아일랜드 전단도 중동으로 이동 중입니다. 트럼프는 토요일 이번 주 전쟁 복귀를 예상하느냐는 질문에 \"그렇다 해도 말해 주겠나\"라고 답했습니다. 외교 우선 보도와 달리 공습 준비는 계속되고 있어 유가 하락이 뒤집힐 여지가 있습니다.",
-  "mkt_note": "나스닥 -1.07%",
-  "source_url": "https://gulfnews.com/uae/us-israel-iran-war-what-uae-residents-need-to-know-today-nov-2-2026-1.500732326",
-  "media": "걸프뉴스"
- },
- {
   "id": "e117",
   "date": "2026-11-03",
   "month": "2026-11",
@@ -1874,6 +1874,22 @@
   "has_detail": false
  },
  {
+  "id": "e24",
+  "date": "2026-11-03",
+  "month": "2026-11",
+  "category": "연준·정책",
+  "title": "미국 중간선거 — 민주당 상·하원 모두 탈환(AP), 트럼프 \"결과 수용, 거부권\"",
+  "summary": "AP는 민주당이 상원에 이어 하원도 차지해 의회 양원을 모두 장악했다고 전했습니다. 하원 다수 규모는 일부 지역 개표가 남아 아직 정해지지 않았습니다. 민주당은 상원에서 아이오와·캔자스·텍사스·사우스캐롤라이나·오하이오·노스캐롤라이나를 뒤집었고, 메인에서는 콜린스 공화당 상원의원이 민주당 잭슨 후보에게 졌습니다. 제프리스 민주당 하원 대표는 \"미국 국민이 전면적 변화를 외치고 있다\"고 말했습니다. 트럼프는 뉴욕타임스에 \"결과를 전적으로 받아들일 용의가 있다\"고 했고, 폭스뉴스에는 유권자들이 \"후보들을 좋아하지 않았다\"고 말했습니다. 불복 주장은 확인되지 않았습니다. 다만 \"거부권(VETO)\" 모자 사진도 올려 입법 대치를 예고했습니다. 유로뉴스는 하루 뒤 아시아에서 기술주가 AI 규제 강화 우려와 정치 교착 전망에 하락을 이끌었다고 전했습니다.",
+  "nasdaq_pct": 0.83,
+  "mkt_note": "나스닥 +0.83%",
+  "status": "발생",
+  "source_url": "https://www.mprnews.org/story/2026/11/04/democrats-win-the-us-house-and-take-unified-control-of-congress",
+  "media": "AP(MPR·PBS)·스크립스·AFP·유로뉴스",
+  "tier": "big",
+  "thread": "중간선거",
+  "has_detail": true
+ },
+ {
   "date": "2026-11-03",
   "month": "2026-11",
   "category": "이란 전쟁·유가",
@@ -2000,22 +2016,6 @@
   "source_url": "https://pressnewsagency.org/iran-exempts-ships-from-india-china-iraq-qatar-from-hormuz-transit-restrictions-lawmaker/",
   "media": "아나돌루 통신·샤파크뉴스(이란 학생통신 인용)",
   "thread": "호르무즈 해상 충돌"
- },
- {
-  "id": "e24",
-  "date": "2026-11-03",
-  "month": "2026-11",
-  "category": "연준·정책",
-  "title": "미국 중간선거 — 민주당 상·하원 모두 탈환(AP), 트럼프 \"결과 수용, 거부권\"",
-  "summary": "AP는 민주당이 상원에 이어 하원도 차지해 의회 양원을 모두 장악했다고 전했습니다. 하원 다수 규모는 일부 지역 개표가 남아 아직 정해지지 않았습니다. 민주당은 상원에서 아이오와·캔자스·텍사스·사우스캐롤라이나·오하이오·노스캐롤라이나를 뒤집었고, 메인에서는 콜린스 공화당 상원의원이 민주당 잭슨 후보에게 졌습니다. 제프리스 민주당 하원 대표는 \"미국 국민이 전면적 변화를 외치고 있다\"고 말했습니다. 트럼프는 뉴욕타임스에 \"결과를 전적으로 받아들일 용의가 있다\"고 했고, 폭스뉴스에는 유권자들이 \"후보들을 좋아하지 않았다\"고 말했습니다. 불복 주장은 확인되지 않았습니다. 다만 \"거부권(VETO)\" 모자 사진도 올려 입법 대치를 예고했습니다. 유로뉴스는 하루 뒤 아시아에서 기술주가 AI 규제 강화 우려와 정치 교착 전망에 하락을 이끌었다고 전했습니다.",
-  "nasdaq_pct": 0.83,
-  "mkt_note": "나스닥 +0.83%",
-  "status": "발생",
-  "source_url": "https://www.mprnews.org/story/2026/11/04/democrats-win-the-us-house-and-take-unified-control-of-congress",
-  "media": "AP(MPR·PBS)·스크립스·AFP·유로뉴스",
-  "tier": "big",
-  "thread": "중간선거",
-  "has_detail": true
  },
  {
   "id": "e137",
@@ -3248,6 +3248,21 @@
   "time": "17:22"
  },
  {
+  "id": "e44",
+  "date": "2026-11-09",
+  "month": "2026-11",
+  "category": "관세·무역",
+  "title": "대중국 301조 제외 178개 품목 — 만료 앞두고 2027년 1월 9일까지 연장",
+  "summary": "미국 무역대표부가 9일 만료 예정이던 대중국 301조 관세 제외 178개 품목(9903.88.69, 태양광 제조장비 14개 포함)을 2027년 1월 9일까지 연장했습니다. 미중 무역 휴전을 내년 1월 10일까지 늘린 데 맞춘 조치입니다. 해당 품목 수입 기업은 당장 관세가 다시 붙는 일을 피했습니다. 1월 9일 이후 반입분은 다시 관세 대상이 될 수 있어 다음 연장 여부를 지켜봐야 합니다.",
+  "nasdaq_pct": 2.74,
+  "mkt_note": "",
+  "status": "발생",
+  "source_url": "https://www.caixinglobal.com/2026-11-09/us-extends-tariff-exclusions-for-178-chinese-product-categories-102502875.html",
+  "media": "차이신·테크타임스",
+  "tier": "small",
+  "thread": "관세·무역"
+ },
+ {
   "month": "2026-11",
   "has_detail": false,
   "id": "e213",
@@ -3358,21 +3373,6 @@
   "tier": "small",
   "thread": "데이터센터 정치",
   "has_detail": false
- },
- {
-  "id": "e44",
-  "date": "2026-11-09",
-  "month": "2026-11",
-  "category": "관세·무역",
-  "title": "대중국 301조 제외 178개 품목 — 만료 앞두고 2027년 1월 9일까지 연장",
-  "summary": "미국 무역대표부가 9일 만료 예정이던 대중국 301조 관세 제외 178개 품목(9903.88.69, 태양광 제조장비 14개 포함)을 2027년 1월 9일까지 연장했습니다. 미중 무역 휴전을 내년 1월 10일까지 늘린 데 맞춘 조치입니다. 해당 품목 수입 기업은 당장 관세가 다시 붙는 일을 피했습니다. 1월 9일 이후 반입분은 다시 관세 대상이 될 수 있어 다음 연장 여부를 지켜봐야 합니다.",
-  "nasdaq_pct": 2.74,
-  "mkt_note": "",
-  "status": "발생",
-  "source_url": "https://www.caixinglobal.com/2026-11-09/us-extends-tariff-exclusions-for-178-chinese-product-categories-102502875.html",
-  "media": "차이신·테크타임스",
-  "tier": "small",
-  "thread": "관세·무역"
  },
  {
   "id": "e221",
@@ -6755,6 +6755,22 @@
   "summary": "예멘 후티는 지난 48시간 동안 사우디 핵심 기반시설을 5차례 공격했다고 주장했습니다(알자지라). 사우디 주도 연합군은 예멘과 사우디를 겨냥한 공격에 쓰인 후티의 주요 자산을 타격했다고 밝혔습니다. 지잔 정유소 피격 뒤 맞공격이 주말에도 이어지고 있어, 홍해 쪽 사우디 원유 수출 시설이 유가의 또 다른 위험 요인으로 남아 있다는 것이 우리 판단입니다.",
   "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
   "media": "알자지라"
+ },
+ {
+  "id": "e430",
+  "date": "2026-11-29",
+  "month": "2026-11",
+  "category": "이란 전쟁·유가",
+  "title": "이란군 \"미군 드론이 시리크 앞바다 어선 타격\" — 3명 중 선주 실종",
+  "summary": "이란 국영매체는 군을 인용해 미군 드론이 호르무즈 해협 시리크 앞바다에서 3명이 탄 어선을 타격했다고 보도했습니다(AFP·알자지라). 2명은 구조돼 병원으로 옮겨졌고 선주 1명은 실종돼 수색 중이라고 합니다. 미군 쪽 반응은 아직 보도되지 않았습니다. 유조선 기뢰 피격 주장 몇 시간 뒤에 나온 것으로, 해협 긴장을 둘러싼 양측 주장 싸움이 주말에도 이어진다는 것이 우리 판단입니다.",
+  "nasdaq_pct": null,
+  "mkt_note": "주말 — 장 없음",
+  "status": "발생",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+  "media": "알자지라",
+  "tier": "small",
+  "thread": "호르무즈 해상 충돌",
+  "has_detail": false
  },
  {
   "id": "e27",
