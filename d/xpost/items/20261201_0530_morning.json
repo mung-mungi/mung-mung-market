@@ -1,0 +1,785 @@
+{
+ "req": "11/30(월) 뉴욕장(미 동부 15:30까지, 장 마감 전) — 12월 금리 인상 확률 95~100%·10년물 5% 근접·달러 강세, 모건스탠리 '조정 끝'·헤지펀드 순매수, 엔비디아 수출 통제 준수 강화·이사회 교체 검토·이스라엘 GPU 20만 개·젠슨 황 청문회, 마이크론·네비우스 반등과 샌디스크 데스크로스, 코어위브·코어 사이언티픽 대출, 앤트로픽 양자내성 암호 발표·RSA-2048 논란·모델 연기, 테슬라-스페이스X 합병 보도, 이란 — 영향력 있는 계정만, 루머·익명·밈 제외 (화요일 05:30 KST = 미 동부 월요일 15:30, 월요일 장후 실적은 아직 나오기 전)",
+ "at": "2026-12-01T05:32:32+09:00",
+ "by": "그록봇",
+ "posts": [
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-29 18:36",
+   "text": "BREAKING: US stock market futures rise as technology stocks continue to see strong demand from dip buyers:\n\n1. S&P 500: +0.4%\n2. Nasdaq 100: +0.6%\n3. Dow Jones: +0.3%\n4. Silver: +2.0%\n5. Gold: +1.5%\n\nThe S&P 500 is now set to extend its rally to +6.0% in 6 days.",
+   "ko": "미 증시 선물 일요일 밤 상승 — S&P500 +0.4%, 나스닥100 +0.6%, 다우 +0.3%, 은 +2%, 금 +1.5%",
+   "url": "https://x.com/KobeissiLetter/status/2127184989695451228",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 342265,
+   "likes": 3410
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-29 22:58",
+   "text": "BREAKING: Nasdaq 100 futures extend gains to +1%, now up nearly +8% over the last week. https://t.co/Y3R4oKDi5e",
+   "ko": "나스닥100 선물 +1%로 상승폭 확대, 최근 1주일 +8% 가까이",
+   "url": "https://x.com/KobeissiLetter/status/2127250935164342601",
+   "media": [
+    "https://pbs.twimg.com/media/HYWDc5SWIAAbi93.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 215293,
+   "likes": 2790
+  },
+  {
+   "author": "Investing.com",
+   "handle": "@Investingcom",
+   "role": "금융 뉴스 매체",
+   "time_et": "2026-11-29 18:36",
+   "text": "*US STOCK FUTURES JUMP IN SUNDAY NIGHT TRADE, VIX FALLS AS INVESTORS BRACE FOR BUSY WEEK https://t.co/fKc8XfAJVx",
+   "ko": "미 증시 선물 일요일 밤 급등, 바쁜 한 주를 앞두고 VIX 하락",
+   "url": "https://x.com/Investingcom/status/2127184837589061651",
+   "media": [
+    "https://pbs.twimg.com/media/HYVHVYBXAAA8Cww.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 38894,
+   "likes": 469
+  },
+  {
+   "author": "Investing.com",
+   "handle": "@Investingcom",
+   "role": "금융 뉴스 매체",
+   "time_et": "2026-11-30 10:12",
+   "text": "*US STOCKS RISE TO START THE WEEK, VIX FALLS AS TESLA, ANTHROPIC LEAD TECH GAINS https://t.co/jFExUHbiRx",
+   "ko": "미 증시 한 주 상승 출발, 테슬라·앤트로픽이 기술주 상승 주도, VIX 하락",
+   "url": "https://x.com/Investingcom/status/2127420564625121482",
+   "media": [
+    "https://pbs.twimg.com/media/HYYdubtWYAEmPFZ.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 22525,
+   "likes": 110
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 09:54",
+   "text": "CBOE VOLATILITY INDEX HITS ONE-WEEK LOW; LAST DOWN 0.63 POINTS AT 23.18",
+   "ko": "VIX 1주일 만에 최저, 23.18(-0.63)",
+   "url": "https://x.com/DeItaone/status/2127415891831001417",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 97482,
+   "likes": 124
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-29 20:43",
+   "text": "BREAKING: Foreign purchases of US stocks surged +43% YoY in the first 9 months of 2026, to a record +$671 billion.\n\nThis marks the 5th consecutive annual increase, following -$300 billion in sales during the 2022 bear market.\n\nIn August and September alone, investors outside the US purchased +$217 billion of US equities.\n\nForeign inflows into US stocks have now surpassed every full-year total except 2025, when investors purchased +$742 billion.\n\nMeanwhile, total foreign portfolio holdings of US equities have risen +$13.2 trillion since December 2022, to a record $25.2 trillion.\n\nEveryone wants US assets.",
+   "ko": "외국인의 미국 주식 순매수 2026년 1~9월 +43%, 사상 최대 6,710억 달러",
+   "url": "https://x.com/KobeissiLetter/status/2127217018826789314",
+   "media": [
+    "https://pbs.twimg.com/media/HX0GjkkW4AAsGhb.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 176569,
+   "likes": 1067
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-11-30 07:37",
+   "text": "THE CORRECTION IS OVER SAYS MORGAN STANLEY’S MICHAEL WILSON \n\n“Last week’s re-test of the lows on lower volume and less downside momentum reinforces our view that the correction that began in June is complete”\n\n“With our fundamental, sentiment, positioning and technical criteria https://t.co/k28lpTSoUf",
+   "ko": "모건스탠리 마이크 윌슨 '6월부터 이어진 조정은 끝났다'",
+   "url": "https://x.com/StockMKTNewz/status/2127381442594263394",
+   "media": [
+    "https://pbs.twimg.com/media/HYX6JaKW4AA9f_U.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 101037,
+   "likes": 993
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 12:09",
+   "text": "BREAKING: Morgan Stanley says buy US stocks now, betting the Fed won't hike as much as markets expect.\n\n\"We believe the next leg of the bull market is beginning,\" Mike Wilson's team wrote. \"Now is one of those times to trust the process and step in.",
+   "ko": "모건스탠리 '지금 미국 주식 사라 — 연준 인상은 시장 예상보다 적을 것, 강세장 다음 구간 시작'",
+   "url": "https://x.com/unusual_whales/status/2127449829987000749",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 228030,
+   "likes": 1390
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 09:36",
+   "text": "HEDGE FUNDS RETURN TO BUYING U.S. STOCKS FOR FIRST TIME IN A MONTH\n\nHedge funds turned net buyers of U.S. equities last week, ending four consecutive weeks of selling, according to Goldman Sachs' prime brokerage desk.\n\nBuying activity was 0.7 standard deviations above its one-year average, driven primarily by index funds and ETFs, which recorded their fifth consecutive week of net purchases.\n\nIndividual U.S. stocks also saw modest buying as the S&P 500 posted its strongest weekly gain since April 2025.\n\nHowever, hedge funds remained net sellers globally for a fourth straight week, while global single-stock selling extended to 11 consecutive weeks.",
+   "ko": "헤지펀드 지난주 한 달 만에 처음 미국 주식 순매수 전환(골드만 프라임 브로커리지)",
+   "url": "https://x.com/DeItaone/status/2127411556321251580",
+   "media": [
+    "https://pbs.twimg.com/media/HYYVemjXQAAjPMb.png"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 137674,
+   "likes": 803
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 09:22",
+   "text": "$SPY  $QQQ  - INSIDER BUYING HITS 18-MONTH HIGH AS U.S. STOCKS SELL OFF\n\nCorporate insiders are buying U.S. stocks at their fastest relative pace since May 2025, according to Bloomberg, as November's market rout pushes valuations lower.\n\nExecutives at 585 companies have purchased",
+   "ko": "11월 급락 속 기업 내부자 매수 18개월 만에 최고(블룸버그)",
+   "url": "https://x.com/DeItaone/status/2127407895230787615",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 140859,
+   "likes": 508
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 09:19",
+   "text": "The \"stealth\" bear market is playing out as expected:\n\n~65% of the MSCI USA Index stocks have outperformed the index over the last 6 months, the largest proportion in at least 22 years.\n\nThe index comprises 514 large- and mid-cap stocks, covering ~85% of US market capitalization. https://t.co/EA2mcM7PDR",
+   "ko": "코베시 '보이지 않는 약세장' — MSCI 미국 지수 종목의 약 65%가 지수보다 잘함(22년 만에 최대 비율)",
+   "url": "https://x.com/KobeissiLetter/status/2127407093317575099",
+   "media": [
+    "https://pbs.twimg.com/media/HYYRXRzWQAEBHOp.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 151244,
+   "likes": 679
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 10:42",
+   "text": "US Technology Stocks From November 2026 Lows:\n\n1. SanDisk, $SNDK: +41%\n2. Nebius, $NBIS: +31%\n3. CoreWeave, $CRWV: +31%\n4. Western Digital, $WDC: +31%\n5. Dell, $DELL: +27%\n6. Micron, $MU: +26%\n7. Seagate, $STX: +26%\n8. Marvell Technology, $MRVL: +26%\n9. Arm, $ARM: +24%\n10. Tesla,",
+   "ko": "11월 저점 대비 미 기술주 반등 순위 — 샌디스크 +41%, 네비우스·코어위브·WDC +31%, 마이크론 +26% 등",
+   "url": "https://x.com/KobeissiLetter/status/2127428108407939165",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 321841,
+   "likes": 1934
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-11-30 10:08",
+   "text": "Dec rate hike odds back over 100% https://t.co/U3a1Qes66e",
+   "ko": "12월 금리 인상 확률 다시 100% 넘어(차트)",
+   "url": "https://x.com/zerohedge/status/2127419400659648756",
+   "media": [
+    "https://pbs.twimg.com/media/HYYcqnjWYAEiAJE.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 100949,
+   "likes": 653
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 11:22",
+   "text": "FED HIKE ODDS HIT 95% AS WALL STREET EYES 2027 RALLY\n\nPrediction markets now price a 95% chance of a 25bps rate hike on December 9.\n\nMeanwhile, major Wall Street banks target 8,700 for the S&P 500 in 2027, implying 19% upside.\n\n🔸 25bps hike — 95%\n🔸 Hold rates — 4%\n🔸 Larger https://t.co/ZEdhJK8iPx",
+   "ko": "예측시장 12/9 0.25%p 인상 확률 95%, 월가 2027년 S&P500 목표 8,700(+19%)",
+   "url": "https://x.com/DeItaone/status/2127438208778530944",
+   "media": [
+    "https://pbs.twimg.com/media/HYYtxRXWcAAxunz.png"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 109476,
+   "likes": 339
+  },
+  {
+   "author": "Mike Zaccardi, CFA, CMT",
+   "handle": "@MikeZaccardi",
+   "role": "CFA·시장 분석가",
+   "time_et": "2026-11-30 10:34",
+   "text": "Back up to 103bps of total Fed hiking priced in.. \n\nPeak rate seen next fall at 4.66% https://t.co/ZIgDzeO8OH",
+   "ko": "연준 누적 인상 기대 1.03%p로 다시 확대, 내년 가을 최고 금리 4.66% 예상",
+   "url": "https://x.com/MikeZaccardi/status/2127426157997916571",
+   "media": [
+    "https://pbs.twimg.com/media/HYYi0T-W4AArBqk.png"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 5150,
+   "likes": 23
+  },
+  {
+   "author": "Mike Zaccardi, CFA, CMT",
+   "handle": "@MikeZaccardi",
+   "role": "CFA·시장 분석가",
+   "time_et": "2026-11-30 10:22",
+   "text": "10yr yield backing up toward 5% after touching 4.8% last week https://t.co/9Et2wgeUsB",
+   "ko": "미 10년물 금리 지난주 4.8% 찍고 다시 5% 쪽으로 상승(차트)",
+   "url": "https://x.com/MikeZaccardi/status/2127423006326554902",
+   "media": [
+    "https://pbs.twimg.com/media/HYYf81mXgAAn7zC.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 3954,
+   "likes": 36
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 09:46",
+   "text": "CHICAGO PMI NOVEMBER INDEX 57.4 (CONSENSUS 55.1)",
+   "ko": "시카고 PMI 11월 57.4로 예상(55.1) 상회",
+   "url": "https://x.com/DeItaone/status/2127413955417059516",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 103384,
+   "likes": 137
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 10:31",
+   "text": "DALLAS FED MANUFACTURING INDEX FALLS SHARPLY AS NEW ORDERS CONTRACT\n\nTexas manufacturing activity slowed significantly in November, according to the Dallas Federal Reserve's latest survey.\n\nThe general business activity index fell to 6.8 from 13.4 in October, while the production",
+   "ko": "댈러스 연준 제조업지수 11월 6.8로 급락(10월 13.4), 신규 주문 감소",
+   "url": "https://x.com/DeItaone/status/2127425377387597972",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 111645,
+   "likes": 208
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 09:50",
+   "text": "U.S. TREASURY YIELDS JUMP FOLLOWING LATEST ECONOMIC DATA\n\nU.S. Treasury yields moved higher across the curve following the latest economic release, with shorter-term yields recording the largest increases.\n\n🔸 2-year: 4.760% (+5.57 bps)\n🔸 10-year: 4.968% (+3.35 bps)\n🔸 20-year:",
+   "ko": "경제지표 뒤 미 국채금리 상승 — 2년물 4.760%, 10년물 4.968%",
+   "url": "https://x.com/DeItaone/status/2127414968593105056",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 125396,
+   "likes": 257
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터 업체",
+   "time_et": "2026-11-30 14:45",
+   "text": "JUST IN 🚨: U.S. Dollar Index $DXY jumps to highest level since March 2025 📈 https://t.co/KBOnncJVuB",
+   "ko": "달러인덱스(DXY) 2025년 3월 이후 최고치로 상승(차트)",
+   "url": "https://x.com/Barchart/status/2127489208751206840",
+   "media": [
+    "https://pbs.twimg.com/media/HYZcKVZWgAAblde.png"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 21293,
+   "likes": 221
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 14:59",
+   "text": "BREAKING: The average interest rate on US Treasury debt is up to 3.6%, its highest since 2009.\n\nSince 2022, this figure has risen +2.0 percentage points.\n\nOver this period, interest payments on federal debt have more than doubled, to an annualized record of $1.32 trillion.\n\nAs a https://t.co/5sc4LeLhYr",
+   "ko": "미 국채 평균 이자율 3.6%로 2009년 이후 최고, 연간 이자 지급액 사상 최대",
+   "url": "https://x.com/KobeissiLetter/status/2127492728032288899",
+   "media": [
+    "https://pbs.twimg.com/media/HYYQr7LWwAAYGoB.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 62984,
+   "likes": 320
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 09:05",
+   "text": "SPOT GOLD FALLS 1% TO $3,616.78/OZ",
+   "ko": "금 현물 1% 하락, 온스당 3,616.78달러",
+   "url": "https://x.com/DeItaone/status/2127403589723443639",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 125140,
+   "likes": 325
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 12:39",
+   "text": "Bill Ackman sees a \"bull run\" to end 2026.\n\nHe expects the Fed to hike in December, then Chair Kevin Warsh to soften. Hedge funds have cut leverage, so \"the funds will be buyers as Warsh gives the all clear.\"",
+   "ko": "빌 애크먼 '연말까지 강세장' — 12월 인상 뒤 워시 의장이 완화할 것",
+   "url": "https://x.com/unusual_whales/status/2127457379671277698",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 142541,
+   "likes": 719
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 09:34",
+   "text": "$SPY  $QQQ  - FUNDSTRAT'S TOM LEE SEES S&P 500 SURGING 22% IN 2027\n\nFundstrat's Tom Lee forecasts the S&P 500 reaching 8,900 by the end of 2027, implying 22% upside from Friday's close of 7,297.49.\n\nDespite November's market correction, Lee believes investor pessimism and falling valuations create a bullish setup.\n\nThe S&P 500's forward P/E has fallen from 22.2 to 17.4 this year, while Lee expects AI spending and stronger earnings to support a recovery.\n\nTechnology is his top sector for 2027, with Lee estimating it will account for 76% of S&P 500 earnings growth. He also favors financials, industrials and healthcare.\n\nHis central argument: AI-driven earnings growth could surprise investors who have become overly cautious.",
+   "ko": "펀드스트랫 톰 리 '2027년 말 S&P500 8,900(+22%)'",
+   "url": "https://x.com/DeItaone/status/2127410907454083469",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 97138,
+   "likes": 133
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 10:17",
+   "text": "Chicago Fed President Austan Goolsbee on the opaque web of AI financing: \"The oldest rule of financial accounting is nobody hides good news. So the fact that it's not transparent almost by definition means it's not good.\"",
+   "ko": "굴스비 시카고 연은 총재 'AI 금융이 불투명하다는 것 자체가 좋은 소식이 아니라는 뜻'",
+   "url": "https://x.com/unusual_whales/status/2127421644386054342",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 113225,
+   "likes": 1320
+  },
+  {
+   "author": "Mike Zaccardi, CFA, CMT",
+   "handle": "@MikeZaccardi",
+   "role": "CFA·시장 분석가",
+   "time_et": "2026-11-30 13:30",
+   "text": "From @carlquintanilla .. BTIG: “… the catch-22 is that the higher the AI trade goes, the higher yields go, and thus not only does that bring the Fed back into the picture, but it also pressures the 'broadening trade' and thus creates a ceiling to a full-fledged breakout.” https://t.co/LzzKWib5TY",
+   "ko": "BTIG 'AI 랠리가 오를수록 금리도 올라 연준을 다시 불러오고 상승 확산을 막는 딜레마'",
+   "url": "https://x.com/MikeZaccardi/status/2127470361675813232",
+   "media": [
+    "https://pbs.twimg.com/media/HYZK-a3X0AAspkM.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 6771,
+   "likes": 12
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-29 21:21",
+   "text": "BREAKING: President Trump says Nvidia, $NVDA, will be producing two new chips that will make its Blackwell chip \"look obsolete.\"\n\nTrump also says Jensen Huang must be protected \"like the Babe Ruth of the Yankees.\"\n\nThe comments come just days after Bloomberg claimed that Blackwell chips were found in China at a site linked to Alice Huang.\n\nTrump says the new chips are coming \"fairly soon.\"",
+   "ko": "트럼프 '엔비디아가 블랙웰을 구식으로 만들 새 칩 두 개를 낼 것', '젠슨 황은 베이브 루스처럼 보호해야'",
+   "url": "https://x.com/KobeissiLetter/status/2127226483097874438",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 806770,
+   "likes": 8151
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 08:25",
+   "text": "Nvidia, $NVDA, now has:\n\n1. Jensen Huang back as CEO and President\n\n2. National security \"assurances\" from the US government\n\n3. Management guiding +75% growth in next year's revenue to ~$750 billion\n\n4. President Trump announcing two new chips coming that will make Blackwell",
+   "ko": "코베시 정리 — 젠슨 황 CEO 복귀, 정부 안보 보증, 내년 매출 +75% 가이던스, 트럼프의 새 칩 언급",
+   "url": "https://x.com/KobeissiLetter/status/2127393458579267996",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 559266,
+   "likes": 5183
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 11:13",
+   "text": "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor.\n\nThe move would reportedly be a \"response to criticism\" about the board's handling of the Jensen Huang situation.\n\nNvidia's stock is moving higher on the",
+   "ko": "엔비디아, 젠슨 황 사태 비판에 이사진 교체 검토(세마포)",
+   "url": "https://x.com/KobeissiLetter/status/2127435945951600909",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 447134,
+   "likes": 8458
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 13:02",
+   "text": "$NVDA  - NVIDIA BOARD NOT PLANNING SWEEPING CHANGES AT THIS TIME -PERSON FAMILIAR WITH BOARD'S THINKING",
+   "ko": "엔비디아 이사회 '지금은 대대적 교체 계획 없다'(이사회 사정에 밝은 인물)",
+   "url": "https://x.com/DeItaone/status/2127463386527216008",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 102287,
+   "likes": 207
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-11-30 09:03",
+   "text": "*NVIDIA EXPANDS NATIONAL SECURITY & EXPORT COMPLIANCE PROGRAMS\n\n*NVIDIA WILL CONTINUE CONDUCTING POST-SHIPMENT VERIFICATIONS\n\n*NVIDIA TO ADD VP OF GLOBAL INTELLIGENCE/NATIONAL SECURITY ROLE",
+   "ko": "엔비디아 국가안보·수출 통제 준수 강화 — 출하 후 현장 검증 계속, 글로벌 정보·국가안보 부사장 신설",
+   "url": "https://x.com/zerohedge/status/2127403067100520791",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 87174,
+   "likes": 533
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 14:46",
+   "text": "Nvidia's new compliance chief will now report to Jensen Huang, per Reuters.\n\nA week ago, Nvidia said the role would report to a board committee. Two other new roles, a security chief and a national security VP, also report to Huang.",
+   "ko": "엔비디아 새 준법 책임자는 이사회 위원회가 아니라 젠슨 황에게 보고(로이터)",
+   "url": "https://x.com/unusual_whales/status/2127489340259377528",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 86332,
+   "likes": 392
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 12:23",
+   "text": "Nvidia, $NVDA, is cracking down on chip smuggling, requiring non-US neocloud providers to use its Fleet Intelligence tool to verify where its GPUs are. per NYT\n\nIt already covers over 100,000 data center GPUs.\n\nNvidia will also keep checking customer sites after shipment.",
+   "ko": "엔비디아 칩 밀반출 단속 — 미국 밖 네오클라우드에 GPU 위치 확인 도구 사용 의무화(NYT)",
+   "url": "https://x.com/unusual_whales/status/2127453353219338601",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 102967,
+   "likes": 275
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 12:04",
+   "text": "$NVDA  — NVIDIA ANNOUNCES MASSIVE 200,000+ GPU AI BUILDOUT IN ISRAEL\n\nNvidia has announced a major AI infrastructure expansion in Israel, partnering with Crusoe, Highrise AI, Nebius ($NBIS) and SDS AI.\n\nMore than 200,000 Nvidia GPUs are set to come online through 2030, expanding computing capacity for Israeli startups, enterprises and researchers.\n\nThe announcement underscores Nvidia's continued global AI infrastructure expansion despite growing concerns over the sustainability of AI spending.",
+   "ko": "엔비디아, 이스라엘에 GPU 20만 개 이상 AI 인프라 구축 발표(크루소·네비우스 등과 협력)",
+   "url": "https://x.com/DeItaone/status/2127448635785072839",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 306906,
+   "likes": 1916
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-11-30 12:41",
+   "text": "Israel 🇮🇱 will install more than 200,000 advanced Nvidia $NVDA GPUs by 2030 in a major expansion of the country’s artificial intelligence data centers - Bloomberg https://t.co/5lr7HKshz8",
+   "ko": "이스라엘, 2030년까지 엔비디아 GPU 20만 개 이상 설치(블룸버그)",
+   "url": "https://x.com/StockMKTNewz/status/2127458016610177522",
+   "media": [
+    "https://pbs.twimg.com/media/HYY_xX6XkAA2BV8.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 34708,
+   "likes": 508
+  },
+  {
+   "author": "FinancialJuice",
+   "handle": "@financialjuice",
+   "role": "실시간 금융 뉴스 속보",
+   "time_et": "2026-11-30 12:21",
+   "text": "The US House Intel Committee has been dropped from the Jensen Huang hearing - Politico. $NVDA",
+   "ko": "젠슨 황 청문회에서 하원 정보위원회 빠짐(폴리티코)",
+   "url": "https://x.com/financialjuice/status/2127452988881203442",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 47395,
+   "likes": 68
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-11-30 10:14",
+   "text": "$NVDA  - *HUANG NOT EXPECTED TO PARTICIPATE IN GTC DC EVENTS: SEMAFOR",
+   "ko": "젠슨 황, GTC DC 행사에 참석하지 않을 듯(세마포)",
+   "url": "https://x.com/DeItaone/status/2127420975683932531",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 121163,
+   "likes": 204
+  },
+  {
+   "author": "Mike Zaccardi, CFA, CMT",
+   "handle": "@MikeZaccardi",
+   "role": "CFA·시장 분석가",
+   "time_et": "2026-11-30 13:00",
+   "text": "$NVDA worst month since April 2022 \n\n-26%.. but well off the $124.50 low @stockcharts https://t.co/dATJcOuM6i",
+   "ko": "엔비디아 11월 -26%로 2022년 4월 이후 최악의 달, 다만 저점 124.50달러에서는 많이 반등(차트)",
+   "url": "https://x.com/MikeZaccardi/status/2127462913967329777",
+   "media": [
+    "https://pbs.twimg.com/media/HYZEPx0WIAA1EFq.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 3215,
+   "likes": 20
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 13:00",
+   "text": "Nvidia, $NVDA, is up nearly 1% today and trading just under its biggest gamma wall.\n\nThe $153 strike holds the most negative gamma on the board, almost all of it expiring today. Below, positive gamma at $148 and $149 is acting as support. https://t.co/uQoKaCPUvt",
+   "ko": "엔비디아 약 1% 상승, 153달러 옵션 감마 벽 바로 아래에서 거래(차트)",
+   "url": "https://x.com/unusual_whales/status/2127462793872101821",
+   "media": [
+    "https://pbs.twimg.com/media/HYZEIUeawAAcH5x.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 96957,
+   "likes": 181
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-11-30 15:24",
+   "text": "Bernstein looked at NVDA Vera Rubin racks vs \"cheaper\" offerings, such as Google's TPU and OpenAI's in-house design, and the result was remarkable: Google TPU v7 pod costs an estimated $2.7 million versus $7.5 million for Nvidia's Vera Rubin rack, yet the all-in cost of a gigawatt of capacity is $39.0BN for the former and $39.5BN for the latter\n\nIn other words, a rack that costs 64% less produces a data center that costs 1% less.",
+   "ko": "번스타인 비교 — 구글 TPU v7 포드 270만 달러 vs 엔비디아 베라 루빈 랙 750만 달러(차트)",
+   "url": "https://x.com/zerohedge/status/2127499102074110013",
+   "media": [
+    "https://pbs.twimg.com/media/HYZk4vGWwAAG9nM.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 20077,
+   "likes": 28
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 13:28",
+   "text": "Micron, $MU, is up 8% today, extending a 26% rebound from its Nov. 25 low, but it's still down about 20% over the past month.\n\nIV rank has climbed to 53, up from near the bottom of its range at the start of November. https://t.co/7wwVMRFqLj",
+   "ko": "마이크론 +8%, 11/25 저점 대비 26% 반등했지만 한 달 기준 여전히 약 -20%(차트)",
+   "url": "https://x.com/unusual_whales/status/2127469867364446220",
+   "media": [
+    "https://pbs.twimg.com/media/HYZKiULasAAjYIm.png"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 83078,
+   "likes": 112
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-11-30 12:01",
+   "text": "LOOKS NEBIUS WANTS TO STAY IN THE NASDAQ 100?\n\nNebius $NBIS stock is up by 9% so far today\n\nNebius needs to find its way back into the 125 largest eligible companies for the NASDAQ 100 by the end of day today in order to stay in the index\n\n@grok how far is Nebius from being back https://t.co/212stb5yX2 https://t.co/kzc88ltBLE",
+   "ko": "네비우스 +9%, 나스닥100 잔류 여부가 오늘 장 마감에 결정",
+   "url": "https://x.com/StockMKTNewz/status/2127447901072724294",
+   "media": [
+    "https://pbs.twimg.com/media/HYY2dxYWQAAraoM.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 50199,
+   "likes": 191
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터 업체",
+   "time_et": "2026-11-30 14:25",
+   "text": "Sandisk $SNDK formed a Death Cross for the first time in its history (50-day moving average crossing below the 200D) 🚨 \n\nIf you believe the downside momentum continues and want magnified bearish exposure, consider the Tradr 2X Short SNDK Daily ETF $SNDQ from @TradrETFs https://t.co/Uz6jWZtHht",
+   "ko": "샌디스크 상장 후 첫 데스크로스(50일선이 200일선 아래로)(차트)",
+   "url": "https://x.com/Barchart/status/2127484163263770928",
+   "media": [
+    "https://pbs.twimg.com/media/HYZXdoSWYAAx0I-.png"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 48834,
+   "likes": 85
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-11-30 08:30",
+   "text": "CoreWeave $CRWV is looking to raise $4.3 Billion of debt\n\nThe loan is backed by AI chips deployed under a contract with Meta Platforms, which should give CoreWeave the ability to raise money at an investment-grade rating https://t.co/vqUbyigBua",
+   "ko": "코어위브, 메타 계약 칩을 담보로 43억 달러 대출 추진",
+   "url": "https://x.com/StockMKTNewz/status/2127394824924049683",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 34022,
+   "likes": 163
+  },
+  {
+   "author": "FinancialJuice",
+   "handle": "@financialjuice",
+   "role": "실시간 금융 뉴스 속보",
+   "time_et": "2026-11-30 10:19",
+   "text": "Broadcom named Top Pick by Morgan Stanley. $AVGO",
+   "ko": "모건스탠리, 브로드컴을 최선호주(톱픽)로 선정",
+   "url": "https://x.com/financialjuice/status/2127422198704926843",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 38153,
+   "likes": 38
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 10:54",
+   "text": "Amazon, $AMZN, is taking on Microsoft Office.\n\nAWS unveiled AI-powered Quick Docs, Quick Sheets and Quick Slides, built to work alongside AI agents. \n\nThey import and export Office files. Docs previews in December, Sheets and Slides in January.",
+   "ko": "아마존 AWS, AI 문서·표·슬라이드 도구 공개 — 마이크로소프트 오피스에 도전",
+   "url": "https://x.com/unusual_whales/status/2127430955765817418",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 159518,
+   "likes": 830
+  },
+  {
+   "author": "Bloomberg",
+   "handle": "@business",
+   "role": "블룸버그 공식 계정",
+   "time_et": "2026-11-30 14:55",
+   "text": "Core Scientific has secured a $1.1 billion bridge loan to finance its AI infrastructure buildout, giving it funding flexibility as elevated borrowing costs have narrowed longer-term financing options for junk-rated data center developers. https://t.co/kZZ3qKo9xc",
+   "ko": "코어 사이언티픽, AI 인프라 구축용 11억 달러 브리지론 확보",
+   "url": "https://x.com/business/status/2127491636640833772",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 14844,
+   "likes": 9
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-29 16:12",
+   "text": "BREAKING: Elon Musk says he's heard from \"a few people\" that an AI lab may have cracked 2048-bit RSA, the encryption behind online banking and email.",
+   "ko": "머스크 '한 AI 연구소가 RSA-2048 암호를 깼다는 얘기를 몇 사람에게 들었다'",
+   "url": "https://x.com/unusual_whales/status/2127148595132666065",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 4607206,
+   "likes": 33499
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 11:39",
+   "text": "BREAKING: Anthropic is preparing an announcement about the security of post-quantum encryption, per Reuters\n\nIt follows days of speculation that Anthropic found a major flaw in a widely used encryption algorithm.",
+   "ko": "앤트로픽, 양자내성 암호 보안 관련 발표 준비(로이터)",
+   "url": "https://x.com/unusual_whales/status/2127442502320103525",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 515725,
+   "likes": 5249
+  },
+  {
+   "author": "Reuters",
+   "handle": "@Reuters",
+   "role": "로이터 통신 공식 계정",
+   "time_et": "2026-11-30 13:40",
+   "text": "German cybersecurity agency examines claim RSA-2048 encryption was cracked https://t.co/6EXHvCRIvn",
+   "ko": "독일 사이버보안청(BSI), RSA-2048 해독 주장 검토 착수(로이터)",
+   "url": "https://x.com/Reuters/status/2127472823392206897",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 135223,
+   "likes": 517
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-11-30 10:02",
+   "text": "BREAKING: Anthropic, $ANT, has delayed work on creating its next model by 'at least' six weeks in order to bolster its safety and security, per FT",
+   "ko": "앤트로픽, 안전·보안 강화를 위해 다음 모델 개발을 최소 6주 연기(FT)",
+   "url": "https://x.com/unusual_whales/status/2127417933123191054",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 168424,
+   "likes": 589
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 12:09",
+   "text": "BREAKING: Anthropic stock, $ANT, surges over +10% and rises above $101/share.\n\nThe stock is now +22% above its IPO price. https://t.co/U6fLFV61u9",
+   "ko": "앤트로픽 주가 +10% 넘게 올라 101달러 돌파, 공모가 대비 +22%",
+   "url": "https://x.com/KobeissiLetter/status/2127449897418809430",
+   "media": [
+    "https://pbs.twimg.com/media/HYY4Z_9WIAA7Mus.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 192064,
+   "likes": 1773
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 07:56",
+   "text": "BREAKING: Tesla stock, $TSLA, surges over +6% on reports that the company is moving toward an all-stock merger with SpaceX, $SPCX, by as soon as year-end. https://t.co/LUOVj0M3dM",
+   "ko": "테슬라 +6% 넘게 급등 — 스페이스X와 연내 전액 주식 합병 추진 보도",
+   "url": "https://x.com/KobeissiLetter/status/2127386290718994748",
+   "media": [
+    "https://pbs.twimg.com/media/HYX-jntX0AATBrx.jpg"
+   ],
+   "media_note": "이미지·차트 1장",
+   "views": 483653,
+   "likes": 6050
+  },
+  {
+   "author": "Investing.com",
+   "handle": "@Investingcom",
+   "role": "금융 뉴스 매체",
+   "time_et": "2026-11-30 09:20",
+   "text": "⚠️BREAKING:\n\nIRANIAN RIAL PLUNGES PAST 3 MILLION PER US DOLLAR FOR THE FIRST TIME\n\n🇺🇸🇮🇷",
+   "ko": "이란 리알화 사상 처음 달러당 300만 리알 돌파",
+   "url": "https://x.com/Investingcom/status/2127407370301067344",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 38411,
+   "likes": 222
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-11-30 09:05",
+   "text": "Watch: US Bombs Chinese-Owned Bulk Carrier That It Says Attempted To Run Iran Blockade https://t.co/XsmwmEFilt",
+   "ko": "미국, 이란 봉쇄를 뚫으려던 중국 소유 벌크선 폭격(영상)",
+   "url": "https://x.com/zerohedge/status/2127403638943252584",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 73384,
+   "likes": 366
+  },
+  {
+   "author": "Sam Altman",
+   "handle": "@sama",
+   "role": "오픈AI CEO",
+   "time_et": "2026-11-30 14:16",
+   "text": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
+   "ko": "올트먼 'ChatGPT 출시 4주년 — 다음 4년이 기대되지만 우려도 더 크다'",
+   "url": "https://x.com/sama/status/2127481816756216165",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 308954,
+   "likes": 7446
+  }
+ ],
+ "pick": {
+  "index": 13,
+  "reason": "예측시장이 12/9 FOMC 0.25%p 인상 확률을 95%로 반영 — 같은 날 10년물 4.97%·달러인덱스 2025년 3월 이후 최고(18·19·15번)와 이어지는 이번 주 최대 거시 변수.\n월가 2027년 S&P 목표 8,700과 함께 '인상해도 강세장' 논리(모건스탠리·애크먼·톰 리, 7·22·23번)를 한 장면으로 묶기 좋음."
+ }
+}
