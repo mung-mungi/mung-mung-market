@@ -6938,6 +6938,38 @@
   "has_detail": false
  },
  {
+  "id": "e441",
+  "date": "2026-11-30",
+  "month": "2026-11",
+  "category": "이란 전쟁·유가",
+  "title": "브렌트 월요일 아시아장 96달러대로 반등 — 그래도 11월 약 20% 내려 6월 이후 첫 월간 하락",
+  "summary": "브렌트유가 월요일 아시아장에서 0.8% 오른 배럴당 96.20달러, 서부텍사스유가 1.1% 오른 83.97달러에 거래됐습니다(로이터). 두 유종 모두 10월 110달러를 넘던 고점에서 11월에만 약 20% 내려 6월 이후 첫 월간 하락을 앞두고 있습니다. 걸프 산유국 원유 수출이 9~10월 하루 약 1,500만 배럴로 전쟁 전 수준을 회복한 것이 하락 이유로 꼽힙니다. 이란이 단속 대상 선박 목록에 선박 간 환적용 예인선까지 넣고 후티가 사우디 가스시설을 공격했다고 밝혀 낙폭은 제한되는 모습입니다.",
+  "nasdaq_pct": null,
+  "mkt_note": "장 전",
+  "status": "발생",
+  "source_url": "https://www.arabnews.com/energy/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-3014557",
+  "media": "로이터(아랍뉴스 게재)",
+  "tier": "small",
+  "thread": "유가·공급 대응",
+  "has_detail": false
+ },
+ {
+  "id": "e442",
+  "date": "2026-11-30",
+  "month": "2026-11",
+  "category": "이란 전쟁·유가",
+  "title": "이란, 호르무즈 선박 '이중 타격' — 두 달 새 6척 이상 거듭 피격, 10~11월 공격 50건 넘어",
+  "summary": "위기분석업체 EOS 리스크그룹 자료에 따르면 지난 두 달 동안 이란이 같은 배를 여러 차례 때린 사례가 최소 6척입니다(알자지라). 아드녹 소유 유조선 나비그8 메시는 세 번 맞은 것으로 보입니다. 로이즈리스트 집계로 10~11월 선박 공격은 50건이 넘고, 파이낸셜타임스는 2월 말 개전 이후 가장 많은 수준이라고 전했습니다. 불타는 유조선 장면으로 해운사를 겁줘 해협을 사실상 막으려는 전략이라는 해석이 나와 운임·보험료 부담이 이어질 수 있습니다.",
+  "nasdaq_pct": null,
+  "mkt_note": "장 전",
+  "status": "진행중",
+  "source_url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz",
+  "media": "알자지라",
+  "tier": "small",
+  "thread": "호르무즈 해상 충돌",
+  "has_detail": false
+ },
+ {
   "id": "e27",
   "date": "2026-12-09",
   "month": "2026-12",
