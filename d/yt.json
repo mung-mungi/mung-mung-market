@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "iXktDPYky-o",
+   "title": "데드캣 바운스가 뭐길래? 지금 반등, 진짜 바닥일까 #shorts",
+   "published": "2026-11-29T22:30:35+00:00",
+   "url": "https://www.youtube.com/shorts/iXktDPYky-o",
+   "short": true,
+   "thumb": "https://i.ytimg.com/vi/iXktDPYky-o/mqdefault.jpg"
+  },
+  {
    "id": "sXZ1zkKMOOE",
    "title": "데드캣 바운스일까? 반도체 -42% 뒤 반등, 실적은 좋은데 왜 빠졌나 | 속슬·엔비디아",
    "published": "2026-11-29T14:42:45+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/watch?v=280_CP00ccQ",
    "short": false,
    "thumb": "https://i.ytimg.com/vi/280_CP00ccQ/mqdefault.jpg"
-  },
-  {
-   "id": "3zpJ_7kY9Os",
-   "title": "앤트로픽 역대 최대 상장 날, AMD 공매도 보고서가 나왔다",
-   "published": "2026-11-20T07:07:37+00:00",
-   "url": "https://www.youtube.com/watch?v=3zpJ_7kY9Os",
-   "short": false,
-   "thumb": "https://i.ytimg.com/vi/3zpJ_7kY9Os/mqdefault.jpg"
   }
  ]
 }
