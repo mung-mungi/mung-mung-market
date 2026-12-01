@@ -2969,5 +2969,156 @@
     "u": "https://www.cbsnews.com/live-updates/iran-war-us-military-ai-weapons-oil/"
    }
   ]
+ },
+ "e452": {
+  "updated": "12.01 22:40",
+  "lead": "아이젠코트 의원이 베넷·라피드와 연정 협약에 합의해, 네타냐후를 뺀 새 정부가 일요일 조각 시한을 앞두고 한 걸음 다가섰습니다. 다만 과반(61석)을 채우려면 초정통파 정당 등 추가 지지가 필요하고, 네타냐후는 집회로 맞서고 있습니다.",
+  "blocks": [
+   {
+    "k": "어떻게 여기까지 왔나",
+    "type": "steps",
+    "items": [
+     [
+      "10.27",
+      "총선 — 네타냐후 블록 53석, 아이젠코트 쪽 48석, 아랍계 19석으로 누구도 과반 못 넘김"
+     ],
+     [
+      "11.8",
+      "헤르초그 대통령, 67명 추천받은 아이젠코트에게 조각 공식 위임(28일, 14일 연장 가능)"
+     ],
+     [
+      "11.17",
+      "크네세트 의장에 아이젠코트 진영 카하나 선출(66대 52)"
+     ],
+     [
+      "11.22~29",
+      "리쿠드와 통합정부 협상 — 네타냐후 먼저 총리 순번제 요구로 합의 없이 끝남"
+     ],
+     [
+      "11.30",
+      "트럼프 \"새 정부 서기 전 이란 공습 안 돼\", 베넷 \"쟁점 90% 합의\""
+     ],
+     [
+      "12.1",
+      "야샤르·베야하드(라피드 포함) 연정 협약 서명 합의"
+     ]
+    ]
+   },
+   {
+    "k": "쟁점, 어디까지 왔나",
+    "type": "conds",
+    "note": "보도를 바탕으로 한 우리 판단입니다.",
+    "items": [
+     {
+      "n": "핵심 동맹",
+      "s": "진전",
+      "t": "베넷·라피드와 연정 협약에 합의했고, 골란 민주당 대표도 전폭 지지를 밝혔습니다"
+     },
+     {
+      "n": "과반 61석",
+      "s": "미정",
+      "t": "채널12 보도로는 유대토라연합이 징집 틀을 받아들여야 하고, 아랍계 정당 지지에 기대는 문제에는 베넷이 입장을 밝히지 않았습니다"
+     },
+     {
+      "n": "시한",
+      "s": "쟁점",
+      "t": "조각 시한은 일요일이고 14일 한 차례 연장할 수 있습니다. 아이젠코트는 시한을 지키겠다고 했습니다"
+     },
+     {
+      "n": "네타냐후 대응",
+      "s": "쟁점",
+      "t": "\"싸움 없이 물러나지 않겠다\"며 극우 동맹과 함께 의회 앞 집회를 촉구했습니다"
+     }
+    ]
+   },
+   {
+    "k": "누가 뭐라 했나",
+    "type": "quotes",
+    "items": [
+     {
+      "who": "아이젠코트",
+      "role": "야샤르 대표",
+      "say": "모든 이스라엘인에게 필요한 변화를 이루는 데 그 어느 때보다 가까워졌다",
+      "media": "VIN뉴스",
+      "src": "https://vinnews.com/2026/12/01/eisenkot-reaches-coalition-deal-with-bennett-lapid-in-step-toward-forming-new-israeli-government/"
+     },
+     {
+      "who": "라피드",
+      "role": "예시 아티드 대표",
+      "say": "우리는 정부를 세울 것이고, 이스라엘은 더 나아질 것이다",
+      "media": "VIN뉴스",
+      "src": "https://vinnews.com/2026/12/01/eisenkot-reaches-coalition-deal-with-bennett-lapid-in-step-toward-forming-new-israeli-government/"
+     },
+     {
+      "who": "네타냐후",
+      "role": "과도정부 총리",
+      "say": "싸움 없이 물러나지 않겠다",
+      "media": "유로뉴스(AFP)",
+      "src": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says"
+     },
+     {
+      "who": "리베르만",
+      "role": "이스라엘 베이테누 대표",
+      "say": "네타냐후는 상대가 정부를 꾸릴 때만 통합을 떠올린다",
+      "media": "ANI(트리뷴)",
+      "src": "https://www.tribuneindia.com/news/world/israel-opposition-parties-reach-coalition-agreement-setback-for-incumbent-netanyahus-govt/"
+     }
+    ]
+   },
+   {
+    "k": "시장과 어떻게 이어지나",
+    "type": "text",
+    "text": "트럼프는 이스라엘 새 정부가 서기 전에는 이란 공습을 하지 않겠다고 했습니다. 그래서 정부 구성 속도가 공습 재개 시점의 시계 역할을 합니다. 같은 날 혁명수비대가 유조선 3척 기뢰 피격을 주장해 브렌트가 92달러 근처로 반등한 만큼, 정부 출범 뒤 공습 논의가 다시 붙으면 유가와 12월 연준 회의 앞 금리 부담으로 이어질 수 있다는 것이 우리 판단입니다."
+   },
+   {
+    "k": "시나리오",
+    "type": "scen",
+    "items": [
+     {
+      "h": "시한 안 출범",
+      "c": "up",
+      "t": "유대토라연합 등과 합의해 의회 신임을 받으면 네타냐후 시대가 끝나고, 이란 공습 결정은 새 정부와 트럼프의 조율로 넘어갈 수 있습니다."
+     },
+     {
+      "h": "연장·지연",
+      "c": "dn",
+      "t": "과반을 못 채우면 14일 연장으로 가고, 그동안 네타냐후 과도정부가 이어져 공습 일정이 더 흐려질 수 있습니다."
+     }
+    ],
+    "con": "반대 시각 — 새 정부가 서도 아이젠코트 역시 이란 핵 위협에 강경해, 공습 가능성 자체는 크게 바뀌지 않는다는 시각도 있습니다."
+   },
+   {
+    "k": "다음 볼 것",
+    "type": "list",
+    "items": [
+     "일요일 조각 시한 — 의회 신임 투표 날짜 발표 여부",
+     "유대토라연합의 징집 틀 수용 여부",
+     "네타냐후 지지 집회 규모와 리쿠드 대응",
+     "트럼프·아이젠코트 통화 뒤 미국의 공습 일정 언급"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "media": "유로뉴스",
+    "t": "아이젠코트, 핵심 파트너와 연정 합의",
+    "u": "https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says"
+   },
+   {
+    "media": "아랍뉴스(AFP)",
+    "t": "베넷·라피드와 연정 합의",
+    "u": "https://www.arabnews.com/middle-east/israels-eisenkot-agrees-coalition-deal-with-key-partners-bennett-lapid-3014753"
+   },
+   {
+    "media": "VIN뉴스",
+    "t": "채널12 인용 장관직·조건",
+    "u": "https://vinnews.com/2026/12/01/eisenkot-reaches-coalition-deal-with-bennett-lapid-in-step-toward-forming-new-israeli-government/"
+   },
+   {
+    "media": "인슈어런스저널(로이터)",
+    "t": "혁명수비대 \"유조선 3척 기뢰 피격\"",
+    "u": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+   }
+  ]
  }
 }
