@@ -6938,6 +6938,23 @@
   "has_detail": false
  },
  {
+  "id": "e449",
+  "date": "2026-11-30",
+  "month": "2026-11",
+  "category": "이란 전쟁·유가",
+  "title": "후티 드론, 사우디 카미스무샤이트 가스시설 겨냥 — 작은 불, 1일 아침엔 리야드 향한 순항미사일 2발 요격",
+  "summary": "사우디 주도 연합군 알말리키 대변인은 월요일 저녁 후티가 남서부 카미스무샤이트의 민간 가스시설을 공격하려 했고, 불은 작게 났으며 운영에는 지장이 없다고 밝혔습니다(아랍뉴스). 화요일 아침에는 리야드 쪽을 향한 순항미사일 2발과 남부를 노린 드론 6대를 파괴했다고 덧붙였습니다. 그는 \"민간인과 민간 시설을 노리면 단호하게 대응하겠다\"고 경고했습니다. 사우디 에너지 시설을 겨냥한 공격이 이어지고 있지만 이번에는 생산 차질이 보고되지 않았습니다.",
+  "nasdaq_pct": 1.45,
+  "mkt_note": "나스닥 +1.45%",
+  "status": "진행중",
+  "source_url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
+  "media": "아랍뉴스",
+  "tier": "small",
+  "thread": "후티-사우디 전선",
+  "has_detail": false,
+  "time": "14:40"
+ },
+ {
   "month": "2026-11",
   "nasdaq_pct": 1.45,
   "mkt_note": "나스닥 +1.45%",
@@ -7033,6 +7050,22 @@
   "source_url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
   "media": "CBS·CNN",
   "id": "e446"
+ },
+ {
+  "id": "e448",
+  "date": "2026-11-30",
+  "month": "2026-11",
+  "category": "이란 전쟁·유가",
+  "title": "이란, 러시아 '페르시아만 집단안보' 제안 원칙적 환영 — 12월 모스크바 회의 거론",
+  "summary": "이란 외무부 바가에이 대변인은 월요일 브리핑에서 러시아가 내놓은 호르무즈 해협 안보 구상을 \"원칙적으로 환영한다\"고 말했습니다(ANI). 그는 역내 안보는 \"역외 세력의 영향력과 파괴적 압력\"에서 벗어나야 한다며 미국 주도 해협 관리에 선을 그었습니다. 러시아 측은 걸프 국가·이란·이라크가 수정안에 동의했다고 밝혔고, 12월 러시아-걸프협력포럼 틀의 모스크바 회의가 거론됩니다. 미국과의 직접 협상이 막힌 사이 해협 문제를 러시아 중재 쪽으로 넓히려는 움직임이라 협상 경로가 더 복잡해질 수 있습니다.",
+  "nasdaq_pct": 1.45,
+  "mkt_note": "나스닥 +1.45%",
+  "status": "진행중",
+  "source_url": "https://www.tribuneindia.com/news/conflict/iran-backs-russias-hormuz-security-proposal-opposes-influence-destructive-pressure-from-outside-in-region",
+  "media": "ANI(트리뷴 인디아)",
+  "tier": "small",
+  "thread": "이란 해협 협상",
+  "has_detail": false
  },
  {
   "id": "e444",
