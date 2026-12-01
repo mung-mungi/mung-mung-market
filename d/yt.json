@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "voUzhTF3Tpg",
+   "title": "장부는 적자, 통장은 흑자 | 앤트로픽 상장 서류로 본 AI 가계부",
+   "published": "2026-12-01T13:31:44+00:00",
+   "url": "https://www.youtube.com/watch?v=voUzhTF3Tpg",
+   "short": false,
+   "thumb": "https://i.ytimg.com/vi/voUzhTF3Tpg/mqdefault.jpg"
+  },
+  {
    "id": "XtBVWMhjZBY",
    "title": "미국 정부 빚, 왜 찜찜할까? 대출로 보면 바로 이해돼요 #shorts",
    "published": "2026-11-30T12:30:31+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/shorts/vHM4XQMnU48",
    "short": true,
    "thumb": "https://i.ytimg.com/vi/vHM4XQMnU48/mqdefault.jpg"
-  },
-  {
-   "id": "s_78ERQSPKE",
-   "title": "죽다 살아난 나스닥, 악재 세 방에도 왜 말아 올렸을까? | 미국증시 시황",
-   "published": "2026-11-26T12:48:01+00:00",
-   "url": "https://www.youtube.com/watch?v=s_78ERQSPKE",
-   "short": false,
-   "thumb": "https://i.ytimg.com/vi/s_78ERQSPKE/mqdefault.jpg"
   }
  ]
 }
