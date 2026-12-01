@@ -1,0 +1,728 @@
+{
+ "req": "12/1(화) 뉴욕장(미 동부 15:40 무렵까지, 장 마감 전) — 젠슨 황 의회 증언·엔비디아 +3%·CFO 'AI 설비투자 정점 아님'·트럼프 '엔비디아 개입이 시장 붕괴 막아', 10년물 5% 재돌파·ISM 제조업·JOLTS 예상 상회·12월 인상 확률, S&P500 7,400 회복·200일선, 마이크론 메모리 부족 2028년까지·반도체 강세, 앤트로픽 +51%, 오픈AI 투자 유치 난항, 아마존 에르고·AWS 베라 루빈, 엔비디아-스페이스X 우주 데이터센터, 트럼프 이란 합의 중단·유가 급등 — 영향력 있는 계정만, 루머·익명·밈 제외 (수요일 05:30 KST = 미 동부 화요일 15:30, 화요일 장후 실적은 아직 나오기 전이며 월요일 장후 AI 밸류체인 실적 반응 게시물은 확인되지 않음)",
+ "at": "2026-12-02T05:39:50+09:00",
+ "by": "그록봇",
+ "posts": [
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-11-30 15:55",
+   "text": "SPACEX $SPCX TO USE BLOOM ENERGY $BE SYSTEMS AT MASSIVE TEXAS DATA CENTER - Bloomberg https://t.co/CRNUsmaasS",
+   "ko": "블룸버그: 스페이스X가 텍사스 대형 데이터센터에 블룸에너지 연료전지 시스템 사용",
+   "url": "https://x.com/StockMKTNewz/status/2127506820113588551",
+   "media": [
+    "https://pbs.twimg.com/media/HYZsIE_XgAAnkDx.jpg"
+   ],
+   "media_note": "기사 대표 이미지",
+   "views": 70205,
+   "likes": 1085
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 16:01",
+   "text": "BREAKING: The Nasdaq Composite closes the day up +1.5%, now up +9% from its November 20th low.\n\nUS stocks added over +$400 billion worth of market cap today. https://t.co/UKqbQrnfr6",
+   "ko": "11/30(월) 나스닥 종합 +1.5% 마감, 11/20 저점 대비 +9% — 하루 새 시가총액 4,000억 달러 증가",
+   "url": "https://x.com/KobeissiLetter/status/2127508227999010880",
+   "media": [
+    "https://pbs.twimg.com/media/HYZtdLAW4AEfjeC.jpg"
+   ],
+   "media_note": "나스닥 종합지수 차트",
+   "views": 226149,
+   "likes": 2685
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-11-30 16:58",
+   "text": "Inflationary pressures are surging in the US manufacturing sector:\n\nThe Richmond Fed Manufacturing Index's prices paid component jumped +0.5 percentage points in November, to an annualized 7.6%, its highest since February 2023.\n\nThis marks the 4th consecutive monthly acceleration in manufacturing input-cost growth.\n\nPrices paid have now risen +5.4 percentage points since February 2025 and exceeds every peak recorded this century, except for the 2021-2022 inflation surge.\n\nThis adds to already elevated manufacturing input costs, potentially weighing on profit margins further or forcing businesses to pass higher costs on to customers.\n\nUS manufacturing inflation is heating up.",
+   "ko": "리치먼드 연은 제조업 지수 '지불 가격' 11월 연율 7.6%로 2023년 2월 이후 최고, 4개월 연속 가속",
+   "url": "https://x.com/KobeissiLetter/status/2127522661966229863",
+   "media": [
+    "https://pbs.twimg.com/media/HYYQaORWsAAiym7.jpg"
+   ],
+   "media_note": "리치먼드 연은 지불 가격 추이 차트",
+   "views": 159257,
+   "likes": 729
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-11-30 17:28",
+   "text": "Bloom Energy $BE stock is up by almost 20% following this news https://t.co/DAhNf6ha04 https://t.co/qEOyjX4dWp",
+   "ko": "스페이스X 소식에 블룸에너지(BE) 주가 약 20% 상승",
+   "url": "https://x.com/StockMKTNewz/status/2127530300330721741",
+   "media": [
+    "https://pbs.twimg.com/media/HYaBgiRWQAAvL33.jpg"
+   ],
+   "media_note": "BE 주가 차트",
+   "views": 44182,
+   "likes": 347
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 03:09",
+   "text": "$NVDA $BABA - REUTERS UNCOVERS $13.3 BILLION IN NVIDIA CHIP DEALS LINKED TO CHINA\n\nInternal records reviewed by Reuters reveal $13.3 billion in contracts and transactions involving Megaspeed and advanced Nvidia AI hardware, including deals with an Alibaba subsidiary.\n\nThe documents cover 110 contract approvals from 2024–2025, including a $2.12 billion deposit and a $1.52 billion order linked to Nvidia Blackwell computing systems.\n\nMegaspeed also worked with suppliers connected to blacklisted Chinese server manufacturer Inspur.\n\nWashington blacklisted Megaspeed and Alibaba subsidiary Apex on November 23 over concerns about potential chip diversion.\n\nHowever, Reuters found no evidence in these records that the hardware reached China or that Chinese firms accessed it remotely.\n\nNvidia says it is cooperating with congressional investigations and reviewing its supplier relationships.",
+   "ko": "로이터: 메가스피드 연루 엔비디아 칩 거래 133억 달러 확인, 알리바바 자회사 거래 포함",
+   "url": "https://x.com/DeItaone/status/2127676387167261118",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 202342,
+   "likes": 862
+  },
+  {
+   "author": "Bespoke",
+   "handle": "@bespokeinvest",
+   "role": "시장 리서치 업체(Bespoke)",
+   "time_et": "2026-12-01 06:50",
+   "text": "US equity futures are higher again, with Nasdaq futures up the most at 1%+.\n\n$DIA $SPY $QQQ https://t.co/RvdRobQF08",
+   "ko": "12/1(화) 미 증시 선물 상승, 나스닥 선물 +1% 이상",
+   "url": "https://x.com/bespokeinvest/status/2127732145741615418",
+   "media": [
+    "https://pbs.twimg.com/media/HYc5G_3W0AAEDKI.jpg"
+   ],
+   "media_note": "선물 등락 표",
+   "views": 6739,
+   "likes": 15
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-12-01 07:17",
+   "text": "Chips are replacing oil as the backbone of the dollar, per Deutsche Bank.\n\nFor the first time, global chip trade exceeds oil and gas trade. But Deutsche warns the \"chip-dollar\" is riskier than the petrodollar, since it rides on volatile tech stocks.",
+   "ko": "도이체방크: 세계 반도체 교역이 처음으로 석유·가스 교역을 넘어 — '칩 달러'는 페트로달러보다 위험",
+   "url": "https://x.com/unusual_whales/status/2127738733873029526",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 186349,
+   "likes": 2437
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 07:30",
+   "text": "U.S. CYBER MONDAY ONLINE SPENDING HITS $15.6 BILLION, UP 9.5%\n\nU.S. consumers spent a record $15.6 billion online on Cyber Monday, an increase of 9.5% year over year, according to Adobe Analytics.\n\nTotal online spending during the five-day Cyber Week shopping period reached $48.6 billion, up 9.9% from 2025.\n\nThe figures highlight strong consumer demand during the holiday shopping season, despite persistent inflation and economic uncertainty.",
+   "ko": "어도비: 사이버먼데이 온라인 지출 156억 달러(+9.5%) 사상 최대, 사이버위크 5일 486억 달러(+9.9%)",
+   "url": "https://x.com/DeItaone/status/2127742108177948842",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 132311,
+   "likes": 368
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 08:06",
+   "text": "*US 10-YEAR TREASURY YIELD TOPS 5% FOR FIRST TIME SINCE NOV. 20, UP 8.57 BPS TO 5.012%\n\n*US 2-YEAR TREASURY YIELD HITS HIGHEST SINCE NOV. 20, UP 5.6 BPS TO 4.791%",
+   "ko": "미 10년물 국채금리 11/20 이후 처음 5% 돌파(5.012%), 2년물 4.791%",
+   "url": "https://x.com/DeItaone/status/2127751149767823652",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 133580,
+   "likes": 376
+  },
+  {
+   "author": "Liz Ann Sonders",
+   "handle": "@LizAnnSonders",
+   "role": "찰스 슈왑 수석 투자전략가",
+   "time_et": "2026-12-01 08:09",
+   "text": "S&P 500 finished November on high note, rising 0.7% yesterday, but still posted third consecutive monthly loss and second worst of year\n[Past performance is no guarantee of future results] https://t.co/yZS68nFVwv",
+   "ko": "S&P500 11월 마지막 날 +0.7%로 마쳤지만 3개월 연속 월간 하락, 올해 두 번째로 나쁜 달",
+   "url": "https://x.com/LizAnnSonders/status/2127752036062249009",
+   "media": [
+    "https://pbs.twimg.com/media/HYdLM0sW8AAZMs7.jpg"
+   ],
+   "media_note": "S&P500 월간 수익률 차트",
+   "views": 11078,
+   "likes": 26
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 08:25",
+   "text": "BREAKING: The White House says President Trump's comments about the US government taking an equity stake in Nvidia, $NVDA, \"should be taken seriously.\"\n\nWhite House officials said Trump often looks for \"theoretical opportunities to get taxpayer returns from private businesses that are seeking government support,\" per Semafor.\n\nNvidia extends gains to nearly +5% on the day.",
+   "ko": "백악관: 트럼프의 '엔비디아 지분 보유' 발언은 진지하게 받아들여야 한다(세마포)",
+   "url": "https://x.com/KobeissiLetter/status/2127755910067933567",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 361932,
+   "likes": 2508
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-12-01 08:49",
+   "text": "*NVIDIA HAS NOT SOLD RESTRICTED CHIPS TO CHINA\n\n*HUANG: I DID NOT BELIEVE SHE A CHINESE INTELLIGENCE ASSET\n\n*NVIDIA HAS COMPLIED WITH ALL EXPORT CONTROLS: CEO SAYS\n\n*JENSEN HUANG: US WINNING AI COMPETITION VITAL FOR NATL SECURITY https://t.co/2HE6uez1UQ",
+   "ko": "젠슨 황 '엔비디아는 제한된 칩을 중국에 판 적 없다, 수출 통제 모두 준수, AI 경쟁 승리는 국가안보에 필수'",
+   "url": "https://x.com/zerohedge/status/2127762106757902595",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 128478,
+   "likes": 744
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 08:52",
+   "text": "NVIDIA'S HUANG: I TAKE FULL RESPONSIBILITY FOR MISTAKES AND AM DEEPLY SORRY\n\nNVIDIA'S HUANG: I DO NOT BELIEVE THAT I EVER PROVIDED SENSITIVE OR CONFIDENTIAL INFORMATION ABOUT NVIDIA OR ANYTHING ELSE TO ALICE HUANG",
+   "ko": "젠슨 황 '실수에 전적인 책임, 깊이 사과 — 앨리스 황에게 민감 정보 준 적 없다'",
+   "url": "https://x.com/DeItaone/status/2127762832523476997",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 151441,
+   "likes": 482
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 08:58",
+   "text": "BREAKING: Jensen Huang's prepared statement for today's congressional testimony has been released.\n\nFull statement below: https://t.co/QZtJB7hkPV",
+   "ko": "젠슨 황 의회 증언 사전 서면 진술 전문 공개",
+   "url": "https://x.com/KobeissiLetter/status/2127764199422009645",
+   "media": [
+    "https://pbs.twimg.com/media/HYdV_lOXAAAm3ry.jpg",
+    "https://pbs.twimg.com/media/HYdV_lnWgAAgitE.jpg",
+    "https://pbs.twimg.com/media/HYdV_lJWYAALliO.jpg",
+    "https://pbs.twimg.com/media/HYdV_lkW4AA8LkR.jpg",
+    "https://pbs.twimg.com/media/HYdV_lLWIAAZrto.jpg"
+   ],
+   "media_note": "진술서 전문 이미지 5장",
+   "views": 598801,
+   "likes": 4829
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 09:02",
+   "text": "SUMMARY OF JENSEN HUANG'S STATEMENT TO CONGRESS:\n\n1. Nvidia has \"complied with all applicable US export control and national security laws\"\n\n2. Megaspeed \"did not divert chips to China,\" to the best of his knowledge\n\n3. Does not believe he ever provided \"sensitive or confidential information\" to Alice Huang\n\n4. Did not believe Alice Huang was a Chinese spy and never received an intelligence briefing about her\n\n5. Admits to being unfaithful to his wife, stating, \"I take full responsibility for these mistakes, and I am deeply sorry\"\n\n6. Warns against surrendering AI infrastructure leadership to China, stating, \"America must win the global AI competition\"\n\nFollow us @KobeissiLetter for real time analysis as this develops.",
+   "ko": "젠슨 황 의회 진술 요약 — 수출 통제 준수, 메가스피드 중국 우회 없음, 앨리스 황에게 민감 정보 제공 안 함 등",
+   "url": "https://x.com/KobeissiLetter/status/2127765395704619064",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 365905,
+   "likes": 3960
+  },
+  {
+   "author": "Charlie Bilello",
+   "handle": "@charliebilello",
+   "role": "크리에이티브 플래닝 리서치 총괄",
+   "time_et": "2026-12-01 09:12",
+   "text": "The US Bond Market has now been in a drawdown for 76 months, by far the longest in history. https://t.co/Rc15k0SWjh",
+   "ko": "미국 채권시장 고점 대비 하락(드로다운) 76개월째, 역사상 최장",
+   "url": "https://x.com/charliebilello/status/2127767735413178513",
+   "media": [
+    "https://pbs.twimg.com/media/HYdZb6EWoAAxlw4.png"
+   ],
+   "media_note": "미국 채권 드로다운 차트",
+   "views": 36783,
+   "likes": 325
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-12-01 09:17",
+   "text": "The US Army wants to turn its bases into AI data center sites, per BI.\n\nIt's offering long-term leases at bases including Fort Bragg, but there's a catch: proposals must include power plants. Data center-only bids won't be considered.",
+   "ko": "미 육군, 기지를 AI 데이터센터 부지로 장기 임대 추진 — 발전소 포함 제안만 받음(BI)",
+   "url": "https://x.com/unusual_whales/status/2127768933071503857",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 200610,
+   "likes": 1776
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 09:31",
+   "text": "NVIDIA SHARES UP 3.3%; JENSEN HUANG ISSUES STATEMENT AHEAD OF HEARING",
+   "ko": "엔비디아 주가 +3.3%, 젠슨 황 청문회 앞두고 성명 발표",
+   "url": "https://x.com/DeItaone/status/2127772532673741280",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 103684,
+   "likes": 249
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 09:36",
+   "text": "BREAKING: US oil prices surge nearly +5% to $86/barrel on reports that Israel came close to launching new strikes on Iran this week. https://t.co/43Getx47M4",
+   "ko": "이스라엘의 이란 추가 공습 임박 보도에 미 유가 약 5% 급등, 배럴당 86달러",
+   "url": "https://x.com/KobeissiLetter/status/2127773788397805646",
+   "media": [
+    "https://pbs.twimg.com/media/HYde-_hXwAAv13m.jpg"
+   ],
+   "media_note": "WTI 유가 차트",
+   "views": 222973,
+   "likes": 1975
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 09:39",
+   "text": "$NVDA - *NVIDIA CFO SEES NO DATA SUGGESTING AI CAPEX WILL PEAK IN 2027 OR 2028\n\nNVIDIA CFO SEES $2.5 TRILLION IN EXECUTION NEEDS OVER COMING YEARS\n\nNVIDIA CFO SAYS HYPERSCALERS, CLOUD PROVIDERS CONTINUE ON GROWTH TRAJECTORY\n\nNVIDIA CFO SAYS COMPANY HAS CONTINUED TO EXECUTE WELL DESPITE EVENTFUL PAST TWO WEEKS",
+   "ko": "엔비디아 CFO 'AI 설비투자가 2027·2028년에 정점이라는 데이터 없다, 향후 2.5조 달러 수요'",
+   "url": "https://x.com/DeItaone/status/2127774601790804143",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 170422,
+   "likes": 746
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 09:44",
+   "text": "NVIDIA CFO: NEW US EXPORT CONTROLS HAVE NOT CHANGED ITS GROWTH FORECAST FOR NEXT FISCAL YEAR, WITH DEMAND STILL EXCEEDING SUPPLY",
+   "ko": "엔비디아 CFO '새 수출 통제로 다음 회계연도 성장 전망 안 바뀜, 수요가 공급 초과'",
+   "url": "https://x.com/DeItaone/status/2127775868101824833",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 113648,
+   "likes": 364
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-12-01 10:00",
+   "text": "ISM Mfg Nov 55.4, Exp. 55.0, Last 55.5\n\nPrices Paid 70.2, Exp. 71.0\nNew Orders 56.9, Exp. 55.0\nEmployment 54.2, Exp. 52.2",
+   "ko": "11월 ISM 제조업 55.4(예상 55.0), 신규주문 56.9·고용 54.2 예상 상회, 지불가격 70.2",
+   "url": "https://x.com/zerohedge/status/2127779995112386817",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 57966,
+   "likes": 156
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-12-01 10:01",
+   "text": "JOLTS Job Openings 7.739MM, Exp. 7.432MM, Last 7.525MM",
+   "ko": "10월 JOLTS 구인 773.9만 건(예상 743.2만 건) 상회",
+   "url": "https://x.com/zerohedge/status/2127780241598816408",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 67568,
+   "likes": 219
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 10:04",
+   "text": "BREAKING: The S&P 500 surges above 7,400 for the first time since November 19th, now up +7.5% from its low.\n\nAs we stated on November 20th: the “doomers” sound smart, but those who ignore the noise make money. https://t.co/vepU2gLzC5",
+   "ko": "S&P500 11/19 이후 처음 7,400 돌파, 저점 대비 +7.5%",
+   "url": "https://x.com/KobeissiLetter/status/2127780910028169442",
+   "media": [
+    "https://pbs.twimg.com/media/HYdlYi7WwAA9XZh.jpg"
+   ],
+   "media_note": "S&P500 차트",
+   "views": 276506,
+   "likes": 3932
+  },
+  {
+   "author": "Nick Timiraos",
+   "handle": "@NickTimiraos",
+   "role": "WSJ 수석 경제 기자",
+   "time_et": "2026-12-01 10:07",
+   "text": "A firming job market: The increase in job openings in October brought the three-month average in unfilled postings to its highest level in more than two years. \n\nThe number of openings for every person counted as unemployed rose to 1.1, the highest since May 2024. https://t.co/fQ5RitlWZ1",
+   "ko": "WSJ 연준 담당 기자: 구인 증가로 3개월 평균 구인 2년여 만에 최고, 실업자 1인당 구인 1.1배",
+   "url": "https://x.com/NickTimiraos/status/2127781701451399232",
+   "media": [
+    "https://pbs.twimg.com/media/HYdmJ6RWwAA5qIw.png",
+    "https://pbs.twimg.com/media/HYdmJ6hWgAARnuw.png"
+   ],
+   "media_note": "구인 건수·실업자 대비 구인 비율 차트 2장",
+   "views": 66964,
+   "likes": 244
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-12-01 10:31",
+   "text": "BREAKING: OpenAI is struggling to close its funding round, even after scaling it back, per FT.\n\nIt cut the target from $30 billion to $20 billion and the valuation from $1.4 trillion to $1.25 trillion. Investors are worried about its $13.5 billion quarterly loss.",
+   "ko": "FT: 오픈AI 투자 유치 난항 — 목표 300억→200억 달러, 기업가치 1.4조→1.25조 달러로 낮춰",
+   "url": "https://x.com/unusual_whales/status/2127787607367340378",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 288483,
+   "likes": 3351
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-12-01 10:41",
+   "text": "Nvidia, $NVDA, has announced a number of new open-weight models, including Nemotron 4, its latest frontier model for coding and agents.",
+   "ko": "엔비디아, 코딩·에이전트용 최신 오픈 모델 '네모트론 4' 등 공개",
+   "url": "https://x.com/unusual_whales/status/2127790072611156387",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 144461,
+   "likes": 1478
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 블로그",
+   "time_et": "2026-12-01 10:52",
+   "text": "JOLTS highlights:\n\n- Highest job openings since May 2024 (7.74MM)\n- Beat median est. by more than 300K for 2nd month\n- Higher than the highest estimate.\n- There are now 671K more job openings than unemployed workers: biggest delta since May 2024 (1.1x openings for every unemployed).\n- Hires and quits dropped\n- Hires less Separations for October (163K) was right on top of the payrolls change (165K), as it should be.",
+   "ko": "JOLTS 정리 — 2024년 5월 이후 최대 구인, 예상 최고치도 상회, 구인-실업자 격차 67.1만, 채용·이직은 감소",
+   "url": "https://x.com/zerohedge/status/2127792983550415097",
+   "media": [
+    "https://pbs.twimg.com/media/HYdvqehXMAA24gz.jpg",
+    "https://pbs.twimg.com/media/HYdvspNX0AA61Bd.jpg",
+    "https://pbs.twimg.com/media/HYdvvSwWQAED0JH.png",
+    "https://pbs.twimg.com/media/HYdvwz3WwAA4_S-.jpg",
+    "https://pbs.twimg.com/media/HYdv8VZWIAARwrN.jpg",
+    "https://pbs.twimg.com/media/HYdwMVGWAAAqfs8.jpg"
+   ],
+   "media_note": "JOLTS 세부 차트 6장",
+   "views": 61238,
+   "likes": 202
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 11:07",
+   "text": "U.S. TREASURY YIELDS EXTEND ADVANCE; YIELD ON 10-YEAR TREASURY NOTE LAST UP 13.01 BASIS POINTS AT 5.056%",
+   "ko": "미 10년물 금리 13bp 오른 5.056%로 상승폭 확대",
+   "url": "https://x.com/DeItaone/status/2127796782243729902",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 95226,
+   "likes": 141
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-01 11:07",
+   "text": "$AMD just posted this:\n\n“We're excited to announce a multiyear strategic partnership with Waymo, who has selected AMD embedded computing technologies, including x86 processors, to deliver a broad range of capabilities across its autonomous driving platform.”",
+   "ko": "AMD, 웨이모와 다년 전략 제휴 — 자율주행 플랫폼에 AMD 임베디드·x86 칩 채택",
+   "url": "https://x.com/StockMKTNewz/status/2127796806037721160",
+   "media": [
+    "https://pbs.twimg.com/tweet_video_thumb/HYdxnybXIAAEkkA.jpg"
+   ],
+   "media_note": "AMD 발표 움짤(GIF) 썸네일",
+   "views": 47369,
+   "likes": 358
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 11:15",
+   "text": "*TRUMP SAYS HE'S SIGNING A BIG TRADE DEAL TODAY",
+   "ko": "트럼프 '오늘 큰 무역 협정에 서명'",
+   "url": "https://x.com/DeItaone/status/2127798723816366239",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 168940,
+   "likes": 987
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 11:26",
+   "text": "A weak November has historically set the stage for a \"Santa rally.\"\n\nThe S&P 500 fell -3.1% in November, marking its worst November performance since the 2008 Financial Crisis.\n\nThis also marks its 3rd consecutive monthly decline, matching the streak recorded from February to April 2025.\n\nSince 1970, following a down November, the S&P 500 has delivered an average December gain of +3.1%.\n\nOver this period, December has posted a negative return only twice, in 1974 and 2007.\n\nThe largest December gain was +11.2% in 1991, followed by +8.6% in 1971, and +6.5% in 2010.\n\nHistory suggests the market is set for a strong rebound this month.",
+   "ko": "S&P500 11월 -3.1%로 2008년 이후 최악의 11월·3개월 연속 하락 — 약한 11월 뒤 '산타 랠리' 경향",
+   "url": "https://x.com/KobeissiLetter/status/2127801586046873916",
+   "media": [
+    "https://pbs.twimg.com/media/HYdSf6JWMAAblGq.jpg"
+   ],
+   "media_note": "약한 11월 이후 12월 수익률 표",
+   "views": 121723,
+   "likes": 717
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 11:28",
+   "text": "CBOE VOLATILITY INDEX HITS ONE-WEEK LOW; LAST DOWN 2.08 POINTS AT 19.88",
+   "ko": "변동성지수(VIX) 19.88로 1주일 최저",
+   "url": "https://x.com/DeItaone/status/2127801937408233557",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 81440,
+   "likes": 82
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 11:39",
+   "text": "*TRUMP SAYS NVIDIA INTERVENTION STOPPED A MARKET COLLAPSE",
+   "ko": "트럼프 '엔비디아 개입이 시장 붕괴를 막았다'",
+   "url": "https://x.com/DeItaone/status/2127804891225616506",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 136297,
+   "likes": 560
+  },
+  {
+   "author": "FinancialJuice",
+   "handle": "@financialjuice",
+   "role": "실시간 금융 뉴스 속보",
+   "time_et": "2026-12-01 11:59",
+   "text": "Google chief technologist for AI infrastructure Vahdat: Continuing to invest at the highest levels $GOOGL",
+   "ko": "구글 AI 인프라 책임자 바닷 '최고 수준으로 계속 투자'",
+   "url": "https://x.com/financialjuice/status/2127809946721063314",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 30621,
+   "likes": 16
+  },
+  {
+   "author": "FinancialJuice",
+   "handle": "@financialjuice",
+   "role": "실시간 금융 뉴스 속보",
+   "time_et": "2026-12-01 12:06",
+   "text": "CoreWeave CFO: Based on the current business trajectory we expect to be adjusted net income positive in the first half of 2028 as well as for full year 2028 $CRWV",
+   "ko": "코어위브 CFO '2028년 상반기·연간 조정 순이익 흑자 예상'",
+   "url": "https://x.com/financialjuice/status/2127811601658998788",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 32343,
+   "likes": 48
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 12:31",
+   "text": "Corporate insiders are rushing to buy their own stock amid the market's downturn:\n\nThe insider buy-to-sell ratio rose to 0.56 in November, its highest since May 2025.\n\nThis marks a sharp increase from July, when this figure stood at ~0.28.\n\nThis comes as ~585 US companies recorded insider purchases in November.\n\nTo put this into perspective, the long-term average is ~0.47, or ~16% below the current level.\n\nThis suggests executives see their own stocks as undervalued after the recent market pullback.\n\nCorporate executives are buying the dip.",
+   "ko": "11월 내부자 매수/매도 비율 0.56으로 2025년 5월 이후 최고, 약 585개사 내부자 매수",
+   "url": "https://x.com/KobeissiLetter/status/2127817882176192963",
+   "media": [
+    "https://pbs.twimg.com/media/HYeHFlMXwAAHZHW.jpg"
+   ],
+   "media_note": "내부자 매수/매도 비율 차트",
+   "views": 109321,
+   "likes": 490
+  },
+  {
+   "author": "Liz Ann Sonders",
+   "handle": "@LizAnnSonders",
+   "role": "찰스 슈왑 수석 투자전략가",
+   "time_et": "2026-12-01 12:35",
+   "text": "Latest 4Q2026 real GDP estimate (a “nowcast,” not a forecast) from @AtlantaFed GDPNow model is +3.1%, up from Nov. 27 read of +1.9% https://t.co/o9x2MJ8iOO",
+   "ko": "애틀랜타 연은 GDPNow 4분기 성장률 추정 +3.1%로 상향(11/27 +1.9%)",
+   "url": "https://x.com/LizAnnSonders/status/2127818807423218035",
+   "media": [
+    "https://pbs.twimg.com/media/HYeH7aVXgAIz9Ow.jpg"
+   ],
+   "media_note": "GDPNow 추이 차트",
+   "views": 9001,
+   "likes": 25
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 12:46",
+   "text": "BREAKING: Anthropic stock, $ANT, extends gains to rise above $112/share, now up +51% from its November 25th low.\n\nThe stock is now less than 3% away from hitting a new record high. https://t.co/8KcrljBZPF",
+   "ko": "앤트로픽(ANT) 112달러 넘어 11/25 저점 대비 +51%, 사상 최고가까지 3% 미만",
+   "url": "https://x.com/KobeissiLetter/status/2127821586510094611",
+   "media": [
+    "https://pbs.twimg.com/media/HYeKOhbWgAAslgF.png"
+   ],
+   "media_note": "ANT 주가 차트",
+   "views": 197657,
+   "likes": 1859
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 12:46",
+   "text": "$AMZN  - AMAZON UNVEILS ERGO AI MODEL AND NEXT-GENERATION CHIPS\n\nAmazon introduced Ergo, a frontier open-weights AI model designed for software engineering and agentic workflows, alongside new AI infrastructure.\n\nErgo will cost $1 per million input tokens and $3 per million",
+   "ko": "아마존, 코딩·에이전트용 오픈 가중치 AI 모델 '에르고'와 차세대 칩 공개",
+   "url": "https://x.com/DeItaone/status/2127821771420086568",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 107125,
+   "likes": 306
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "속보 헤드라인 계정(Walter Bloomberg)",
+   "time_et": "2026-12-01 12:53",
+   "text": "TRUMP: WE'RE NO LONGER LOOKING FOR AN AGREEMENT WITH IRAN, WE DON'T THINK WE NEED THAT ANYMORE\n\nTRUMP: NOT LOOKING FOR AN AGREEMENT WITH IRAN IN ANY WAY SHAPE OR FORM",
+   "ko": "트럼프 '이란과 더 이상 합의를 추구하지 않는다'",
+   "url": "https://x.com/DeItaone/status/2127823404208136198",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 169109,
+   "likes": 892
+  },
+  {
+   "author": "FinancialJuice",
+   "handle": "@financialjuice",
+   "role": "실시간 금융 뉴스 속보",
+   "time_et": "2026-12-01 13:08",
+   "text": "AWS and Nvidia launch EC2 P7 UltraServers with Vera Rubin $AMZN $NVDA",
+   "ko": "AWS·엔비디아, 베라 루빈 탑재 EC2 P7 울트라서버 출시",
+   "url": "https://x.com/financialjuice/status/2127827229006758264",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 27725,
+   "likes": 14
+  },
+  {
+   "author": "Reuters",
+   "handle": "@Reuters",
+   "role": "로이터 통신 공식 계정",
+   "time_et": "2026-12-01 13:20",
+   "text": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists https://t.co/LugZwvxyvu",
+   "ko": "로이터: 월가 증권사들 인플레 지속으로 연준이 2027년에도 금리 인상 예상",
+   "url": "https://x.com/Reuters/status/2127830178130764229",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 29138,
+   "likes": 29
+  },
+  {
+   "author": "FinancialJuice",
+   "handle": "@financialjuice",
+   "role": "실시간 금융 뉴스 속보",
+   "time_et": "2026-12-01 13:39",
+   "text": "OpenAI projects 2027 revenue to triple, reaching $105 billion - The Information",
+   "ko": "디 인포메이션: 오픈AI, 2027년 매출 3배인 1,050억 달러 전망",
+   "url": "https://x.com/financialjuice/status/2127835021939708210",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 27818,
+   "likes": 13
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-12-01 13:56",
+   "text": "Micron, $MU, CEO Sanjay Mehrotra has said the memory chip shortage will last through 2028, with supply \"even tighter\" in 2027 and 2028 than this year. He says Micron can't see when supply will catch up with demand.\n\nMicron is spending over $45 billion on capex in fiscal 2027, up",
+   "ko": "마이크론 CEO '메모리 부족 2028년까지, 2027·2028년 공급은 올해보다 더 빠듯' — 2027 회계연도 설비투자 450억 달러 이상",
+   "url": "https://x.com/unusual_whales/status/2127839357092663347",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 102610,
+   "likes": 472
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-12-01 14:12",
+   "text": "Nvidia, $NVDA, and SpaceX, $SPCX, have unveiled Kyber Galaxy, a supercomputer built for data centers in space.\n\nThe half-ton system packs 72 Vera Rubin GPUs and is set to launch on SpaceX's first Starmind satellites in 2027.",
+   "ko": "엔비디아·스페이스X, 우주 데이터센터용 슈퍼컴퓨터 '카이버 갤럭시' 공개 — 베라 루빈 GPU 72개, 2027년 발사",
+   "url": "https://x.com/unusual_whales/status/2127843171677950206",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 115184,
+   "likes": 1005
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터",
+   "time_et": "2026-12-01 14:30",
+   "text": "BREAKING: The Nasdaq 100 index is up +135% since the launch of ChatGPT on November 30th, 2022, exactly 4 years ago.\n\nThis represents a +23.8% annualized return over this period.\n\nAt the same time, the S&P 500 and the S&P 500 Equal-Weight Index are up +86% and +50%, respectively.\n\nThis translates into annualized returns of +16.8% and +10.7%, respectively.\n\nBy comparison, the Nasdaq 100 and the S&P 500 have generated annualized returns of +14.7% and +11.7%, respectively, since their inceptions in 1985 and 1957.\n\n4 years later and AI is still driving exceptional market returns.",
+   "ko": "챗GPT 출시 4년간 나스닥100 +135%(연 23.8%), S&P500 +86%, 동일가중 +50%",
+   "url": "https://x.com/KobeissiLetter/status/2127847710963225041",
+   "media": [
+    "https://pbs.twimg.com/media/HYdR8ULXUAAW10x.jpg"
+   ],
+   "media_note": "지수별 누적 수익률 차트",
+   "views": 93348,
+   "likes": 691
+  },
+  {
+   "author": "Mike Zaccardi, CFA, CMT",
+   "handle": "@MikeZaccardi",
+   "role": "CFA·시장 분석가",
+   "time_et": "2026-12-01 14:31",
+   "text": "$AMD $AVGO $MU $INTC $ARM $MRVL ripping in chips\n$NVDA a solid 3% @finviz_com \n\nStaples, Health Care losing steam https://t.co/1B1yfoxSi1",
+   "ko": "AMD·브로드컴·마이크론·인텔·ARM·마벨 등 반도체 급등, 엔비디아 +3% — 필수소비재·헬스케어는 약세",
+   "url": "https://x.com/MikeZaccardi/status/2127847990970716160",
+   "media": [
+    "https://pbs.twimg.com/media/HYeieJ0XYAAuX75.jpg"
+   ],
+   "media_note": "finviz 업종 히트맵",
+   "views": 2223,
+   "likes": 6
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터 업체",
+   "time_et": "2026-12-01 14:31",
+   "text": "JUST IN 🚨: S&P 500 $SPY on track to close above its 200-day moving average for the first time in 2 weeks 📈 🤑 🥳 https://t.co/5EiGqGyqNE",
+   "ko": "S&P500 2주 만에 처음 200일 이동평균선 위 마감 예상",
+   "url": "https://x.com/Barchart/status/2127848164577149069",
+   "media": [
+    "https://pbs.twimg.com/media/HYeioT9WkAAnBhT.png"
+   ],
+   "media_note": "S&P500 200일선 차트",
+   "views": 25153,
+   "likes": 308
+  },
+  {
+   "author": "Mike Zaccardi, CFA, CMT",
+   "handle": "@MikeZaccardi",
+   "role": "CFA·시장 분석가",
+   "time_et": "2026-12-01 15:18",
+   "text": "10:1 chance of a jumbo Fed rate hike in 8 days https://t.co/eu1bRfRWYG",
+   "ko": "8일 뒤 FOMC에서 '점보' 인상 가능성 10:1 — 예측시장 확률 캡처",
+   "url": "https://x.com/MikeZaccardi/status/2127859824838816175",
+   "media": [
+    "https://pbs.twimg.com/media/HYetPCbXQAA0tqM.png"
+   ],
+   "media_note": "금리 인상 확률 화면 캡처",
+   "views": 1532,
+   "likes": 7
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "옵션 흐름·시장 뉴스 계정",
+   "time_et": "2026-12-01 15:36",
+   "text": "Micron, $MU, is up another 6% today, its second straight day of 6%+ gains, and it's trading at session highs.\n\nOptions traders are piling in. Net call premium has climbed to $42 million, while net put premium is slightly negative. https://t.co/tuZJkE5trE",
+   "ko": "마이크론 이틀 연속 6%대 상승해 장중 고점, 콜옵션 순프리미엄 4,200만 달러",
+   "url": "https://x.com/unusual_whales/status/2127864311003680813",
+   "media": [
+    "https://pbs.twimg.com/media/HYev4jcbcAADOJ5.png"
+   ],
+   "media_note": "MU 옵션 흐름 화면",
+   "views": 19812,
+   "likes": 14
+  }
+ ],
+ "pick": {
+  "index": 13,
+  "reason": "엔비디아 젠슨 황이 수출 통제·메가스피드 의혹으로 의회에서 선서 증언한 날, 사전 진술서 전문 이미지 5장 — 같은 날 '전적인 책임·사과'(12번)와 요약(14번)이 함께 있어 장면 구성이 쉬움.\n증언 중에도 엔비디아 +3.3%(17번), CFO 'AI 설비투자 2027·28년 정점 근거 없음'(19·20번), 트럼프 '시장 붕괴 막았다'(33번)로 이어지는 AI 밸류체인 최대 이슈."
+ }
+}
