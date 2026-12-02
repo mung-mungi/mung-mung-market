@@ -1,0 +1,736 @@
+{
+  "req": "12/2(수) 뉴욕장(미 동부 15:40 무렵까지, 장 마감 전) — 워런 버핏 별세(96세), 젠슨 황 11시간 하원 증언·'칩 중국 유출' 인정·법무부 소환장·엔비디아 -3.8%, 황 GTC 깜짝 등장·트럼프와 금요일 애리조나 공동 참석 검토, 마벨 실적(4분기 전망 상회)·웰스파고 목표가 하향, ADP 고용 예상 하회, 10년물 5%·SOFR 4% 돌파·씨티 12월·1월 인상 전망, 트럼프 이란 합의 중단·유가 87.5달러·전략비축유 최저, 테라팹 ASML 주문·테슬라-인텔 협의, 메타 TPU 임대 임박, 샌더스 'AI 국가비상사태' — 영향력 있는 계정만, 루머·익명·밈 제외 (목요일 05:30 KST = 미 동부 수요일 15:30, 수요일 장후 실적은 아직 나오기 전; 화요일 장후 AI 밸류체인 실적은 마벨 반응 게시물 포함, 크레도는 '실적 상회 후 하락' 언급 외 별도 게시물 못 찾음)",
+  "at": "2026-12-03T05:43:18+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-01 16:06",
+      "text": "Marvell, $MRVL, earnings:\n\n- Revenue: $3.15 billion, est: $3.15 billion\n- EPS: $1.11, est: $1.10",
+      "ko": "마벨 실적: 매출 31.5억 달러(예상 31.5억), 주당순이익 1.11달러(예상 1.10)로 예상 부합.",
+      "url": "https://x.com/unusual_whales/status/2127872017299054974",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 255525,
+      "likes": 383
+    },
+    {
+      "author": "FinancialJuice",
+      "handle": "@financialjuice",
+      "role": "실시간 금융 뉴스 속보",
+      "time_et": "2026-12-01 16:07",
+      "text": "$MRVL Marvell Technology Q3 2026 Earnings\n\nAdj. EPS $1.11, est. $1.11\nNet rev. $3.16B, est. $3.16B\nSees Q4 net rev. about $3.90B, est. $3.75B",
+      "ko": "마벨 3분기 실적 예상 부합, 4분기 매출 전망 약 39억 달러로 예상(37.5억) 상회.",
+      "url": "https://x.com/financialjuice/status/2127872195871572258",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 42898,
+      "likes": 29
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체",
+      "time_et": "2026-12-01 16:08",
+      "text": "JUST IN 🚨: The odds of a 50bps rate hike next week have jumped to 11% 👀 https://t.co/MQ63uzkrd1",
+      "ko": "다음 주 0.5%p 금리 인상 확률이 11%로 상승.",
+      "url": "https://x.com/Barchart/status/2127872559697793096",
+      "media": [
+        "https://pbs.twimg.com/media/HYe40TNWgAACNN7.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 63606,
+      "likes": 735
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-01 16:21",
+      "text": "BREAKING: The Nasdaq 100 closes the day up +1.7%, now up more than +10% from its November 25th low. https://t.co/GQeKX4qL1W",
+      "ko": "나스닥100 지수 +1.7% 마감, 11월 25일 저점 대비 10% 넘게 반등.",
+      "url": "https://x.com/KobeissiLetter/status/2127875804847816753",
+      "media": [
+        "https://pbs.twimg.com/media/HYe7xCEWIAEv4Hr.jpg"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 189502,
+      "likes": 2193
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 리서치 총괄",
+      "time_et": "2026-12-01 16:35",
+      "text": "The 46% decline in the $VIX over the last 6 trading days is the 2nd biggest volatility crash in history. https://t.co/2EQg03b3zj",
+      "ko": "변동성지수(VIX)가 6거래일 동안 46% 하락, 역대 두 번째로 큰 변동성 급락.",
+      "url": "https://x.com/charliebilello/status/2127879238229315845",
+      "media": [
+        "https://pbs.twimg.com/media/HYe-aBbXEAE8zzO.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 180670,
+      "likes": 1597
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "시장 리서치 업체(Bespoke)",
+      "time_et": "2026-12-01 17:38",
+      "text": "The S&P 500 is no longer \"oversold,\" just like that... https://t.co/9RUbbyTqfK",
+      "ko": "S&P500이 단숨에 '과매도' 구간에서 벗어남(차트).",
+      "url": "https://x.com/bespokeinvest/status/2127895209551778265",
+      "media": [
+        "https://pbs.twimg.com/media/HYfNW7NWUAA5eVy.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 22620,
+      "likes": 162
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-01 18:04",
+      "text": "BREAKING: Warren Buffett has passed away at the age of 96.\n\nRest in peace to the greatest investor of all time. https://t.co/2DZSJ9zq8F",
+      "ko": "속보: 워런 버핏 96세로 별세.",
+      "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
+      "media": [
+        "https://pbs.twimg.com/media/HYfTWsXWIAAXHr2.jpg"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 8807263,
+      "likes": 122030
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "경제학자(전 핌코 CEO)",
+      "time_et": "2026-12-01 18:10",
+      "text": "I am extremely saddened by the news of Warren Buffett’s passing.\nThe investment world has lost a legend, and the world has lost the best of the best: A world-class human being who never let fame, money, and success erode his incredible moral and ethical anchors.\nWarren, you will be sorely missed. Thank you for all that you have done for so many.\nMay you rest in peace.\n#warrenbuffett #rip @WarrenBuffett",
+      "ko": "모하메드 엘에리언, 버핏 별세 애도: '투자 세계의 전설이자 최고의 인간을 잃었다'.",
+      "url": "https://x.com/elerianm/status/2127903255510278255",
+      "media": [
+        "https://pbs.twimg.com/media/HYfUs6ZXYAAzuA0.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 61130,
+      "likes": 2814
+    },
+    {
+      "author": "Liz Ann Sonders",
+      "handle": "@LizAnnSonders",
+      "role": "찰스 슈왑 수석 투자전략가",
+      "time_et": "2026-12-01 18:14",
+      "text": "With the loss of Warren Buffett today, we lost the person who, more than anyone in this business, taught the world that investing doesn't have to be complicated to be extraordinarily wise",
+      "ko": "리즈 앤 손더스, 버핏 애도: '투자가 복잡하지 않아도 지혜로울 수 있음을 가르친 사람'.",
+      "url": "https://x.com/LizAnnSonders/status/2127904187665043814",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 41379,
+      "likes": 1244
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-01 18:22",
+      "text": "The magnitude of Warren Buffett's success is difficult to comprehend.\n\nBetween 1965 and 2025, Berkshire Hathaway returned +6,099,294%, compared to +46,061% for the S&P 500, including dividends.\n\nA $1,000 investment in Berkshire Hathaway at the beginning of 1965 would have been worth ~$61 million at the end of 2025.\n\nThe same investment in the S&P 500 would have been worth just $462,000.\n\nWarren Buffett generated a +19.7% compounded annual return for 61 years, nearly double the S&P 500's +10.5%.\n\nThere will never be another Warren Buffett.\n\nRest in peace.",
+      "ko": "버핏의 성과: 1965~2025년 버크셔 +6,099,294% vs S&P500 +46,061%, 1,000달러가 약 6,100만 달러로.",
+      "url": "https://x.com/KobeissiLetter/status/2127906244971417646",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 1112366,
+      "likes": 26744
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-01 19:29",
+      "text": "BREAKING: Congress just passed the biggest rewrite of US environmental laws in a generation, making it easier to build pipelines, mines, power lines and data centers.\n\nThe House approved it 249-176 after the Senate cleared it in November. Trump has signaled he'll sign.",
+      "ko": "미 의회, 한 세대 만의 최대 환경법 개정 통과 — 파이프라인·광산·송전선·데이터센터 건설 쉬워짐, 트럼프 서명 예정.",
+      "url": "https://x.com/unusual_whales/status/2127923015820439999",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 835325,
+      "likes": 18272
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-01 19:36",
+      "text": "BREAKING: Berkshire Hathaway statement on the death of Warren Buffett: https://t.co/PUxBh5kLqb",
+      "ko": "버크셔 해서웨이의 버핏 별세 공식 성명(이미지).",
+      "url": "https://x.com/unusual_whales/status/2127924720175927691",
+      "media": [
+        "https://pbs.twimg.com/media/HYfoQURasAAxvX0.jpg"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 258019,
+      "likes": 2292
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-01 19:40",
+      "text": "Tennessee Valley Authority Connects SpaceX's 1.2GW Colossus 2 Data Center To Its Grid https://t.co/Xcwssd68Ba",
+      "ko": "테네시강유역개발공사(TVA), 스페이스X의 1.2GW 콜로서스2 데이터센터를 전력망에 연결.",
+      "url": "https://x.com/zerohedge/status/2127925828499431803",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 81292,
+      "likes": 627
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체",
+      "time_et": "2026-12-01 20:38",
+      "text": "10-Year Treasury Yield jumps above 5% 🚨 🚨 Here we go again!! https://t.co/eTdjrOoHeu",
+      "ko": "미국 10년물 국채금리 5% 위로 다시 상승(차트).",
+      "url": "https://x.com/Barchart/status/2127940357937598722",
+      "media": [
+        "https://pbs.twimg.com/media/HYf2eqjWcAAYCh3.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 55189,
+      "likes": 1018
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-01 21:35",
+      "text": "BREAKING: US DOJ has issued subpoenas to Nvidia, $NVDA,  for assistance in chip smuggling investigations",
+      "ko": "미 법무부, 칩 밀수 수사 협조를 위해 엔비디아에 소환장 발부.",
+      "url": "https://x.com/unusual_whales/status/2127954901133304057",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 279463,
+      "likes": 1902
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-01 21:45",
+      "text": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang has concluded his closed-door testimony with US House lawmakers, which lasted more than 11 hours.\n\nSome lawmakers from both parties reportedly emerged from the meeting \"dissatisfied\" with Huang's responses, with several raising national security concerns, per CNN.\n\nJensen Huang is set to testify before the Senate Banking Committee on Thursday.",
+      "ko": "젠슨 황, 11시간 넘는 하원 비공개 증언 종료 — 양당 일부 의원 '불만족', 목요일 상원 은행위 증언 예정.",
+      "url": "https://x.com/KobeissiLetter/status/2127957401689063734",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 535902,
+      "likes": 3843
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-01 21:48",
+      "text": "Funding Stress Arrives: SOFR Tops 4% As Month-End Squeeze Pushes Fed Into Hiking And Buying Bills In The Same Week https://t.co/f2OOvzrlxO",
+      "ko": "자금 경색: 월말 수요로 SOFR(담보부 익일물 금리) 4% 돌파.",
+      "url": "https://x.com/zerohedge/status/2127958040452202837",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 82730,
+      "likes": 255
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 리서치 총괄",
+      "time_et": "2026-12-01 22:11",
+      "text": "$1 invested in S&P 500 in 1964 = $497 today.\n$1 invested in Berkshire in 1964 = $69,352 today.\n\nRIP to the Oracle of Omaha, the greatest to ever do it. The end of an era... https://t.co/TEUiQUyxjp",
+      "ko": "1964년 S&P500에 1달러 = 현재 497달러, 버크셔에 1달러 = 69,352달러(차트).",
+      "url": "https://x.com/charliebilello/status/2127963966169354652",
+      "media": [
+        "https://pbs.twimg.com/media/HYgLTTiWMAAfSGp.jpg"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 90032,
+      "likes": 1799
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체",
+      "time_et": "2026-12-01 22:26",
+      "text": "Stocks now account for a larger share of U.S. household wealth than real estate by the largest margin in history 🚨 https://t.co/Jz5z6bsh5D",
+      "ko": "미국 가계 자산에서 주식 비중이 부동산보다 큰 폭, 역대 최대 격차(차트).",
+      "url": "https://x.com/Barchart/status/2127967675200770096",
+      "media": [
+        "https://pbs.twimg.com/media/HYgOy8sXwAA4Vb_.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 58539,
+      "likes": 699
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-01 22:54",
+      "text": "China's YMTC is now the world's 3rd largest maker of NAND and breathing down SK Hynix's neck https://t.co/7cQCmgQHFb",
+      "ko": "중국 YMTC가 세계 3위 낸드 업체로 올라서며 SK하이닉스 추격(차트).",
+      "url": "https://x.com/zerohedge/status/2127974615347585484",
+      "media": [
+        "https://pbs.twimg.com/media/HYgVhVUWUAEY4Hu.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 83879,
+      "likes": 256
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 00:17",
+      "text": "BREAKING: Lawmakers told said that Nvidia CEO Jensen Huang testified that the White House solicited a $25 million donation from Nvidia for a White House ballroom project while the administration was reviewing AI chip export policies, per CNN",
+      "ko": "CNN: 황이 '수출 정책 검토 중 백악관이 연회장 사업에 2,500만 달러 기부를 요청했다'고 증언했다고 의원들 전언.",
+      "url": "https://x.com/unusual_whales/status/2127995454550053088",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 660363,
+      "likes": 8706
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체",
+      "time_et": "2026-12-02 00:43",
+      "text": "Secured Overnight Financing Rate jumps above 4% for the first time this year 🚨 👀 https://t.co/zf8JMs1zHK",
+      "ko": "SOFR 금리 올해 처음으로 4% 돌파(차트).",
+      "url": "https://x.com/Barchart/status/2128002021911376148",
+      "media": [
+        "https://pbs.twimg.com/media/HYguj-1XIAAQB6Z.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 63503,
+      "likes": 613
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 00:59",
+      "text": "$NVDA - JENSEN HUANG ACKNOWLEDGES NVIDIA AI CHIPS WERE DIVERTED TO CHINA\n\nNvidia CEO Jensen Huang acknowledged under oath that some of the company’s AI chips had been diverted to China, according to U.S. Representative Gregory Meeks.\n\nThe admission marks a reversal of Huang’s previous statements that there was no evidence of chip smuggling or diversion in violation of U.S. export restrictions.\n\nFollowing more than 11 hours of closed-door congressional questioning, House Foreign Affairs Committee Chairman Brian Mast accused Huang of “willful blindness” toward national security concerns.\n\nNvidia’s advanced AI chips have been subject to U.S. export controls since 2022, making the disclosure significant for ongoing congressional investigations.",
+      "ko": "젠슨 황, 선서 증언에서 일부 엔비디아 AI 칩이 중국으로 빼돌려졌다고 인정(미크스 의원 전언) — 기존 입장 번복.",
+      "url": "https://x.com/DeItaone/status/2128006113496838473",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 318578,
+      "likes": 978
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 06:44",
+      "text": "BREAKING: US oil prices rise above $87.50/barrel after President Trump says the US is no longer seeking a deal with Iran.\n\nOil prices are now up +11% over the last week. https://t.co/Qpm8CylnFE",
+      "ko": "트럼프 '이란과 합의 더는 추진 안 해' 발언에 미 유가 배럴당 87.5달러 위로, 1주일 +11%.",
+      "url": "https://x.com/KobeissiLetter/status/2128092997925441988",
+      "media": [
+        "https://pbs.twimg.com/media/HYiBSRtXoAAmjXO.jpg"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 219181,
+      "likes": 2269
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 06:56",
+      "text": "$M  - Q3: EPS & SALES BEAT, FY GUIDANCE RAISED BUT BELOW CONSENSUS\n\nResults\n\n🔸 Adj. EPS: -$0.06 vs. -$0.17 est. (narrower loss).\n🔸 Net Sales: $4.70B vs. $4.69B est. (+0.2% beat).\n🔸 Total Revenue: $4.93B.\n🔸 Comparable Sales: +1.0%.\n🔸 Macy's Comparable Sales: Flat.\n🔸 Bloomingdale's Comparable Sales: +5.8%.\n🔸 Bluemercury Comparable Sales: +2.1%.\n🔸 Gross Margin: 39.6%.\n🔸 Merchandise Inventories: +2% YoY.\n\nGuidance\n🔸 FY Adj. EPS: Raised to $2.20–$2.35 from $2.15–$2.35 (vs. $2.32 est.).\n🔸 FY Sales: Raised to $21.725B–$21.825B from $21.675B–$21.825B (vs. $21.90B est.).\n🔸 FY Comparable Sales: Raised to +1.2%–1.6% from +1.0%–1.5%.\n\nCapital Return\n🔸 Dividends Paid: $50M in Q3.",
+      "ko": "메이시스 3분기 주당순이익·매출 예상 상회, 연간 전망 올렸지만 시장 예상엔 못 미침.",
+      "url": "https://x.com/DeItaone/status/2128095953252917473",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 124079,
+      "likes": 59
+    },
+    {
+      "author": "FinancialJuice",
+      "handle": "@financialjuice",
+      "role": "실시간 금융 뉴스 속보",
+      "time_et": "2026-12-02 07:17",
+      "text": "Wells Fargo cuts Marvell Technology's target price to $220 from $285",
+      "ko": "웰스파고, 마벨 목표주가 285달러 → 220달러 하향.",
+      "url": "https://x.com/financialjuice/status/2128101127740686676",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 12164,
+      "likes": 19
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-02 08:07",
+      "text": "Premarket movers: \n\nNvidia leads Mag 7 stocks lower, down 1.8%, after lawmakers criticized the conduct of Jensen Huang, saying he demonstrated a “willful blindness” toward national security (Apple (AAPL) +0.7%, Microsoft (MSFT) +0.3%, Amazon (AMZN) +0.6%, Meta Platforms (META) +0.4%, Tesla (TSLA) -0.8%, Alphabet (GOOGL) -0.6%)\n\nAI infrastructure stocks fall after lawmakers criticized the conduct of Nvidia’s Jensen Huang.\n\nAstera Labs (ALAB) falls 9% after Chairman Manuel Alba filed to sell more than 320,000 shares under a pre-arranged trading plan adopted in May.\n\nCredo Technology (CRDO) falls 10% after the communications equipment company’s third-quarter adjusted gross margin forecast came in below the average analyst estimate.\n\nGitLab (GTLB) jumps 26% after the software company reported better-than-expected third-quarter results and raised its full-year revenue forecast above the average analyst estimate.\n\nMacy’s (M) slips 3% after the department store operator’s fourth-quarter guidance for adjusted EPS and adjusted Ebitda margin missed Street estimates, while sales metric projections underwhelm.\n\nMarvell Technology (MRVL) falls 6% after the chipmaker gave an outlook that was seen as underwhelming.\n\nMongoDB (MDB) falls 12% as the software company’s results are seen as underwhelming.\n\nNetApp (NTAP) falls 4% in the wake of the computer hardware and storage company’s results and forecast. While analysts are broadly positive on demand trends, they note a headwind to gross margins from higher component costs.\n\nOkta (OKTA) is down 4% after the security software company’s fourth-quarter outlook was weaker than expected on key metrics, including adjusted earnings and adjusted operating income.\n\nOoma (OOMA) gains 13% after the wireless telecommunications company’s third-quarter results beat expectations and it raised its full-year forecast.\n\nRocket Cos. (RKT) rises 6% as the mortgage and financial services company is set to join the S&P 500, effective prior to opening of trading on Dec. 4.",
+      "ko": "장전 특징주: 의원들의 '고의적 외면' 비판에 엔비디아 -1.8%로 M7 하락 주도, AI 인프라주 약세.",
+      "url": "https://x.com/zerohedge/status/2128113935953887569",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 77006,
+      "likes": 120
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-02 08:15",
+      "text": "ADP private payrolls 76K, Exp. 80K, Last 67K (revised from 86K)",
+      "ko": "ADP 민간 고용 7.6만 명(예상 8만), 전월치 8.6만 → 6.7만 하향.",
+      "url": "https://x.com/zerohedge/status/2128115821872373971",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 105807,
+      "likes": 275
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 08:17",
+      "text": "US stocks are going to 23-hour trading, five days a week, starting Dec. 6.\n\nNasdaq and NYSE Arca will add an overnight session from 9 p.m. to 4 a.m. ET, with a one-hour break each night",
+      "ko": "12월 6일부터 미국 주식 주 5일 23시간 거래 — 나스닥·NYSE 아카 야간 세션 추가.",
+      "url": "https://x.com/unusual_whales/status/2128116221082296429",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 224918,
+      "likes": 890
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 08:19",
+      "text": "US TREASURY YIELDS MIXED FOLLOWING ECONOMIC DATA\n\n🔸 2-year yield: 4.843% (+1.03 bps)\n🔸 10-year yield: 5.046% (−0.80 bps)\n🔸 30-year yield: 5.396% (−1.81 bps)\n\nThe yield curve is flattening as short-term yields rise while long-term yields edge lower.\n$TLT $IEF $SHY $SPY",
+      "ko": "지표 발표 후 국채금리 혼조: 2년물 4.843%, 10년물 5.046%, 30년물 5.396%, 장단기 금리차 축소.",
+      "url": "https://x.com/DeItaone/status/2128116966183326134",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 102451,
+      "likes": 136
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 08:29",
+      "text": "U.S. S&P 500 E-MINI FUTURES UP 0.17%, NASDAQ FUTURES DOWN 0.38%, DOW FUTURES UP 0.60%",
+      "ko": "S&P500 선물 +0.17%, 나스닥 선물 -0.38%, 다우 선물 +0.60%.",
+      "url": "https://x.com/DeItaone/status/2128119311768138156",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 97742,
+      "likes": 113
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 08:53",
+      "text": "BREAKING: Silver prices extend gains to +4% on the day and gold nears $3,700/oz.\n\nSilver is now up +18% from its November 25th low. https://t.co/m483k8Dx8X",
+      "ko": "은 가격 하루 +4%, 금은 온스당 3,700달러 근접(차트).",
+      "url": "https://x.com/KobeissiLetter/status/2128125336286347715",
+      "media": [
+        "https://pbs.twimg.com/media/HYietqNWUAAjl3Q.jpg",
+        "https://pbs.twimg.com/media/HYietqRWMAAuVmB.jpg"
+      ],
+      "media_note": "첨부 이미지·이미지 2개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 271540,
+      "likes": 3164
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 09:20",
+      "text": "U.S. TREASURY MOVES TO CUT OFF UAE BANK BRANCHES OVER IRAN TRANSACTIONS\n\nThe U.S. Treasury is moving to restrict United Bank Limited's (UBL) UAE branches from accessing U.S. correspondent banking relationships over alleged links to Iran's shadow banking networks.\n\nAccording to Treasury, the branches processed more than $775 million in transactions potentially connected to Iranian financial networks.\n\nThe U.S. also imposed OFAC sanctions on an employee of UBL's UAE operations for allegedly facilitating Iranian transactions.\n\nThe proposed restrictions would not affect UBL's headquarters in Pakistan or its branches outside the UAE.",
+      "ko": "미 재무부, 이란 거래 연루 혐의로 UBL 은행 UAE 지점의 미국 환거래 차단 추진.",
+      "url": "https://x.com/DeItaone/status/2128132231260443098",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 160579,
+      "likes": 376
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식 시장 뉴스 계정",
+      "time_et": "2026-12-02 09:21",
+      "text": "ELON MUSK AND SPACEX'S AI DATA CETER TERAFAB ORDERED AT LEAST ONE OF THE MOST ADVANCED CHIP FABRICATION MACHINES FROM $ASML\n\nELON MUSK'S TERAFAB REPORTEDLY TOLD ASML IT COULD NEED 100 EUV CHIPMAKING MACHINES BETWEEN 2027 AND 2030",
+      "ko": "머스크의 테라팹, ASML에 최첨단 노광장비 주문 — 2027~2030년 EUV 장비 100대 필요할 수 있다고 전달.",
+      "url": "https://x.com/StockMKTNewz/status/2128132391256363017",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 589148,
+      "likes": 3354
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-02 09:22",
+      "text": "*CITI CHANGES FED FORECAST, SEES HIKES IN DECEMBER AND JANUARY",
+      "ko": "씨티, 연준 전망 변경 — 12월과 1월 금리 인상 예상.",
+      "url": "https://x.com/zerohedge/status/2128132797521084920",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 84315,
+      "likes": 447
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 09:23",
+      "text": "BREAKING: Senator Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday, per Axios.\n\nHe'll call for an immediate pause on advanced AI, a permanent ban on superintelligence and a new cabinet-level Department of AI.",
+      "ko": "버니 샌더스 상원의원, AI를 국가 비상사태로 선언 예정 — 첨단 AI 즉시 중단·초지능 금지·AI부 신설 촉구(Axios).",
+      "url": "https://x.com/unusual_whales/status/2128132848255422468",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 918660,
+      "likes": 10903
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 09:39",
+      "text": "JUST IN: Tesla, $TSLA, is reportedly in talks with Intel to make its custom AI chips at Intel's foundry, per The Information.\n\nIt's contingency planning as Elon Musk's Terafab chip project faces delays. Talks are early and no deal has been reached.",
+      "ko": "디인포메이션: 테슬라, 테라팹 지연 대비해 인텔 파운드리에서 AI 칩 생산 협의(초기 단계, 합의 없음).",
+      "url": "https://x.com/unusual_whales/status/2128136857548427553",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 145077,
+      "likes": 831
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 09:46",
+      "text": "INTEL SHARES DOWN 4.3%; REPORT SAYS TERAFAB HAS HELD TALKS WITH CO ABOUT MAKING TESLA AI CHIPS",
+      "ko": "테슬라 AI 칩 협의 보도 속 인텔 주가 -4.3%.",
+      "url": "https://x.com/DeItaone/status/2128138655193546798",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 137616,
+      "likes": 289
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-02 10:25",
+      "text": "*NASDAQ 100 FALLS TO SESSION-LOW 1.1%",
+      "ko": "나스닥100 장중 최저 -1.1%.",
+      "url": "https://x.com/zerohedge/status/2128148549120737294",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 53168,
+      "likes": 134
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 10:25",
+      "text": "U.S. STOCKS EXTEND FALL, NASDAQ DOWN 1.00%",
+      "ko": "미국 증시 낙폭 확대, 나스닥 -1.00%.",
+      "url": "https://x.com/DeItaone/status/2128148646042460237",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 94777,
+      "likes": 269
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 10:34",
+      "text": "NVIDIA SHARES EXTEND LOSSES; LAST DOWN 3.8%",
+      "ko": "엔비디아 낙폭 확대, -3.8%.",
+      "url": "https://x.com/DeItaone/status/2128150743446417489",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 97466,
+      "likes": 189
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-02 10:38",
+      "text": "US Strategic Petroleum Reserve Drops to lowest on record after latest 3MM SPR draw: down to 270MM barrels\n\nRest of EIA inventory report:\nCrude +3.288MM, Exp. +1.00MM\nGasoline +1.138MM\nDistillates +1.193MM\nCushing -590K\nProduction +23kb/d",
+      "ko": "미 전략비축유(SPR) 2.7억 배럴로 사상 최저, 원유 재고 +329만 배럴(예상 +100만)(차트).",
+      "url": "https://x.com/zerohedge/status/2128151719200604396",
+      "media": [
+        "https://pbs.twimg.com/media/HYi1yGrXQAAYFzL.jpg",
+        "https://pbs.twimg.com/media/HYi2fFLWIAA1Hv4.jpg"
+      ],
+      "media_note": "첨부 이미지·이미지 2개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 60792,
+      "likes": 238
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 11:03",
+      "text": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang unexpectedly takes the stage for a surprise appearance at the company's GTC event in Washington, DC.\n\n\"I was gone for a couple of weeks, sorry about that,\" Huang says.",
+      "ko": "젠슨 황, 워싱턴 GTC 행사에 깜짝 등장 — '몇 주 자리를 비워 미안하다'.",
+      "url": "https://x.com/KobeissiLetter/status/2128158183067877743",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 298415,
+      "likes": 4544
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-02 11:48",
+      "text": "No NVDA, no problem for Chinese manufacturers: \n\n- Tencent may redirect up to half of its budget for renting and buying Nvidia chips and related hardware, with more going to Enflame, a chipmaker it backs. Huawei is expected to remain its largest domestic supplier in 2027, as it was this year. If Tencent loses Nvidia access altogether, most of that spending moves home. Enflame shares soared 20% on the report.\n\n- Alibaba, whose planned overseas Nvidia spending is even larger than Tencent's, is shifting part of its budget to T-Head, its in-house chip unit.\n\n- ByteDance plans to spend more on its own AI chips while continuing to buy from Huawei and Cambricon.",
+      "ko": "엔비디아 없이도: 텐센트가 엔비디아 칩 예산 최대 절반을 중국 엔플레임 등으로 돌릴 수 있다는 보도.",
+      "url": "https://x.com/zerohedge/status/2128169409193587128",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 85697,
+      "likes": 133
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 13:08",
+      "text": "BREAKING: President Trump and Nvidia, $NVDA, CEO Jensen Huang are considering a joint appearance in Phoenix, Arizona, on Friday, per MS NOW.\n\nThe appearance would include attending a groundbreaking ceremony for a semiconductor manufacturing facility and a potential \"private meeting.\"\n\nJensen Huang is set to testify before the US Senate tomorrow in a public hearing.",
+      "ko": "트럼프와 젠슨 황, 금요일 애리조나 피닉스 반도체 공장 기공식 공동 참석 검토(MS NOW), 황은 내일 상원 공개 청문회.",
+      "url": "https://x.com/KobeissiLetter/status/2128189650829267329",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 204214,
+      "likes": 1948
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 13:08",
+      "text": "$NVDA - DAN IVES MAINTAINS $250 PRICE TARGET DESPITE CONGRESSIONAL SCRUTINY\n\nYorkville's Dan Ives reiterated his Outperform rating on Nvidia with a $250 price target, despite mounting questions following CEO Jensen Huang's 11-hour congressional testimony.\n\nLawmakers raised concerns about AI chip diversion to China, export-control compliance and Nvidia's dealings with Megaspeed.\n\nIves acknowledged that significant questions remain but maintained his bullish outlook, noting that Nvidia's Q4 2027 guidance already assumes zero China data-center compute revenue.\n\nAttention now turns to Huang's public Senate testimony, while Ives argues that Nvidia's broader AI infrastructure growth thesis remains intact.",
+      "ko": "댄 아이브스, 의회 조사에도 엔비디아 목표가 250달러·비중확대 유지.",
+      "url": "https://x.com/DeItaone/status/2128189691841462398",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 103018,
+      "likes": 220
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-02 13:45",
+      "text": "$NVDA - RUBIO VOWS ACCOUNTABILITY OVER POSSIBLE CHIP DIVERSION TO CHINA\n\nU.S. Secretary of State Marco Rubio said the Trump administration will thoroughly investigate whether Nvidia chips were illegally diverted to China.\n\nSpeaking in Brussels on Wednesday, Rubio pledged to hold those responsible accountable if the investigation confirms violations.\n\nNo findings of wrongdoing were announced.",
+      "ko": "루비오 국무장관, 엔비디아 칩 중국 유출 여부 철저 조사·책임 추궁 약속(위법 판단은 아직 없음).",
+      "url": "https://x.com/DeItaone/status/2128198904332042287",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 89766,
+      "likes": 220
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 블로그",
+      "time_et": "2026-12-02 13:54",
+      "text": "*BLANCHE SAYS DOJ ISN'T INVESTIGATING NVIDIA OVER CHIP SALES",
+      "ko": "블랜치(법무부): 법무부는 칩 판매 관련해 엔비디아를 수사하고 있지 않다.",
+      "url": "https://x.com/zerohedge/status/2128201181411561867",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 47734,
+      "likes": 175
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O Fund 수석 테크 애널리스트",
+      "time_et": "2026-12-02 14:03",
+      "text": "Nvidia $NVDA and Cerebras $CBRS are partnering to accelerate AI agents with disaggregated inference, with Nvidia’s GB300 NVL72 systems handling prompt processing and Cerebras’ CS-3 systems handling token generation.\n\nThe two are also collaborating on a 2027 roadmap featuring Nvidia’s Vera Rubin NVL72 and Cerebras’ CS-4 and CS-5 systems.",
+      "ko": "엔비디아·세레브라스, AI 에이전트용 분리형 추론 협력 — GB300은 프롬프트 처리, CS-3는 토큰 생성 담당.",
+      "url": "https://x.com/Beth_Kindig/status/2128203308380860862",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 10705,
+      "likes": 73
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식 시장 뉴스 계정",
+      "time_et": "2026-12-02 14:13",
+      "text": "JUST IN: META $META IS REPORTEDLY NEARING A DEAL WORTH TENS OF BILLIONS OF DOLLARS TO RENT AI CHIPS FROM CRUX AI\n\nPer Bloomberg, it involves about 375 megawatts of Google's TPU chips, which could account for 75% of Crux AI's planned capacity.\n\nMeta is also close to a separate deal with Google Cloud for capacity that could be worth tens of billions. It is discussing a five-year lease of Google's TPUs.\n\nBoth deals are still being negotiated and could change.",
+      "ko": "블룸버그: 메타, 크럭스AI에서 구글 TPU 약 375MW 규모 칩 임대 계약 임박(수백억 달러), 구글 클라우드와도 별도 협의.",
+      "url": "https://x.com/StockMKTNewz/status/2128205883603898584",
+      "media": [
+        "https://pbs.twimg.com/media/HYjnyBYXcAAh_ZZ.jpg"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 23776,
+      "likes": 143
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 14:28",
+      "text": "BREAKING: Senator Warren and Wyden are questioning whether Nvidia changed its accounting to hide suspect chip sales.\n\nLast year, Nvidia began reporting revenue by customer HQ, not billing address, erasing Singapore from its breakdown. The SEC is probing its accounting.",
+      "ko": "워런·와이든 상원의원, 엔비디아가 의심스러운 칩 판매를 숨기려 회계 방식을 바꿨는지 문제 제기(SEC 조사 중).",
+      "url": "https://x.com/unusual_whales/status/2128209628328792475",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 98532,
+      "likes": 781
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O Fund 수석 테크 애널리스트",
+      "time_et": "2026-12-02 14:29",
+      "text": "Nvidia $NVDA unveiled its ‘Kyber Galaxy’ system, designed for orbital data centers and featuring 72 Rubin GPUs and 32 Vera CPUs in a rack footprint one-third the size of its Kyber racks. \n\nKyber Galaxy will launch into orbit with SpaceX $SPCX next year.",
+      "ko": "엔비디아, 궤도 데이터센터용 '카이버 갤럭시' 공개 — 루빈 GPU 72개, 내년 스페이스X로 발사.",
+      "url": "https://x.com/Beth_Kindig/status/2128210014053748766",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 9355,
+      "likes": 83
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 14:48",
+      "text": "Nvidia, $NVDA, is down 2.6% today.\n\nThis is after Nvidia's Huang spoke at their GTC and said he was \"happy to be back.\"\n\nMarket tide has been bearish all session, with $45M in net put premium against -$21M in net call premium. Puts are being bought while calls are being sold. https://t.co/70aTnb1bfB",
+      "ko": "엔비디아 오늘 -2.6%, 하루 종일 풋옵션 매수 우세(순 풋 프리미엄 4,500만 달러)(차트).",
+      "url": "https://x.com/unusual_whales/status/2128214697925284323",
+      "media": [
+        "https://pbs.twimg.com/media/HYjv_E7aYAE1Kyg.png"
+      ],
+      "media_note": "첨부 이미지 1개 — 본문 내용 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 69283,
+      "likes": 142
+    }
+  ],
+  "pick": {
+    "index": 6,
+    "reason": "워런 버핏 96세 별세 속보 — 좋아요 12만·조회 880만으로 밤사이 최대 반응, 애도(7·8번)·성과 비교 차트(9·17번)·버크셔 공식 성명(11번)이 함께 있어 장면 구성이 쉬움.\nAI 밸류체인은 젠슨 황 '칩 중국 유출' 인정(22번)·엔비디아 -3.8%(40번)가 같은 날 이어짐."
+  }
+}
