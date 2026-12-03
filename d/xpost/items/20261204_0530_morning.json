@@ -1,0 +1,825 @@
+{
+  "req": "12/3(목) 뉴욕장(미 동부 15:30 무렵까지, 장 마감 전) — NSA·CISA와 빅테크의 양자내성 암호 전환 경고로 비트코인 -13%대 폭락(FTX 이후 최대)·스트래티지 -20%, 사이버보안·양자주 급등(클라우드플레어 +14%·크라우드스트라이크 +11%·앤트로픽 사상 최고), 젠슨 황 상원 증언(칩 중국 밀수 첫 인정)·트럼프 지지 성명·엔비디아 상승 전환, 러트닉 소환장 의결, 실업수당 청구 18.1만(1969년 이후 최저), 10년물 5.09%, 테슬라–스페이스X 합병 추진(CNBC), 골드만 마이크론 매수 상향, 트럼프 금요일 TSMC 애리조나 기공식, 데이터센터 전력망 비용 부담법 서명; 수요일 장후 실적은 세일즈포스(시간외 -10%)·스노우플레이크(시간외 +7%) — 영향력 있는 계정만, 루머·익명·밈 제외 (금요일 05:30 KST = 미 동부 목요일 15:30, 목요일 장후 실적은 아직 나오기 전)",
+  "at": "2026-12-04T05:42:05+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 15:52",
+      "text": "BREAKING: US job openings jumped +214,000 in October, to 7.74 million, the highest since May 2024, beating expectations of 7.43 million.\n\nSince December 2025, available vacancies have risen +1.19 million.\n\nOctober's increase was led by finance and insurance, where openings surged https://t.co/GhFnS2n5PQ",
+      "ko": "미국 10월 구인 건수 774만 건으로 21만 4천 건 증가, 2024년 5월 이후 최고(예상 743만 상회).",
+      "url": "https://x.com/KobeissiLetter/status/2128230879596364057",
+      "media": [
+        "https://pbs.twimg.com/media/HYijdFxXsAAFRM4.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 189332,
+      "likes": 1196
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 16:01",
+      "text": "Salesforce, $CRM, earnings:\n\n- EPS: 4.14, est: 3.45\n- Revenue: $11.63 billion, est: $11.46 billion",
+      "ko": "세일즈포스 실적: 주당순이익 4.14달러(예상 3.45), 매출 116.3억 달러(예상 114.6억)로 모두 상회.",
+      "url": "https://x.com/unusual_whales/status/2128233205820219429",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 209445,
+      "likes": 366
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 매체",
+      "time_et": "2026-12-02 16:05",
+      "text": "CRM \n\nAdj. EPS 4.14. exp. 3.45\nRevenue 11.6BN, Exp. 11.46BN\n\nSees Q4 Adj. EPS 3.39-3.41, exp. 3.51\n\nSees Q4 rev. 12.1BN-12.3BN, exp. 12.3BN\n\nSees FY Adj. EPS USD 17.31-17.33BN, exp. 16.8BN\n\nSees FY rev. USD 46.25bln-46.4bln (exp. 46.30bln)",
+      "ko": "세일즈포스 4분기 주당순이익 전망 3.39~3.41달러로 예상(3.51) 하회, 4분기 매출 전망 121~123억 달러.",
+      "url": "https://x.com/zerohedge/status/2128234242924552355",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 79196,
+      "likes": 96
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 16:06",
+      "text": "BREAKING: The Dow Jones Industrial Average closes higher for the 7th day in a row, posting its listing win streak since May 2025. https://t.co/xob2CTKPcF",
+      "ko": "다우지수 7거래일 연속 상승 마감, 2025년 5월 이후 최장 연승.",
+      "url": "https://x.com/KobeissiLetter/status/2128234480670544267",
+      "media": [
+        "https://pbs.twimg.com/media/HYkB-spXEAAXC6Q.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 177882,
+      "likes": 1366
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식시장 뉴스 계정",
+      "time_et": "2026-12-02 16:06",
+      "text": "Snowflake $SNOW just reported earnings \n\nEPS of $0.57 missing expectations of $0.60🔴\nRevenue of $1.74B beating expectations of $1.65B🟢 https://t.co/ExnRZVzx0x",
+      "ko": "스노우플레이크 실적: 주당순이익 0.57달러로 예상(0.60) 하회, 매출 17.4억 달러로 예상(16.5억) 상회.",
+      "url": "https://x.com/StockMKTNewz/status/2128234495677788631",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 33721,
+      "likes": 52
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체",
+      "time_et": "2026-12-02 16:12",
+      "text": "BREAKING 🚨: U.S. Banks\n\nFed Reserve has now pumped $101 Billion into the U.S. Banking System through overnight repos 🤯 This is the largest 4-day injection this year and surpasses the peak of the Dot Com Bubble and the Global Financial Crisis 🚨 Probably Fine, carry on https://t.co/C3l4oU8KRB",
+      "ko": "연준이 4일간 하루짜리 레포로 은행 시스템에 1,010억 달러 공급, 올해 최대 규모라는 주장.",
+      "url": "https://x.com/Barchart/status/2128235976438771862",
+      "media": [
+        "https://pbs.twimg.com/media/HYkDV7RWMAAbVT9.png"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 1329005,
+      "likes": 6702
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문",
+      "time_et": "2026-12-02 17:04",
+      "text": "A November to remember for investors, and not in a positive sense: Please find below the usual table on monthly performance across major assets and asset classes.\n#markets #stocks #bonds #oil #bitcoin #gold https://t.co/4TDtPKA4wc",
+      "ko": "린 올던: 레포 1,010억 달러는 누적이 아니라 하루짜리를 넣었다 뺀 것, 지금은 30억 달러 아래라고 반박.",
+      "url": "https://x.com/elerianm/status/2128248903640465600",
+      "media": [
+        "https://pbs.twimg.com/media/HYkPCLaWgAA_CAD.png"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 33573,
+      "likes": 207
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 17:46",
+      "text": "JUST IN: The House Intelligence Committee has formally requested NVIDIA CEO Jensen Huang appear for a closed door classified hearing on December 9th.",
+      "ko": "엘에리언: 11월은 투자자에게 좋지 않은 달이었다며 주요 자산별 월간 성과표 공유.",
+      "url": "https://x.com/unusual_whales/status/2128259631210480019",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 182133,
+      "likes": 1072
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식시장 뉴스 계정",
+      "time_et": "2026-12-02 18:18",
+      "text": "Salesforce $CRM stock is dow by more than 10% 🔴 in after hours following its earnings https://t.co/K1S4gaRQMP",
+      "ko": "하원 정보위원회가 젠슨 황에게 12월 9일 비공개 기밀 청문회 출석을 공식 요청.",
+      "url": "https://x.com/StockMKTNewz/status/2128267658533404970",
+      "media": [
+        "https://pbs.twimg.com/media/HYkgIqnWQAAURRd.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 35207,
+      "likes": 126
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 18:20",
+      "text": "South Korea’s economy just reached a historic milestone:\n\nSouth Korea's exports surged +100% YoY in November, to a record $121.6 billion, marking the strongest YoY growth since February 1974.\n\nIn the first 11 months of 2026, exports totaled a record $1.05 trillion, making South https://t.co/pl9uIkMSE5",
+      "ko": "세일즈포스 주가 실적 발표 뒤 시간외 10% 넘게 하락.",
+      "url": "https://x.com/KobeissiLetter/status/2128267975392211056",
+      "media": [
+        "https://pbs.twimg.com/media/HYikewjWwAAwDeG.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 160850,
+      "likes": 941
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식시장 뉴스 계정",
+      "time_et": "2026-12-02 18:30",
+      "text": "Snowflake $SNOW stock is up by 6.96% 🟢 in after hours following its earnings https://t.co/7t1bzk5Kn9",
+      "ko": "한국 11월 수출 전년 대비 +100%, 사상 최대 1,216억 달러로 1974년 2월 이후 최대 증가율.",
+      "url": "https://x.com/StockMKTNewz/status/2128270576003481775",
+      "media": [
+        "https://pbs.twimg.com/media/HYkiydiXIAAlGy6.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 34209,
+      "likes": 134
+    },
+    {
+      "author": "Lyn Alden",
+      "handle": "@LynAldenContact",
+      "role": "거시경제 투자 애널리스트",
+      "time_et": "2026-12-02 18:52",
+      "text": "This isn't cumulative. They're *overnight* repos.\n\nThey put in $23B and took it out. Then they put in $42B and took it out. Then $34B in and out.\n\nNow down to under $3B. https://t.co/MHAl8Uokga",
+      "ko": "스노우플레이크 주가 실적 발표 뒤 시간외 +6.96%.",
+      "url": "https://x.com/LynAldenContact/status/2128276126019826080",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 219397,
+      "likes": 2567
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 19:42",
+      "text": "BREAKING: US data center construction spending jumped +94% YoY in October, to a record annualized rate of $105.2 billion.\n\nThis also marks the 3rd-largest YoY increase in data going back to 2014.\n\nUS data center construction spending has surged +$49.7 billion, or +90%, since the start of 2026.\n\nSince the launch of ChatGPT in November 2022, this figure is up +$91.3 billion, or +659%.\n\nMeanwhile, general office construction spending fell -10% YoY in October, to $45.9 billion, the 5th-lowest level since December 2015.\n\nOverall, US construction spending rose +1.7% MoM in October, the 2nd-largest monthly increase since May 2022.\n\nAI is transforming the US economy.",
+      "ko": "미국 10월 데이터센터 건설 지출 전년 대비 +94%, 연율 1,052억 달러로 사상 최대.",
+      "url": "https://x.com/KobeissiLetter/status/2128288755643482138",
+      "media": [
+        "https://pbs.twimg.com/media/HYijohKWkAAYFow.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 328267,
+      "likes": 2434
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 매체",
+      "time_et": "2026-12-02 20:59",
+      "text": "In August 2025, we said that the chart showing data center construction spending about to surpass all office spending was the \"most insane chart.\" \n\nFast forward to today when data center spending just surpassed $100 billion and is now more than double all office spending",
+      "ko": "제로헤지: 데이터센터 건설 지출이 1,000억 달러를 넘어 전체 사무실 건설 지출의 두 배 이상.",
+      "url": "https://x.com/zerohedge/status/2128308062293262547",
+      "media": [
+        "https://pbs.twimg.com/media/HYlEyrYWYAAgwb7.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 77908,
+      "likes": 238
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 21:11",
+      "text": "US consumer spending is losing momentum:\n\nUS personal consumption expenditures (PCE) rose at an annualized rate of +3.5% in October, the lowest growth rate since July 2026 and 3rd-lowest this year.\n\nThis also marks the 2nd consecutive monthly deceleration in spending growth.\n\nMeanwhile, real personal consumption expenditures fell at an annualized rate of -0.4% in October, the largest decline since January 2026.\n\nThis is well below this year's average growth rate of +2.9%.\n\nBy comparison, in August, real PCE grew at an annualized rate of +7.8%, its strongest reading since March 2025.\n\nInflation is increasingly weighing on US consumer spending power.",
+      "ko": "미국 10월 개인소비지출 연율 +3.5%로 둔화, 실질 소비는 연율 -0.4%로 1월 이후 최대 감소.",
+      "url": "https://x.com/KobeissiLetter/status/2128311041998127119",
+      "media": [
+        "https://pbs.twimg.com/media/HYlHnSDXwAA4UMr.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 154675,
+      "likes": 698
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-02 22:14",
+      "text": "BREAKING: US household equity holdings as a % of disposable personal income are now up to a record 309%.\n\nThis ratio has more than doubled since the 2020 pandemic.\n\nThis means household stock market holdings have grown more than twice as fast as after-tax income available for spending over this period.\n\nBy comparison, this figure peaked at 190% during the 2000 Dot-Com Bubble and 170% before the 2008 Financial Crisis.\n\nBetween 1975 and 1990, this ratio never exceeded 60%.\n\nHouseholds are more exposed to the stock market than ever before.",
+      "ko": "미국 가계 주식 보유액이 가처분소득의 309%로 사상 최고, 닷컴버블 정점(190%)보다 높음.",
+      "url": "https://x.com/KobeissiLetter/status/2128326972946162045",
+      "media": [
+        "https://pbs.twimg.com/media/HVUdluRWkAAYEVg.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 289997,
+      "likes": 1742
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 매체",
+      "time_et": "2026-12-02 22:20",
+      "text": "*AI CHIP LOAN WORTH $3.1 BILLION STALLS DESPITE NVIDIA BACKSTOP\n\nooops",
+      "ko": "엔비디아가 보증한 31억 달러 규모 AI 칩 담보 대출이 지연.",
+      "url": "https://x.com/zerohedge/status/2128328583420821592",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 157152,
+      "likes": 1120
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-02 23:15",
+      "text": "BREAKING: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement urging organizations to switch to quantum-proof encryption \"as soon as possible.\"\n\nIt backs new US guidance. The NSA says AI is not an immediate threat to today's encryption.",
+      "ko": "아마존·앤트로픽·애플·클라우드플레어·구글·MS·오픈AI·오라클이 양자내성 암호로 빨리 바꾸라는 공동 성명, NSA는 AI가 당장 위협은 아니라고 언급.",
+      "url": "https://x.com/unusual_whales/status/2128342318931693737",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 598198,
+      "likes": 4380
+    },
+    {
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "role": "테슬라·스페이스X CEO",
+      "time_et": "2026-12-03 00:18",
+      "text": "Very important to upgrade your cryptography. Older protocols are no longer secure.\nhttps://t.co/diITyjXDnF",
+      "ko": "일론 머스크: 암호 체계를 업그레이드하는 게 매우 중요, 옛 프로토콜은 더는 안전하지 않다.",
+      "url": "https://x.com/elonmusk/status/2128358091607642482",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 15433370,
+      "likes": 59391
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 00:45",
+      "text": "BREAKING: Cloudflare CEO Matthew Prince says his company was briefed on a major encryption threat and is urging everyone to switch to post-quantum encryption now.\n\n\"Yes, it's a big deal. No, we can't give you all the details yet,\" he said. Asked if RSA-2048 had been cracked: \"There are things worse than that.\"",
+      "ko": "클라우드플레어 CEO 매튜 프린스: 중대한 암호 위협 브리핑을 받았다며 지금 양자내성 암호로 바꾸라고 촉구.",
+      "url": "https://x.com/unusual_whales/status/2128364859750560071",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 1121435,
+      "likes": 15005
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식시장 뉴스 계정",
+      "time_et": "2026-12-03 05:53",
+      "text": "Goldman Sachs just upgraded Micron $MU to Buy from Neutral with a $1,100 price target https://t.co/RJxlusXcD9",
+      "ko": "골드만삭스가 마이크론 투자의견을 중립에서 매수로 올리고 목표가 1,100달러 제시.",
+      "url": "https://x.com/StockMKTNewz/status/2128442574243541396",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 66841,
+      "likes": 699
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문",
+      "time_et": "2026-12-03 05:58",
+      "text": "While this announcement has helped stem the recent yen weakness, the currency is still trading above 160 per US dollar (CNBC chart below).\nThe question now: Does the US have the appetite for another rare FX intervention with Japan to strengthen the yen, especially while Tokyo has yet to align its policies?\n#economy #markets #yen #japan #fx #currency",
+      "ko": "엘에리언: 엔화가 여전히 달러당 160엔 위, 미·일 공동 외환 개입 의지가 관건.",
+      "url": "https://x.com/elerianm/status/2128443773185077279",
+      "media": [
+        "https://pbs.twimg.com/media/HYnAVCMWcAE5h7P.jpg",
+        "https://pbs.twimg.com/media/HYnAVCQXkAA00__.jpg"
+      ],
+      "media_note": "첨부 2개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 27766,
+      "likes": 130
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 06:35",
+      "text": "BREAKING: Bitcoin collapses over -10%, falling below $53,000, after the NSA and CISA urge a shift to post-quantum encryption due to AI-related security concerns.\n\nETH falls toward $1,500, its lowest level since April 2025. https://t.co/vx41KdAzgd",
+      "ko": "NSA·CISA의 양자내성 암호 전환 권고 뒤 비트코인 10% 넘게 폭락해 5만 3천 달러 아래, 이더리움 1,500달러 근접.",
+      "url": "https://x.com/KobeissiLetter/status/2128453161405100350",
+      "media": [
+        "https://pbs.twimg.com/media/HYnI3njXQAALi14.jpg",
+        "https://pbs.twimg.com/media/HYnI3nkXcAEog0u.jpg"
+      ],
+      "media_note": "첨부 2개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 838223,
+      "likes": 9400
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 헤드라인 계정",
+      "time_et": "2026-12-03 06:56",
+      "text": "bitcoin:native - QUANTUM AND CYBERSECURITY STOCKS SURGE AS CRYPTO SELLS OFF\n\nQuantum computing and cybersecurity stocks rallied in premarket trading following a U.S. warning about AI-related encryption risks.\n\n🔸 Quantum: $IBM +6%, $RGTI +8.2%, $QBTS +8.9%, $IONQ +8.7%, $QUBT +4.9%\n\n🔸 Cybersecurity: $PANW +9%, $CRWD +7.1%, $FTNT +5.7%\n\n🔸 Crypto: $MSTR -15%, $COIN -12.9%, $CRCL -11.5%\n\nBitcoin plunged approximately 10% to just above $53,000, its lowest level in over two years.\n\nThe NSA and CISA urged organizations to adopt stronger encryption standards following disclosures of potential AI-related cryptographic vulnerabilities.",
+      "ko": "암호화폐 매도 속 양자컴퓨터·사이버보안주 장전 급등(IBM +6%, 팔로알토 +9%, 크라우드스트라이크 +7.1%), 스트래티지 -15%·코인베이스 -12.9%.",
+      "url": "https://x.com/DeItaone/status/2128458399708770756",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 193370,
+      "likes": 655
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 헤드라인 계정",
+      "time_et": "2026-12-03 07:32",
+      "text": "US STOCK INDEX FUTURES EXTEND LOSSES; S&amp;P 500 E-MINI AND DOW FUTURES DOWN 1.2% EACH, NASDAQ 100 FUTURES SLIDE 1.3%",
+      "ko": "미국 주가지수 선물 낙폭 확대: S&P500·다우 선물 -1.2%, 나스닥100 선물 -1.3%.",
+      "url": "https://x.com/DeItaone/status/2128467363213476099",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 129044,
+      "likes": 294
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 헤드라인 계정",
+      "time_et": "2026-12-03 07:59",
+      "text": "BITCOIN DROPS 13.66% TO $51,085; SET FOR BIGGEST ONE-DAY FALL SINCE FTX COLLAPSE IN NOVEMBER 2022",
+      "ko": "비트코인 -13.66%로 5만 1,085달러, 2022년 11월 FTX 붕괴 이후 하루 최대 낙폭 예상.",
+      "url": "https://x.com/DeItaone/status/2128474134594142495",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 172592,
+      "likes": 1428
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 매체",
+      "time_et": "2026-12-03 08:16",
+      "text": "Top Overnight News\n\nFighting between the United States and Iran over the Strait of Hormuz has reached its highest intensity since the summer, and American forces have suffered more damage than the Pentagon has made public, according to U.S. officials with direct knowledge of the",
+      "ko": "밤사이 주요 뉴스: 호르무즈 해협 미·이란 교전이 여름 이후 가장 격렬, 미군 피해가 공개보다 크다는 보도.",
+      "url": "https://x.com/zerohedge/status/2128478434682614227",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 130215,
+      "likes": 505
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 08:57",
+      "text": "UBS sees gold at $5,000, silver at $65 and Brent oil at $80 by end-2027.\n\nGold would hit $4,600 by June, driven by central bank buying, Chinese demand and easing real yields. UBS also sees copper at $15,500 a ton.",
+      "ko": "UBS: 2027년 말 금 5,000달러, 은 65달러, 브렌트유 80달러, 구리 톤당 1만 5,500달러 전망.",
+      "url": "https://x.com/unusual_whales/status/2128488675084509430",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 127928,
+      "likes": 415
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 헤드라인 계정",
+      "time_et": "2026-12-03 09:03",
+      "text": "CITI SEES S&amp;P 500 AT 8,300 IN 2027, WARNS OF A TRICKY YEAR\n\nCiti set a year-end 2027 S&amp;P 500 target of 8,300, implying approximately 10% upside from its assumed 2026 close of 7,500.\n\n🔸 Base case: 8,300\n🔸 Bull case: 8,800\n🔸 Bear case: 6,900\n\nCiti forecasts 2027 earnings of $415",
+      "ko": "씨티: 2027년 말 S&P500 목표 8,300(기본), 강세 8,800·약세 6,900, '까다로운 해' 경고.",
+      "url": "https://x.com/DeItaone/status/2128490422016102444",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 103473,
+      "likes": 152
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 09:11",
+      "text": "BREAKING: MicroStrategy, $MSTR, and Bitmine, $BMNR, fall -20% and -12%, respectively, amid concerns around AI security risks.\n\nMicroStrategy is now trading at its lowest level since February 2024, down -88% from its record high. https://t.co/IfFtcAEBoh https://t.co/6rWRH6oeF8",
+      "ko": "스트래티지 -20%, 비트마인 -12%, 스트래티지는 사상 최고가 대비 -88%.",
+      "url": "https://x.com/KobeissiLetter/status/2128492198392221942",
+      "media": [
+        "https://pbs.twimg.com/media/HYnmBduXAAEiNYN.png",
+        "https://pbs.twimg.com/media/HYnmGH9WgAAn0im.png"
+      ],
+      "media_note": "첨부 2개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 179058,
+      "likes": 1106
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문",
+      "time_et": "2026-12-03 09:13",
+      "text": "Bitcoin is taking a big hit today (please see the CNBC chart below).\nThe sell-off comes as US and other cybersecurity agencies, together with major tech firms, issue urgent warnings over AI and encryption risks. #economy #marketa #Bitcoin #BTC #Crypto https://t.co/dxvDeKmc0q",
+      "ko": "엘에리언: 사이버보안 기관과 빅테크의 AI·암호 경고에 비트코인 큰 타격.",
+      "url": "https://x.com/elerianm/status/2128492720851194020",
+      "media": [
+        "https://pbs.twimg.com/media/HYns2IOXwAADnmT.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 25097,
+      "likes": 183
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-03 09:29",
+      "text": "Bitcoin is now down 60% from its peak in October 2025, the biggest correction since 2022 and the longest peak-to-trough decline ever at 423 days. $BTC https://t.co/2As4BwHi01",
+      "ko": "찰리 빌렐로: 비트코인이 2025년 10월 고점 대비 -60%, 423일로 역대 가장 긴 하락.",
+      "url": "https://x.com/charliebilello/status/2128496773387964811",
+      "media": [
+        "https://pbs.twimg.com/media/HYnwHoiXIAAwVvc.png"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 41896,
+      "likes": 459
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 09:35",
+      "text": "BREAKING: Anthropic stock, $ANT, surges +7% to its highest level on record amid AI security concerns.\n\nThe stock is now up +62% from its November 25th bottom. https://t.co/ebLMhABHbp https://t.co/Fvz2pEOINw",
+      "ko": "앤트로픽 주가 +7%로 사상 최고, 11월 25일 저점 대비 +62%.",
+      "url": "https://x.com/KobeissiLetter/status/2128498356489974269",
+      "media": [
+        "https://pbs.twimg.com/media/HYnx-UoXsAAp059.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 219146,
+      "likes": 1679
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식시장 뉴스 계정",
+      "time_et": "2026-12-03 09:36",
+      "text": "CrowdStrike $CRWD is starting trading today up by 11.4% 🟢\n\nAnthropic $ANT is starting trading today up by 6.6% 🟢 https://t.co/BCE1eqFNEA",
+      "ko": "크라우드스트라이크 개장 +11.4%, 앤트로픽 개장 +6.6%.",
+      "url": "https://x.com/StockMKTNewz/status/2128498615505371138",
+      "media": [
+        "https://pbs.twimg.com/media/HYnyMokaoAAXw8L.jpg",
+        "https://pbs.twimg.com/media/HYnyMonawAA6C_I.jpg"
+      ],
+      "media_note": "첨부 2개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 34110,
+      "likes": 257
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 매체",
+      "time_et": "2026-12-03 09:38",
+      "text": "Cloudflare shares +14%. Mission accomplished https://t.co/RZsTAMN873 https://t.co/wnq37oCfj2",
+      "ko": "제로헤지: 클라우드플레어 주가 +14%, '임무 완수'라고 비꼼.",
+      "url": "https://x.com/zerohedge/status/2128499005013303461",
+      "media": [
+        "https://pbs.twimg.com/media/HYnyiloXQAA16tG.png"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 78272,
+      "likes": 932
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 09:55",
+      "text": "BREAKING: Cloudflare releases a guide on \"how you can use Cloudflare to make the post-quantum transition\" after issuing a statement on AI cryptography risks.\n\nCloudflare stock, $NET, extends gains to +30% over the last week. https://t.co/I1vZcDjN57",
+      "ko": "클라우드플레어가 양자내성 전환 안내서 공개, 주가는 1주일 새 +30%.",
+      "url": "https://x.com/KobeissiLetter/status/2128503466175922676",
+      "media": [
+        "https://pbs.twimg.com/media/HYn2hJTWsAAQMex.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 270309,
+      "likes": 2116
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 10:07",
+      "text": "US initial jobless claims fell to 181,000, the lowest since May 1969.\n\nThat's down 10,000 from last week and well below the 195,000 expected.",
+      "ko": "미국 신규 실업수당 청구 18만 1천 건, 1969년 5월 이후 최저(예상 19만 5천 건).",
+      "url": "https://x.com/unusual_whales/status/2128506347604074640",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 176009,
+      "likes": 619
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 10:23",
+      "text": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang says he does not believe Nvidia has sold restricted chips to China.\n\n\"It is my belief that Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China,\" Huang says.\n\n\"Like all of you, I",
+      "ko": "젠슨 황: 엔비디아가 중국으로 빼돌릴 고객에게 제한 칩을 판 적은 없다고 믿는다.",
+      "url": "https://x.com/KobeissiLetter/status/2128510457518432282",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 201627,
+      "likes": 1480
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 10:29",
+      "text": "BREAKING: Jensen Huang: \"No company alone can stop smuggling. It is too complex.\"",
+      "ko": "젠슨 황: 어떤 회사도 혼자서는 밀수를 막을 수 없다, 너무 복잡하다.",
+      "url": "https://x.com/unusual_whales/status/2128512005418160582",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 194385,
+      "likes": 2401
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 10:54",
+      "text": "BREAKING: Commerce Secretary Lutnick and deputies impeded dozens of probes into Nvidia, $NVDA, chip smuggling to China, per CBS: \"Cases died inside Commerce.\"\n\nFrustrated investigators began sending cases to the FBI.",
+      "ko": "CBS: 러트닉 상무장관과 차관들이 엔비디아 칩 중국 밀수 조사 수십 건을 막았다는 보도.",
+      "url": "https://x.com/unusual_whales/status/2128518340624933110",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 190864,
+      "likes": 3789
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 11:03",
+      "text": "BREAKING: Jensen Huang has acknowledged for the first time that Nvidia’s, $NVDA, chips have indeed been smuggled into China, per WaPo\n\nThe statement is a major shift for Huang. For years, Nvidia downplayed concerns about chip smuggling.",
+      "ko": "WaPo: 젠슨 황이 엔비디아 칩이 중국으로 밀수됐다고 처음 인정.",
+      "url": "https://x.com/unusual_whales/status/2128520561911615821",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 161534,
+      "likes": 1811
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 11:04",
+      "text": "BREAKING: The S&amp;P 500 erases all losses and turns green on the day as Jensen Huang’s testimony hits the one-hour mark. https://t.co/SAmKtFG19Q",
+      "ko": "젠슨 황 증언 1시간 만에 S&P500이 하락분을 모두 만회하고 상승 전환.",
+      "url": "https://x.com/KobeissiLetter/status/2128520801557311511",
+      "media": [
+        "https://pbs.twimg.com/media/HYoGYxvWkAAXVcp.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 158227,
+      "likes": 2388
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 헤드라인 계정",
+      "time_et": "2026-12-03 11:05",
+      "text": "U.S. TREASURY YIELDS RISE, 10-YEAR TOPS 5.09%\n\nU.S. Treasury yields moved higher on Thursday, with the 10-year yield rising to 5.093%.\n\n🔸 10-year: 5.093% (+1.66 bps)\n🔸 20-year: 5.488% (+1.17 bps)\n🔸 30-year: 5.441% (+1.57 bps)\n\nLong-term borrowing costs remain elevated, with the 20-year yield approaching 5.50%.",
+      "ko": "미 국채 금리 상승, 10년물 5.09%·20년물 5.49%·30년물 5.44%.",
+      "url": "https://x.com/DeItaone/status/2128521029169345001",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 91026,
+      "likes": 174
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 11:09",
+      "text": "BREAKING: Nvidia stock, $NVDA, erases all losses and turns green on the day.\n\nThe stock has now added +$80 billion in market cap since Jensen Huang's testimony began. https://t.co/2rCxyxASdG",
+      "ko": "엔비디아 주가 하락분 만회하고 상승 전환, 증언 시작 뒤 시가총액 800억 달러 증가.",
+      "url": "https://x.com/KobeissiLetter/status/2128521977589854444",
+      "media": [
+        "https://pbs.twimg.com/media/HYoHJxHWwAAeEOI.png"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 207234,
+      "likes": 2547
+    },
+    {
+      "author": "Liz Ann Sonders",
+      "handle": "@LizAnnSonders",
+      "role": "찰스슈왑 수석 투자 전략가",
+      "time_et": "2026-12-03 11:16",
+      "text": "Bearish sentiment pulled back sharply in latest @AAIIIsentiment (for the week ended 12/2/26), dropping more than 10ppts, while bulls advanced for a third consecutive week https://t.co/FIfzLbrFP4",
+      "ko": "리즈 앤 손더스: AAII 조사에서 약세 응답 10%p 넘게 급감, 강세 응답은 3주 연속 증가.",
+      "url": "https://x.com/LizAnnSonders/status/2128523697904378236",
+      "media": [
+        "https://pbs.twimg.com/media/HYoJBeVW8AAk-s1.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 10711,
+      "likes": 43
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 11:29",
+      "text": "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang:\n\nTrump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation.\n\nTrump also says we \"almost had a complete market collapse\" when Jensen resigned.",
+      "ko": "트럼프 성명: 조사에서 중요한 게 없으면 젠슨 황이 엔비디아를 이끌어야, 황 사임 때 시장이 거의 붕괴할 뻔했다.",
+      "url": "https://x.com/KobeissiLetter/status/2128527171966693655",
+      "media": [
+        "https://pbs.twimg.com/media/HYoLbooWMAAgANr.png"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 438665,
+      "likes": 4279
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 11:31",
+      "text": "BREAKING: Senator Kennedy: We have an attractive Chinese businesswoman, 20 years your junior, who’s buying billions of dollars’ worth of NVIDIA chips and technology. NVIDIA is making a 75% profit margin on those chips. She’s using that technology to run a data center, or data centers, whose main customers were Chinese companies listed as military companies by the Department of Defense.\n\nAnd on top of that, she wants to have sex with you. That didn’t raise any red flags?\n\nHuang: No red flags.",
+      "ko": "케네디 상원의원이 젠슨 황에게 중국 사업가 앨리스 황과의 관계·칩 판매를 추궁.",
+      "url": "https://x.com/unusual_whales/status/2128527517107761326",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 1106115,
+      "likes": 16876
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 12:17",
+      "text": "BREAKING: US Commerce Secretary Howard Lutnick confirms he will attend a public hearing on December 17th.\n\n“See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then,” he says. https://t.co/fbynqMaXHC",
+      "ko": "러트닉 상무장관이 12월 17일 공개 청문회에 출석하겠다고 확인.",
+      "url": "https://x.com/KobeissiLetter/status/2128539122499195309",
+      "media": [
+        "https://pbs.twimg.com/media/HYoXDStWAAElPO2.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 120098,
+      "likes": 500
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 13:13",
+      "text": "BREAKING: The Senate Banking Committee has voted to authorize a subpoena of Commerce Secretary Lutnick in the event that he does not appear for his December 17th hearing on Nvidia, $NVDA. https://t.co/TxAR0II6CA",
+      "ko": "상원 은행위원회가 러트닉이 12월 17일 엔비디아 청문회에 안 나오면 소환장을 발부하도록 의결.",
+      "url": "https://x.com/KobeissiLetter/status/2128553242657206326",
+      "media": [
+        "https://pbs.twimg.com/media/HYoj3jgXgAAnMo8.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 148221,
+      "likes": 1500
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 13:39",
+      "text": "Trump says he continues to support Nvidia CEO Jensen Huang.\n\nTrump has bought up to $80.5 million in Nvidia stock and debt since January 2025, per his financial disclosures.",
+      "ko": "트럼프가 젠슨 황 지지를 재확인, 트럼프는 2025년 1월 이후 엔비디아 주식·채권 최대 8,050만 달러 매수(재산 공개).",
+      "url": "https://x.com/unusual_whales/status/2128559642922098866",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 112985,
+      "likes": 474
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 헤드라인 계정",
+      "time_et": "2026-12-03 13:57",
+      "text": "$TSM  $NVDA  - TRUMP EXPECTED AT TSMC CHIP PLANT GROUNDBREAKING FRIDAY\n\nPresident Trump is expected to attend a TSMC semiconductor plant groundbreaking in Arizona on Friday, according to people familiar with the plans.\n\nThe project is part of TSMC's U.S. manufacturing expansion,",
+      "ko": "트럼프가 금요일 애리조나 TSMC 반도체 공장 기공식에 참석할 예정.",
+      "url": "https://x.com/DeItaone/status/2128564345970004227",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 87548,
+      "likes": 180
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 기술 애널리스트",
+      "time_et": "2026-12-03 14:16",
+      "text": "Waymo is partnering with AMD $AMD to utilize its x86 processors to power perception, planning, and real‑time vehicle control workloads, as it aims to scale its fleet by 5x to 20,000 robotaxis by the end of 2027.",
+      "ko": "베스 킨디그: 웨이모가 AMD x86 프로세서로 자율주행 연산, 2027년 말까지 로보택시 2만 대로 5배 확대 목표.",
+      "url": "https://x.com/Beth_Kindig/status/2128569048112021997",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 8807,
+      "likes": 84
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체",
+      "time_et": "2026-12-03 14:30",
+      "text": "FUN FACT 🚨: If the S&amp;P 500 finishes December in the red, it would be the first time since World War 2 that the $SPX was down in September, October, November, and December 👀",
+      "ko": "바차트: S&P500이 12월에도 하락하면 2차 대전 이후 처음으로 9~12월 4개월 연속 하락.",
+      "url": "https://x.com/Barchart/status/2128572558685401263",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 29449,
+      "likes": 377
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 14:39",
+      "text": "Asset managers are betting on a surge in market volatility:\n\nNet Volatlity Index, $VIX, futures positioning among asset managers is up to +$50 million, its highest level since the 2022 bear market.\n\nThis follows a record short position in October, when asset managers were positioned for further declines in the $VIX.\n\nAs a result, the 1-month change in net positioning surged to a record +$90.9 million.\n\nThis marks an even larger change than during the 2020 pandemic sell-off.\n\nWe believe, the recent decline in volatility may trigger these long positions to unwind, pushing the $VIX even lower and potentially creating additional demand for equities.\n\nA crowded bet on higher volatility could become another source of support for equities.",
+      "ko": "자산운용사 VIX 선물 순매수 5,000만 달러로 2022년 약세장 이후 최고, 변동성 급등에 베팅.",
+      "url": "https://x.com/KobeissiLetter/status/2128574875677737452",
+      "media": [
+        "https://pbs.twimg.com/media/HYoCU1xXIAAnZDV.jpg"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 75363,
+      "likes": 301
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 14:49",
+      "text": "BREAKING: Tesla, $TSLA, and SpaceX, $SPCX, are “rushing” to agree to deal terms for a merger before Christmas, per CNBC.\n\nIf completed, this would mark the largest merger in history, creating a combined company valued at over $3.5 trillion.",
+      "ko": "CNBC: 테슬라와 스페이스X가 크리스마스 전 합병 조건 합의 서두름, 성사되면 3.5조 달러 규모 사상 최대 합병.",
+      "url": "https://x.com/KobeissiLetter/status/2128577481846219103",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 137335,
+      "likes": 1880
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 매체",
+      "time_et": "2026-12-03 15:01",
+      "text": "WTF\n\n*TRUMP: WARSH CALLED THIS MORNING\n*TRUMP: WARSH TOLD HIM HIGH JOB NUMBERS PROJECTED",
+      "ko": "트럼프: 워시 연준 의장이 오늘 아침 전화해 고용 수치가 높게 나올 것이라 말했다.",
+      "url": "https://x.com/zerohedge/status/2128580396560617933",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 86165,
+      "likes": 639
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식시장 뉴스 계정",
+      "time_et": "2026-12-03 15:27",
+      "text": "Nvidia $NVDA just put out this statement:\n\n\"Over the course of this week, Jensen answered 15 hours of Congress’s questions, and NVIDIA General Counsel Tim Teter provided an additional 10 hours of testimony.\n\nJensen’s testimony today shows the company’s broad commitment to partner https://t.co/TRQ9wGP1az",
+      "ko": "엔비디아 성명: 이번 주 젠슨 황 15시간, 법무총괄 팀 테터 10시간 의회 증언.",
+      "url": "https://x.com/StockMKTNewz/status/2128587070864056346",
+      "media": [
+        "https://pbs.twimg.com/media/HYpCn05XEAAdVRi.png"
+      ],
+      "media_note": "첨부 1개 — 본문 관련 자료(이미지 자체는 열어 보지 않음)",
+      "views": 12012,
+      "likes": 74
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-03 15:29",
+      "text": "BREAKING: Data centers must now pay their own grid costs under the Bipartisan American Affordability and Jobs Act, which Trump just signed into law.",
+      "ko": "트럼프가 서명한 법에 따라 데이터센터가 전력망 비용을 직접 부담하게 됨.",
+      "url": "https://x.com/unusual_whales/status/2128587325118746827",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 36999,
+      "likes": 237
+    }
+  ],
+  "pick": {
+    "index": 22,
+    "reason": "NSA·CISA 양자내성 암호 경고에 비트코인 10% 넘게 폭락 — 좋아요 약 9,400으로 시장 글 중 반응 최대, 빅테크 공동 성명(17번)·FTX 이후 최대 낙폭(25번)·스트래티지 -20%(29번)·고점 대비 -60% 차트(31번)와 한 장면으로 묶기 좋음.\nAI 밸류체인은 젠슨 황 '칩 밀수 첫 인정'(40번)과 증언 중 엔비디아·S&P500 상승 전환(41·43번), 트럼프 지지 성명(45번)이 이어짐."
+  }
+}
