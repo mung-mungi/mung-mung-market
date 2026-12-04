@@ -1,0 +1,428 @@
+{
+  "req": "12/4(금) 뉴욕장(미 동부 15:30 무렵까지, 장 마감 전)과 목요일 장후 — 11월 고용 -6천 명 쇼크(실업률 4.0%)에도 다음 주 연준 인상 확률 95%, 엔비디아 10-Q 제출 지연 보도로 장중 -9%·'제2의 엔론' 논쟁, AI 클라우드주 급락(WSJ: 오픈AI 4분기 매출 내부 전망 20% 미달)·오라클 회사채 금리 사상 최고, S&P500 -1.6%·나스닥100 -2.7%, 비트코인 5만 달러 붕괴(고점 대비 -60%), 트럼프 TSMC 애리조나 기공식(TSMC 1,000억 달러 추가 투자·반도체 관세 200% 경고·금리 인하 압박), 오픈AI 상장 준비, NYT 중국 해킹 보도; 목요일 장후 실적은 비바(시간외 -8%)·도큐사인(+2%)·삼사라·센티넬원 — 영향력 있는 계정만, 루머·익명·밈 제외 (토요일 05:30 KST = 미 동부 금요일 15:30, 금요일 장 마감 전)",
+  "at": "2026-12-05T05:36:40+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널 수석 경제 기자",
+      "time_et": "2026-12-03 15:36",
+      "text": "Trump says Fed Chairman Kevin Warsh called him today to discuss how strong the economy is. \n\n\"It's really a very nice call, I appreciate it. Now the bad part is, he'll say 'Well, now we have to raise interest rates.'\" https://t.co/nBDnmzZL24",
+      "ko": "트럼프 \"워시 연준 의장이 전화로 경제가 강하다고 했다, 나쁜 점은 그러면 금리를 올려야 한다고 할 것\"(목요일 장 마감 직전).",
+      "url": "https://x.com/NickTimiraos/status/2128589107299565891",
+      "media": [
+        "https://video.twimg.com/amplify_video/2128588976579624960/vid/avc1/1256x722/RplocP1ed8kydfPW.mp4"
+      ],
+      "media_note": "동영상 1개(mp4 원본 주소, 영상 내용은 보지 않음)",
+      "views": 898563,
+      "likes": 1950
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-03 16:06",
+      "text": "VEEVA SYSTEMS $VEEV Q3’27 EARNINGS HIGHLIGHTS\n\n🔹 Revenue: $953.4M (Est. $935M) 🟢; +18% YoY\n🔹 Adj. EPS: $2.40 (Est. $2.34) 🟢; +18% YoY\n🔹 Non-GAAP Oper Income: $435.4M (Est. $420M) 🟢; +19% YoY\n🔹 Non-GAAP Net Income: $402.6M (Est. $384M) 🟢; +17% YoY\n\nFY27 Guide:\n🔹 Revenue: $3.714B-$3.717B (Est. $3.689B) 🟢\n🔹 Adj. EPS: ~$9.28 (Est. $9.24) 🟢\n🔹 Non-GAAP Operating Income: ~$1.7B\n\nQ4 Guide:\n🔹 Revenue: $950M-$953M (Est. $944M) 🟢\n🔹 Non-GAAP Oper Income: ~$415M (Est. $413M) 🟢\n🔹 Adj. EPS: ~$2.29 (Est. $2.31) 🔴\n\nAnnouncements:\n🔹 Vault CRM: 28 customers added, including four top 20 biopharmas; 14 top 20 commitments secured; 200+ customers live, including five top 20 biopharmas\n\nOther Q3 Metrics:\n🔹 Subscription Revenue: $792.2M; +16% YoY\n🔹 Non-GAAP Operating Margin: 45.7%; +70 bps YoY\n🔹 Non-GAAP Subscription Gross Margin: 87.3%; +70 bps YoY\n\nComments:\n🔸 “Third quarter results exceeded guidance on all metrics, reflecting another quarter of broad-based, profitable growth.”",
+      "ko": "비바시스템즈 3분기 매출 9.53억 달러·주당순이익 2.40달러로 예상 상회, 연간 가이던스 상향(4분기 EPS 전망은 소폭 하회).",
+      "url": "https://x.com/wallstengine/status/2128596815473713449",
+      "media": [
+        "https://pbs.twimg.com/media/HYpLhecWYAAxSOY.jpg"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 23339,
+      "likes": 69
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-03 16:10",
+      "text": "BREAKING: President Trump says Fed Chair Warsh called him this morning and said “high” jobs numbers are expected.\n\nThe November jobs report is set to be released at 8:30 AM ET tomorrow.\n\nTrump also says it is time for the Fed to lower interest rates.",
+      "ko": "트럼프 \"워시 의장이 고용 숫자가 '높게' 나올 거라고 했다\", 동시에 금리를 내릴 때라고 발언.",
+      "url": "https://x.com/KobeissiLetter/status/2128597848690511975",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 975685,
+      "likes": 7431
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-03 16:11",
+      "text": "SAMSARA $IOT Q3’27 EARNINGS HIGHLIGHTS\n\n🔹 Revenue: $541.2M (Est. $515M) 🟢; +30% YoY\n🔹 Adj. EPS: $0.24 (Est. $0.19) 🟢; +60% YoY\n🔹 ARR: $2.3B; +30% YoY\n🔹 Net New ARR: $138.3M; +32% YoY\n\nFY27 Guide:\n🔹 Revenue: $2.075B-$2.077B (Est. $2.044B) 🟢\n🔹 Adj. EPS: $0.82-$0.83 (Est. $0.77) 🟢\n🔹 Non-GAAP Operating Margin: 22%\n\nQ4 Guide:\n🔹 Revenue: $547M-$549M (Est. $543M) 🟢\n🔹 Adj. EPS: $0.21-$0.22 (Est. $0.21) 🟡\n🔹 Non-GAAP Operating Margin: 23%\n\nOther Q3 Metrics:\n🔹 Non-GAAP Oper Income: $134.2M (Est. $108M) 🟢; +6 pts YoY\n🔹 Non-GAAP Operating Margin: 25%; +600 bps YoY\n🔹 Free Cash Flow: $57.0M (Est. $52.5M) 🟢\n🔹 Non-GAAP Gross Margin: 79%; +100 bps YoY\n\nKey Updates:\n🔹 Customers with $1M+ ARR: record 24 added; over $500M ARR, growing over 50% YoY for the fourth consecutive quarter\n🔹 Agent Studio usage grew 13x quarter over quarter\n\nComments:\n🔸 “We’re at $2.3 billion in ARR, added a record 24 customers with more than $1 million in ARR, and grew Agent Studio usage 13x quarter over quarter.”",
+      "ko": "삼사라 3분기 매출 5.41억 달러(+30%)로 예상 상회, ARR 23억 달러, 에이전트 스튜디오 사용량 전분기 대비 13배.",
+      "url": "https://x.com/wallstengine/status/2128597982585008635",
+      "media": [
+        "https://pbs.twimg.com/media/HYpMlSBWwAAa282.jpg"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 22523,
+      "likes": 63
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "실적 발표 콜 발언 정리 뉴스레터",
+      "time_et": "2026-12-03 16:29",
+      "text": "Veeva CFO: \"Third quarter results exceeded guidance on all metrics, reflecting another quarter of broad-based, profitable growth\"\n\n$VEEV: -8% AH https://t.co/dMwyiEcqFA",
+      "ko": "비바시스템즈, 예상을 모두 넘겼다는 발표에도 시간외 -8%.",
+      "url": "https://x.com/TheTranscript_/status/2128602436260790657",
+      "media": [
+        "https://pbs.twimg.com/media/HYpQosFakAAISuH.png"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 4632,
+      "likes": 14
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-03 16:34",
+      "text": "SENTINELONE $S Q3’27 EARNINGS HIGHLIGHTS\n\n🔹 Revenue: $314.7M (Est. $310M) 🟢; +22% YoY\n🔹 Adj. EPS: $0.11 (Est. $0.09) 🟢; +57% YoY\n🔹 Adj OI: $45.2M (Est. $39M) 🟢; +156% YoY\n🔹 ARR: $1.3B; +21% YoY\n🔹 Buyback Authorization: $300M\n\nRaises FY27 Guide:\n🔹 Revenue: $1.2B (Est. $1.209B) 🟡\n🔹 Non-GAAP Oper Income: $132M (Est. $125M) 🟢\n🔹 Adj. EPS: $0.34 (Est. $0.32) 🟢\n\nQ4 Guide:\n🔹 Revenue: $326M (Est. $326M) 🟡\n🔹 Adj. EPS: $0.11 (Est. $0.11) 🟡\n🔹 Non-GAAP Oper Income: $46M (Est. $46.2M) 🟡\n\nOther Q3 Metrics:\n🔹 Customers with ARR ≥$100K: 1,754; +12%\n🔹 Non-GAAP Gross Margin: 77.3%; -120 bps YoY\n🔹 Cash & Investments: $1.6B\n\nComments:\n🔸 “record third-quarter net new ARR and record profitability”",
+      "ko": "센티넬원 3분기 매출 3.15억 달러(+22%)·EPS 0.11달러로 예상 상회, 3억 달러 자사주 매입 승인.",
+      "url": "https://x.com/wallstengine/status/2128603799468245035",
+      "media": [
+        "https://pbs.twimg.com/media/HYpR0sDa0AAlJLg.png",
+        "https://pbs.twimg.com/media/HYpR3d1bUAAWKh2.jpg"
+      ],
+      "media_note": "이미지 2개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 43147,
+      "likes": 104
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "실적 발표 콜 발언 정리 뉴스레터",
+      "time_et": "2026-12-03 16:41",
+      "text": "Docusign CEO: \"We delivered a strong Q3, and we are raising our full-year Fiscal 2027 guidance for ARR growth, revenue and operating margin\"\n\n$DOCU: +2% AH https://t.co/4iSxaj7bJs https://t.co/YnJiyN9SJy",
+      "ko": "도큐사인 3분기 호실적·연간 가이던스 상향, 시간외 +2%.",
+      "url": "https://x.com/TheTranscript_/status/2128605685357130161",
+      "media": [
+        "https://pbs.twimg.com/media/HYpTk6TWsAAj95m.jpg"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 5410,
+      "likes": 3
+    },
+    {
+      "author": "Bloomberg",
+      "handle": "@business",
+      "role": "블룸버그 공식 계정",
+      "time_et": "2026-12-03 18:10",
+      "text": "Jensen Huang said he is aware Nvidia is in discussions with the SEC, when asked if there is an active investigation by the Wall Street regulator into the chipmaker https://t.co/VCKAsqduAI",
+      "ko": "젠슨 황, SEC 조사 여부 질문에 \"엔비디아가 SEC와 논의 중인 것을 알고 있다\"고 답변.",
+      "url": "https://x.com/business/status/2128627883241267564",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 21932,
+      "likes": 16
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-04 04:59",
+      "text": "BREAKING: Bitcoin falls to a low of $50,050, its lowest level since August 2024.\n\nThis puts Bitcoin down -60% from its all time high.\n\nMicroStrategy, $MSTR, extends 2-day losses to nearly -20%. https://t.co/iu0bUCWwqe https://t.co/Fvz2pEPgD4",
+      "ko": "비트코인 5만 50달러까지 하락, 2024년 8월 이후 최저·고점 대비 -60%. 스트래티지 이틀간 약 -20%.",
+      "url": "https://x.com/KobeissiLetter/status/2128791297641312704",
+      "media": [
+        "https://pbs.twimg.com/media/HYr8Zq9WwAAbIzz.jpg",
+        "https://pbs.twimg.com/media/HYr8ZrCXcAAUY5e.jpg"
+      ],
+      "media_note": "이미지 2개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 343150,
+      "likes": 3644
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-04 08:31",
+      "text": "BREAKING: The US economy unexpectedly loses -6,000 jobs in November, well below expectations of +92,000.\n\nThe unemployment rate fell to 4.0%, below expectations of 4.1%.\n\nOctober's job number was also revised down by -21,000 jobs.\n\nThis marks the 4th negative jobs number since the pandemic.",
+      "ko": "미국 11월 비농업 고용 -6천 명(예상 +9.2만), 실업률은 4.0%로 하락. 팬데믹 이후 4번째 마이너스.",
+      "url": "https://x.com/KobeissiLetter/status/2128844686378827875",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 1002302,
+      "likes": 6943
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널 수석 경제 기자",
+      "time_et": "2026-12-04 08:32",
+      "text": "The U.S. economy lost 6,000 jobs on net in November, and employment in September and October combined was 78,000 lower than previously reported.\n\nThe unemployment rate edged down to 4.0% (unrounded to 4.028% from 4.141%), the lowest since Jan. 2025. https://t.co/y0ZbNe3afx",
+      "ko": "11월 고용 -6천 명, 9~10월 합계 7.8만 명 하향 수정. 실업률 4.0%(소수점 4.028%)로 2025년 1월 이후 최저.",
+      "url": "https://x.com/NickTimiraos/status/2128844980341084671",
+      "media": [
+        "https://pbs.twimg.com/media/HYstHPdXoAAuJxk.png"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 101206,
+      "likes": 560
+    },
+    {
+      "author": "Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(Walter Bloomberg)",
+      "time_et": "2026-12-04 08:39",
+      "text": "FED RATE HIKE ODDS HOLD AT 95% DESPITE SHOCK JOBS REPORT\n\nUS nonfarm payrolls unexpectedly fell by 6,000 in November, sharply missing expectations of +90,000, while September and October payrolls were revised down by a combined 78,000.\n\nDespite the weakening labor market, prediction markets remain firmly positioned for a December 9 rate hike:\n\n🔸 25bps hike — 95%\n🔸 Hold rates — 3%\n🔸 Larger hike — 2%\n\nTraders are maintaining bets on a rate hike next week but scaling back expectations for additional hikes in 2027.",
+      "ko": "고용 쇼크에도 예측시장의 12월 9일 0.25%p 인상 확률 95% 유지, 2027년 추가 인상 기대는 축소.",
+      "url": "https://x.com/DeItaone/status/2128846766728524095",
+      "media": [
+        "https://pbs.twimg.com/media/HYsu0VkWAAAl4mZ.png"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 156207,
+      "likes": 627
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문·와튼스쿨 교수",
+      "time_et": "2026-12-04 08:48",
+      "text": "The US November Jobs Report came in weaker than expected, and not just on the demand side. Specifically:\n The economy lost 6,000 jobs, with the prior two months’ job creation revised down by 78,000; and\n Weekly earnings grew by just 0.2%.\nTogether, these figures have pushed yields lower across the board.\nOn the supply side, labor force participation slipped from 61.9% to 61.8%, which is consistent with the unemployment rate edging down from 4.1% to 4.0%.\n#economy #markets #jobs #employment #unemployment #wages",
+      "ko": "엘에리언: 고용 감소·주급 0.2% 증가에 그쳐 금리 전반 하락, 경제활동참가율 61.9%→61.8%.",
+      "url": "https://x.com/elerianm/status/2128848825380995439",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 42192,
+      "likes": 337
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-04 08:56",
+      "text": "Bitcoin is now down over 60% from its peak in October 2025, the biggest correction since 2022 and the longest peak-to-trough decline ever at 424 days. $BTC https://t.co/WRWKQq5AMx",
+      "ko": "비트코인 2025년 10월 고점 대비 -60% 넘게 하락, 2022년 이후 최대 조정·사상 최장(424일) 하락.",
+      "url": "https://x.com/charliebilello/status/2128851047166996592",
+      "media": [
+        "https://pbs.twimg.com/media/HYsysATWgAA7sZx.png"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 35596,
+      "likes": 426
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-04 09:03",
+      "text": "BREAKING: Nvidia, $NVDA, is expected to delay its 10-Q filing which has a deadline of today to be filed, per Semafor.\n\nThe reasoning behind the delay is not known, with the stock now extending losses to over -7% on the day.\n\nThe deadline to file the 10-Q is 5:30 PM ET today.",
+      "ko": "엔비디아가 오늘 마감인 10-Q(분기 보고서) 제출을 미룰 것으로 예상(세마포 보도), 이유는 불명, 주가 -7% 넘게 하락.",
+      "url": "https://x.com/KobeissiLetter/status/2128852615861879020",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 711633,
+      "likes": 3867
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-04 09:56",
+      "text": "AI CLOUD STOCKS ARE SINKING \n\nNEBIUS $NBIS -11.2%\nCOREWEAVE -11.2%\nIREN -9.1%\nTERAWULF -9.0%\nORACLE -6.9%\n\nTHE WSJ REPORTED OPENAI IS TRACKING NEARLY 20% BELOW ITS INTERNAL Q4 REVENUE OUTLOOK\n\nNEBIUS ALSO FACES A NEW CLASS ACTION OVER 62 GAS GENERATORS AT ITS NEW JERSEY DATA CENTER, AND HAS PUSHED MICROSOFT CAPACITY TO Q2 2027 & ITS $7B ARR GOAL TO FEBRUARY, SEMIANALYSIS SAYS\n\nNVIDIA IS ALSO DOWN 7% AFTER SEMAFOR REPORTED IT IS EXPECTED TO DELAY ITS 10-Q",
+      "ko": "AI 클라우드주 급락(네비우스·코어위브 -11.2%, 오라클 -6.9%). WSJ \"오픈AI 4분기 매출이 내부 전망보다 20% 가까이 미달\".",
+      "url": "https://x.com/wallstengine/status/2128865988343161272",
+      "media": [
+        "https://pbs.twimg.com/media/HYtATclaUAAAj3H.jpg"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 46080,
+      "likes": 238
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-04 10:12",
+      "text": "BREAKING: The S&P 500 extends losses to nearly -1.5% on the day after the US economy loses jobs in November and reports emerge that Nvidia, $NVDA, is set to delay its 10-Q filing.\n\nThe Nasdaq 100 is now down -2.5% on the day. https://t.co/SkIKz01X4A",
+      "ko": "고용 감소·엔비디아 10-Q 지연 보도로 S&P500 약 -1.5%, 나스닥100 -2.5%까지 하락.",
+      "url": "https://x.com/KobeissiLetter/status/2128870033157738777",
+      "media": [
+        "https://pbs.twimg.com/media/HYtDnktWEAAMzMO.png",
+        "https://pbs.twimg.com/media/HYtD54uW0AATNHY.png"
+      ],
+      "media_note": "이미지 2개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 207435,
+      "likes": 1920
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-04 10:29",
+      "text": "YIELDS ON ORACLE 2031 & 2036 BONDS HIT RECORDS OF 8.47% & 8.91%, PER TRADEWEB https://t.co/DKaFi1df1s",
+      "ko": "오라클 2031·2036년 만기 회사채 금리가 각각 8.47%·8.91%로 사상 최고(트레이드웹).",
+      "url": "https://x.com/wallstengine/status/2128874334928429212",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 22032,
+      "likes": 90
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-04 11:57",
+      "text": "Let's get this straight:\n\nThe narrative is now that Nvidia, $NVDA, is \"the next Enron\" because of an anticipated delay in its 10-Q filing?\n\nGiven the unprecedented circumstances surrounding Nvidia, would it not be reasonable to expect additional scrutiny of its regulatory filings?\n\nThis comes despite Nvidia's CFO explicitly stating just 3 days ago that the company was spending additional time reviewing its risk disclosures.\n\nAnd, between the earnings release and the 10-Q filing deadline, Jensen Huang has not only returned as CEO, but also testified to Congress 24 hours ago.\n\nAdditional risk disclosures seem completely normal in these circumstances. \n\nA historical study identified over 2,100 instances of delayed 10-Q and 10-K filings over a 9-year period alone.\n\nFiling delays happen, particularly under extraordinary circumstances.\n\nA delayed filing warrants scrutiny, but it does not establish fraud.",
+      "ko": "코베이시: '엔비디아=제2의 엔론' 서사 반박. 10-Q 지연은 흔한 일(9년간 2,100건 이상)이고 사기의 증거가 아님.",
+      "url": "https://x.com/KobeissiLetter/status/2128896490370114014",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 319416,
+      "likes": 3002
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "금융 속보 스쿼크 서비스",
+      "time_et": "2026-12-04 12:42",
+      "text": "NVIDIA STOCK FALLS 9%, HITTING SESSION LOW, AFTER HUANG TESTIMONY AND 10-Q FILING DELAY REPORT",
+      "ko": "엔비디아 주가 장중 -9% 최저치, 젠슨 황 증언과 10-Q 지연 보도 여파.",
+      "url": "https://x.com/FirstSquawk/status/2128907863699693683",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 22673,
+      "likes": 81
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터",
+      "time_et": "2026-12-04 13:13",
+      "text": "BREAKING: Assets in US money market funds jumped +$94 billion in the week ending December 1st, to a record $8.5 trillion.\n\nSo far in 2026, money market fund assets have surged over +$400 billion, or +5%.\n\nThis builds on growth of ~8% in both 2024 and 2025.\n\nSince 2019, money market fund assets have more than doubled.\n\nThe 7-day average yield across the 100 largest US money market funds stood at 3.82% as of December 1st.\n\nInvestors are piling into risk-free investments ahead of the Fed's anticipated rate hike next week.",
+      "ko": "미국 머니마켓펀드 자산 한 주 새 940억 달러 늘어 사상 최대 8.5조 달러, 다음 주 연준 인상 앞두고 안전자산 쏠림.",
+      "url": "https://x.com/KobeissiLetter/status/2128915487631225258",
+      "media": [
+        "https://pbs.twimg.com/media/HYs9QQTXIAE8QXV.jpg"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 106810,
+      "likes": 409
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장 차트 분석가(CFA, CMT)",
+      "time_et": "2026-12-04 15:04",
+      "text": "Another tough Friday.. SPX -1.6% near the LoD\n\n$NDX $QQQ -2.7% leads the losses... still 4/11 S&P 500 sector ETFs are up @koyfincharts https://t.co/aM0wLXdl0m",
+      "ko": "금요일 S&P500 -1.6%로 장중 저점 부근, 나스닥100 -2.7%로 하락 주도, 11개 업종 중 4개만 상승.",
+      "url": "https://x.com/MikeZaccardi/status/2128943436828999692",
+      "media": [
+        "https://pbs.twimg.com/media/HYuGxkVXwAAN2zq.png"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 1664,
+      "likes": 1
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장 차트 분석가(CFA, CMT)",
+      "time_et": "2026-12-04 15:07",
+      "text": "$ORCL $AVGO $NVDA $AMD are the biggest S&P 500 losers\n\nAnother big AI unwind @stockcharts https://t.co/u66CdjUIwi",
+      "ko": "오라클·브로드컴·엔비디아·AMD가 S&P500 최대 낙폭 종목, 또 한 번의 AI 매도.",
+      "url": "https://x.com/MikeZaccardi/status/2128944227878895922",
+      "media": [
+        "https://pbs.twimg.com/media/HYuHfn5XMAAbHDR.png"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 1936,
+      "likes": 9
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-04 15:07",
+      "text": "TSMC WILL INVEST ANOTHER $100 BILLION IN THE US, CEO C.C. WEI SAID AT TODAY'S ARIZONA GROUNDBREAKING WITH PRESIDENT TRUMP\n\nTHAT TAKES TSMC'S TOTAL PLANNED US INVESTMENT TO $365 BILLION, UP FROM $265 BILLION\n\nIT INCLUDES A NEW 900-ACRE \"SOUTH CAMPUS\" IN PHOENIX, TRUMP SAID https://t.co/t4mLFktN1u",
+      "ko": "TSMC 웨이 CEO, 애리조나 기공식에서 미국 투자 1,000억 달러 추가(총 3,650억 달러) 발표.",
+      "url": "https://x.com/wallstengine/status/2128944266764566729",
+      "media": [
+        "https://video.twimg.com/amplify_video/2128944200125382656/vid/avc1/1920x1080/3OAig1VNG9Dph9U8.mp4"
+      ],
+      "media_note": "동영상 1개(mp4 원본 주소, 영상 내용은 보지 않음)",
+      "views": 12720,
+      "likes": 80
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-04 15:09",
+      "text": "TRUMP: CHIPMAKERS HAVE TWO YEARS TO BUILD IN AMERICA, AFTER THAT \"TARIFFS GO TO 200%\"",
+      "ko": "트럼프 \"반도체 회사들은 2년 안에 미국에 공장을 지어라, 그 뒤엔 관세 200%\".",
+      "url": "https://x.com/wallstengine/status/2128944807531979022",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 11372,
+      "likes": 54
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-04 15:11",
+      "text": "BREAKING: OpenAI has told staff to prepare to operate as a public company and focus on revenue, per CNBC.",
+      "ko": "오픈AI, 직원들에게 상장사처럼 운영하고 매출에 집중하라고 지시(CNBC).",
+      "url": "https://x.com/unusual_whales/status/2128945355668726177",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 63387,
+      "likes": 313
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 매체",
+      "time_et": "2026-12-04 15:24",
+      "text": "*TRUMP: WE HAVE TO LOWER INTEREST RATES\n\n*TRUMP: FED'S WAY OF THINKING IS WRONG\n\n*TRUMP: HAVE TO GET FED TO CHANGE WAY OF THINKING",
+      "ko": "트럼프 \"금리를 내려야 한다, 연준의 사고방식이 틀렸다\".",
+      "url": "https://x.com/zerohedge/status/2128948565313560828",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 27331,
+      "likes": 140
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "주식시장 뉴스·실적 요약 계정",
+      "time_et": "2026-12-04 15:28",
+      "text": "CHINA 🇨🇳 IS LIKELY BEHIND RECENT HACKS OF SEVERAL US GOVERNMENT AGENCIES THAT REACHED SENSITIVE NETWORKS USED BY THE CIA & FBI, NYT REPORTS",
+      "ko": "NYT \"최근 CIA·FBI 민감 네트워크까지 닿은 미 정부기관 해킹 배후는 중국일 가능성\".",
+      "url": "https://x.com/wallstengine/status/2128949520629387285",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 7043,
+      "likes": 37
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹 수석 시장 전략가",
+      "time_et": "2026-12-04 15:30",
+      "text": "S&P 500 forward 12-month EPS up another 0.8% to $423. \n\nUp 36% YTD 📈 https://t.co/Eccl8p4MuX",
+      "ko": "S&P500 향후 12개월 예상 주당순이익 0.8% 더 올라 423달러, 연초 대비 +36%.",
+      "url": "https://x.com/RyanDetrick/status/2128950083861250116",
+      "media": [
+        "https://pbs.twimg.com/media/HYuM0VZWIAAi183.jpg"
+      ],
+      "media_note": "이미지 1개 — 본문 관련 차트·표(이미지 자체는 열어 보지 않음)",
+      "views": 2563,
+      "likes": 24
+    }
+  ],
+  "pick": {
+    "index": 14,
+    "reason": [
+      "엔비디아 10-Q 제출 지연 보도가 금요일 나스닥 -2.7%·AI 밸류체인 동반 급락(오라클·브로드컴·AMD·코어위브)의 직접 계기였습니다.",
+      "고용 쇼크·비트코인 5만 달러 붕괴와 겹쳐 '엔론' 논쟁(코베이시 반박 글)까지 한 장면으로 이어 쓰기 좋습니다."
+    ]
+  }
+}
