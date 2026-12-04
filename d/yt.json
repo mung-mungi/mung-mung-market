@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "C9G3U0ptTgg",
+   "title": "잘 가던 증시, 왜 갑자기 무너졌나 | 오픈AI 매출 쇼크와 반도체 (미국증시 시황)",
+   "published": "2026-12-04T08:22:19+00:00",
+   "url": "https://www.youtube.com/watch?v=C9G3U0ptTgg",
+   "short": false,
+   "thumb": "https://i.ytimg.com/vi/C9G3U0ptTgg/mqdefault.jpg"
+  },
+  {
    "id": "OJ69broS5Io",
    "title": "오늘 밤 0시 젠슨 황 청문회, 이 세 가지만 보세요 | 엔비디아 미국증시",
    "published": "2026-12-03T10:06:47+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/shorts/iXktDPYky-o",
    "short": true,
    "thumb": "https://i.ytimg.com/vi/iXktDPYky-o/mqdefault.jpg"
-  },
-  {
-   "id": "sXZ1zkKMOOE",
-   "title": "데드캣 바운스일까? 반도체 -42% 뒤 반등, 실적은 좋은데 왜 빠졌나 | 속슬·엔비디아",
-   "published": "2026-11-29T14:42:45+00:00",
-   "url": "https://www.youtube.com/watch?v=sXZ1zkKMOOE",
-   "short": false,
-   "thumb": "https://i.ytimg.com/vi/sXZ1zkKMOOE/mqdefault.jpg"
   }
  ]
 }
