@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "vW3WIYXGDSk",
+   "title": "엔비디아 −7.8%, 장부 문제일까? 지연 통보 원문으로 확인했습니다 | 미국증시 시황",
+   "published": "2026-12-05T06:40:50+00:00",
+   "url": "https://www.youtube.com/watch?v=vW3WIYXGDSk",
+   "short": false,
+   "thumb": "https://i.ytimg.com/vi/vW3WIYXGDSk/mqdefault.jpg"
+  },
+  {
    "id": "C9G3U0ptTgg",
    "title": "잘 가던 증시, 왜 갑자기 무너졌나 | 오픈AI 매출 쇼크와 반도체 (미국증시 시황)",
    "published": "2026-12-04T08:22:19+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/shorts/XtBVWMhjZBY",
    "short": true,
    "thumb": "https://i.ytimg.com/vi/XtBVWMhjZBY/mqdefault.jpg"
-  },
-  {
-   "id": "iXktDPYky-o",
-   "title": "데드캣 바운스가 뭐길래? 지금 반등, 진짜 바닥일까 #shorts",
-   "published": "2026-11-29T22:30:35+00:00",
-   "url": "https://www.youtube.com/shorts/iXktDPYky-o",
-   "short": true,
-   "thumb": "https://i.ytimg.com/vi/iXktDPYky-o/mqdefault.jpg"
   }
  ]
 }
