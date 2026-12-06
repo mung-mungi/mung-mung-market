@@ -1,0 +1,539 @@
+{
+  "req": "12/4(금) 뉴욕장 마감·장후와 주말(12/5~6) — 반도체지수 -6.4% 마감, 엔비디아 10-Q 제출 지연·내부통제 '중대한 취약점' 공시와 이사회 조사 확대, 오라클 CDS 사상 최고, 비트코인 4만 2천 달러 붕괴(20억 달러 청산), F-16 추락, TSMC 투자 해명, 오픈AI·앤트로픽 암호 약점 공동 확인, 일요일 블랜치 법무장관 '엔비디아 범죄 증거 없음'·트럼프 '거대 금리 인하' 압박, 오늘 밤부터 23시간 거래, 이번 주 연준·CPI·브로드컴·오라클 일정 — 영향력 있는 계정만, 루머·익명·밈 제외 (월요일 05:30 KST = 미 동부 일요일 15:30)",
+  "at": "2026-12-06T20:42:10+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-04 16:04",
+      "text": "*PHILADELPHIA SEMICONDUCTOR INDEX CLOSES 6.4% LOWER",
+      "ko": "필라델피아 반도체지수(SOX)가 금요일 -6.4%로 마감.",
+      "url": "https://x.com/zerohedge/status/2128958737130099112",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 89580,
+      "likes": 150
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-04 16:07",
+      "text": "BREAKING: The S&P 500 officially closes the week down 0.4 points, marking a decline of -0.01% on the week.\n\nEffectively zero net movement after one of the most eventful weeks of the year. https://t.co/rlVfW3BGGm",
+      "ko": "S&P500 주간 등락 -0.4포인트(-0.01%)로 마감, 격동의 한 주였지만 주간 기준 사실상 제자리.",
+      "url": "https://x.com/KobeissiLetter/status/2128959465185571311",
+      "media": [
+        "https://pbs.twimg.com/media/HYuVR5NXcAAkYMS.png"
+      ],
+      "media_note": "S&P500 주간 차트",
+      "views": 207105,
+      "likes": 1554
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-04 16:15",
+      "text": "Samsung is nearing a deal to buy Modexus Solutions $MOD, the data center cooling maker formerly known as Modine, for about $15 billion in cash, Bloomberg reports. https://t.co/Zu9lsqCZJJ",
+      "ko": "블룸버그: 삼성이 데이터센터 냉각 업체 모덱서스(옛 모딘, MOD)를 약 150억 달러 현금에 인수하는 협상 막바지.",
+      "url": "https://x.com/wallstengine/status/2128961350399578323",
+      "media": [
+        "https://pbs.twimg.com/media/HYuWxi1bkAAiF5G.jpg"
+      ],
+      "media_note": "관련 이미지 1장",
+      "views": 50084,
+      "likes": 223
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-04 16:20",
+      "text": "SPACEX FINALIZES GPU FINANCING DEAL WITH APOLLO, BIGGER THAN INITIALLY ANNOUNCED\n\nAn Apollo-managed entity will purchase up to $51.3B worth of GPU pods and related equipment and lease them to $SPCX for its data centers.\n\nKey financial terms:\n• $43.6B financed, up from $40B https://t.co/7syrS5Fo6H",
+      "ko": "스페이스X, 아폴로와 GPU 금융 계약 확정: 아폴로 측이 최대 513억 달러어치 GPU 장비를 사서 임대, 차입 규모 400억→436억 달러로 확대.",
+      "url": "https://x.com/wallstengine/status/2128962789381443619",
+      "media": [
+        "https://pbs.twimg.com/media/HYuYBEZbAAAu8VC.png",
+        "https://pbs.twimg.com/media/HYuYWeLaEAAlCix.jpg"
+      ],
+      "media_note": "계약 조건 표 이미지 2장",
+      "views": 153410,
+      "likes": 947
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-04 16:46",
+      "text": "*NVIDIA BOARD PROBES CEO HUANG OVER CONFLICT OF INTEREST",
+      "ko": "엔비디아 이사회, 이해충돌 문제로 젠슨 황 CEO 조사(장 마감 후 속보).",
+      "url": "https://x.com/zerohedge/status/2128969165004550327",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 276804,
+      "likes": 1454
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-04 16:48",
+      "text": "$NVDA DELAYS ITS QUARTERLY REPORT, DISCLOSES MATERIAL WEAKNESSES IN INTERNAL FINANCIAL CONTROLS\n\nNVIDIA SAYS SENIOR MANAGEMENT “FAILED TO SET AN APPROPRIATE TONE AT THE TOP.”\n\nKEY DISCLOSURES FROM THE SEC FILING:\n\n1) SENIOR MANAGEMENT FAILED TO DISCLOSE RELATIONSHIPS AS REQUIRED UNDER COMPANY POLICIES.\n\n2) PREVIOUS CONCLUSIONS BY NVIDIA AND ITS AUDITOR, PWC, THAT INTERNAL FINANCIAL CONTROLS WERE EFFECTIVE SHOULD NO LONGER BE RELIED UPON.\n\n3) THE BOARD'S INVESTIGATION HAS EXPANDED TO INCLUDE POLICY VIOLATIONS BY CEO JENSEN HUANG RELATED TO RELATIONSHIPS WITH EMPLOYEES, AS WELL AS POSSIBLE EXPORT CONTROL VIOLATIONS.\n\n4) NVIDIA IS RE-EVALUATING CERTAIN SHIPMENTS OF EXPORT-CONTROLLED PRODUCTS IN TAIWAN.\n\n5) NO RESTATEMENT OF PREVIOUSLY REPORTED FINANCIAL RESULTS.",
+      "ko": "엔비디아 10-Q(분기 보고서) 제출 지연 공시: 내부회계 통제 '중대한 취약점', 경영진 관계 미보고, 젠슨 황 관련·수출통제 위반 가능성까지 이사회 조사 확대, 과거 실적 재작성은 없음.",
+      "url": "https://x.com/wallstengine/status/2128969812609290667",
+      "media": [
+        "https://pbs.twimg.com/media/HYuegJAagAAqUbJ.png",
+        "https://pbs.twimg.com/media/HYuewcZa4AAz_s-.jpg"
+      ],
+      "media_note": "SEC 공시 문서 캡처 2장",
+      "views": 337189,
+      "likes": 1005
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-04 16:58",
+      "text": "SUMMARY OF NVIDIA'S, $NVDA, STATEMENT ON 10-Q DELAY:\n\n1. Nvidia now expects to file its 10-Q by December 9th\n\n2. Identifies \"material weaknesses\" in internal controls over financial reporting\n\n3. No misstatements of previously issued financial statements identified as a result of these weaknesses\n\n4. Senior management \"failed to report\" relationships as required by company policies\n\n5. Previous management conclusions on effectiveness of internal controls should no longer be relied upon\n\n6. Nvidia is reviewing shipments of controlled products in Taiwan for potential US export control violations\n\n7. Re-evaluating disclosures following recent US Congressional hearings\n\n8. Independent board investigation involving Jensen Huang remains ongoing\n\nThe stock falls over -2% in after hours trading.",
+      "ko": "코베이시가 정리한 엔비디아 공시 8개 요점: 12월 9일까지 10-Q 제출 예정, 대만 수출통제 제품 선적 재검토, 시간외 -2% 넘게 하락.",
+      "url": "https://x.com/KobeissiLetter/status/2128972322115584353",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 414581,
+      "likes": 1837
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-04 17:20",
+      "text": "$NVDA'S NEXT WEEK:\n\nDEC 9: DEADLINE FOR ITS DELAYED QUARTERLY REPORT, THE SAME DAY AS THE FED'S RATE DECISION\n\nDEC 10: JENSEN HUANG APPEARS BEFORE THE HOUSE INTELLIGENCE COMMITTEE\n\nDEC 17: COMMERCE SEC. LUTNICK TESTIFIES TO THE SENATE ON NVIDIA'S CHINA CHIP SALES",
+      "ko": "엔비디아 다음 주 일정: 9일 10-Q 마감(연준 금리 결정과 같은 날), 10일 젠슨 황 하원 정보위 출석, 17일 러트닉 상무장관 상원 증언.",
+      "url": "https://x.com/wallstengine/status/2128977852477673725",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 80661,
+      "likes": 378
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-04 17:29",
+      "text": "ORCL CDS closes at a record 400bps, +30 https://t.co/ioq5NYljoy https://t.co/0ACiR4s9mT",
+      "ko": "오라클 신용부도스와프(CDS) 프리미엄이 사상 최고인 400bp(+30bp)로 마감.",
+      "url": "https://x.com/zerohedge/status/2128980012368052516",
+      "media": [
+        "https://pbs.twimg.com/media/HYuoBhsXcAASxk1.jpg"
+      ],
+      "media_note": "오라클 CDS 추이 차트",
+      "views": 115579,
+      "likes": 489
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-04 18:12",
+      "text": "BREAKING: Bitcoin crashes below $42,000, now down nearly -20% on the day.\n\n$2 billion worth of levered positions have been liquidated over the last 60 minutes. https://t.co/LKIcjsZ4wf",
+      "ko": "비트코인 하루 -20% 가까이 폭락해 4만 2천 달러 아래로, 1시간 새 레버리지 포지션 20억 달러 청산(금요일 저녁).",
+      "url": "https://x.com/KobeissiLetter/status/2128990749308162437",
+      "media": [
+        "https://pbs.twimg.com/media/HYuxzXEXcAAfjb8.jpg"
+      ],
+      "media_note": "비트코인 가격 차트",
+      "views": 1241052,
+      "likes": 12948
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-04 18:22",
+      "text": "*F-16 GOES DOWN NEAR IRAN, PILOT RESCUED BY DRONE BOAT: WSJ\n*US SEES DOWNED F-16 AS LIKELY WORK OF IRANIAN MISSILE: WAPO",
+      "ko": "WSJ: 호르무즈 해협 인근에서 미군 F-16 추락, 조종사는 드론 보트로 구조. 워싱턴포스트: 이란 미사일 소행 가능성.",
+      "url": "https://x.com/zerohedge/status/2128993456252977168",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 238830,
+      "likes": 1327
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-04 18:25",
+      "text": "Bitcoin has now lost over two-thirds of its value from the all-time high in October 2025. Finally feels like a capitulation - massive amount of panic selling right now. $BTC https://t.co/NRwrpR1LkL",
+      "ko": "빌렐로: 비트코인이 2025년 10월 사상 최고가 대비 3분의 2 넘게 하락, '항복(capitulation) 같은 공포 매도'.",
+      "url": "https://x.com/charliebilello/status/2128994191380189308",
+      "media": [
+        "https://pbs.twimg.com/media/HYu0ahtXkAAfcKN.png"
+      ],
+      "media_note": "비트코인 고점 대비 하락률 차트",
+      "views": 55124,
+      "likes": 640
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-04 18:37",
+      "text": "TRUMP ON $NVDA CEO JENSEN HUANG:\n\nSAW NOTHING CRIMINAL IN HIS TESTIMONY\n\nSAW NOTHING THAT WOULD MAKE HIM LEAVE THE COMPANY\n\nDECLINED TO DISCUSS A POSSIBLE PARDON\n\nHUANG “PERHAPS” DESERVED TOUGH QUESTIONING; HAS TO GO THROUGH THIS FOR A WHILE\n\nWOULD LIKE TO SEE THE HEARINGS END",
+      "ko": "트럼프, 젠슨 황 증언에서 '범죄로 보이는 건 없었다', 사임할 이유도 없다고 발언, 사면 질문엔 답 안 함.",
+      "url": "https://x.com/wallstengine/status/2128997139519050213",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 48498,
+      "likes": 325
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-04 20:50",
+      "text": "TSMC CLARIFIED IT HAS NOT INCREASED ITS ARIZONA INVESTMENT\n\nTHE $100 BILLION $TSM CEO C.C. WEI CITED AT TODAY'S GROUNDBREAKING WAS ALREADY PART OF ITS PREVIOUSLY DISCLOSED $265 BILLION TOTAL, NOT NEW MONEY\n\nNOTE: TRUMP HAD COUNTED WEI'S $100B AS NEW, PUTTING THE TOTAL AT $365B",
+      "ko": "TSMC 해명: 기공식에서 말한 1,000억 달러는 기존에 밝힌 총 2,650억 달러에 포함된 금액으로 신규 투자 아님(트럼프는 총 3,650억 달러로 계산).",
+      "url": "https://x.com/wallstengine/status/2129030653173956725",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 57719,
+      "likes": 282
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-04 21:12",
+      "text": "BREAKING: US job cut announcements surged +71% MoM in November, to 75,321, the highest November total since 2022, and +59% above the 2015-2025 average for the month.\n\nConsumer Products companies led last month’s layoffs with 16,807 cuts, the largest monthly total since at least 2012. \n\nYear-to-date, US-based companies have announced 692,510 job cuts.\n\nTechnology has recorded the largest number of reductions among sectors over this period, at 178,450, up +16% YoY.\n\nMarket and economic conditions accounted for 25,107 announced job cuts in November, or ~33% of all layoffs, bringing the YTD total to 155,638, the most cited reason for job cuts.\n\nAI has been cited as a reason for 142,393 job cuts so far in 2026, or ~21% of all announcements, up +160% YoY.\n\nLayoffs are picking up heading into year-end.",
+      "ko": "챌린저 집계 11월 미국 기업 감원 발표 7.5만 명(+71%), 2022년 이후 11월 최대. 올해 AI를 이유로 든 감원 14.2만 명(+160%).",
+      "url": "https://x.com/KobeissiLetter/status/2129036032079269990",
+      "media": [
+        "https://pbs.twimg.com/media/HYtcMRkWYAAbACO.jpg"
+      ],
+      "media_note": "월별 감원 발표 추이 차트",
+      "views": 220808,
+      "likes": 1198
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-04 21:46",
+      "text": "The prevailing narrative is now:\n\n1. Nvidia is an accounting fraud and \"the next Enron\"\n\n2. Crypto is going to zero because AI will render it useless\n\n3. US Congress is going to ban AI because it is so dangerous\n\n4. The entire AI industry is being propped up by circular financing\n\n5. The private credit market is a ticking time bomb\n\n6. AI will break modern encryption and compromise the global financial system\n\nThis is the definition of panic.\n\nRationality is alpha in this environment.",
+      "ko": "코베이시: '엔비디아=엔론', '코인은 0', 'AI 금지', '순환 투자', '사모신용 폭탄', 'AI가 암호를 깬다' — 지금 시장 서사는 공포 그 자체, 이성이 곧 수익.",
+      "url": "https://x.com/KobeissiLetter/status/2129044588325183870",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 1633850,
+      "likes": 20490
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-05 06:50",
+      "text": "Micron is now “pretty much out” of making storage chips (mobile NAND) for smartphones, CEO Sanjay Mehrotra says, as it shifts output to higher-margin data center SSDs for AI. $MU still supplies the main working memory (DRAM) chips for phones.",
+      "ko": "마이크론 CEO: 스마트폰용 저장 메모리(모바일 낸드) 사업에서 사실상 철수, AI 데이터센터 SSD로 생산 전환. 휴대폰 D램 공급은 유지.",
+      "url": "https://x.com/wallstengine/status/2129181548675223624",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 121159,
+      "likes": 1087
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-05 10:50",
+      "text": "ELON MUSK SAYS SPACEX IS SEEING AI CHIP RENTAL PRICES RISE \"SIGNIFICANTLY\" FOR LARGE CLUSTERS, EVEN AS PRICES FALL FOR SMALLER ONES UNDER ABOUT 5,000 GPUS\n\nHE SAID $SPCX \"DESPERATELY\" WANTS TO RENT MORE COMPUTE TO RUN GROK SO IT CAN USE ALL OF ITS COLOSSUS 2 SUPERCOMPUTER FOR TRAINING, AND ASKED ANYONE WITH SPARE CAPACITY TO REACH OUT\n\nIT COMES AFTER SEMIANALYSIS SAID RENTAL PRICES FOR NVIDIA'S TOP CHIPS FELL 10% IN NOVEMBER, THE FIRST MONTHLY DROP FOR MANY CONTRACTS",
+      "ko": "머스크: 대형 클러스터 AI 칩 임대료는 '크게' 오르는 중(5천 개 미만 소형은 하락), 스페이스X는 그록 운영용 컴퓨팅을 '절실히' 더 빌리고 싶다.",
+      "url": "https://x.com/wallstengine/status/2129242102995325128",
+      "media": [
+        "https://pbs.twimg.com/media/HYyWaAqXoAE8aVg.jpg"
+      ],
+      "media_note": "머스크 관련 이미지 1장",
+      "views": 166514,
+      "likes": 831
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "공인재무분석사(CFA)·시장 분석가",
+      "time_et": "2026-12-05 11:11",
+      "text": "StanChart: Global semiconductors 12-month forward P/E ratio... from above 30x to near 10x\n\n'With global semiconductor valuations having derated to a 10.5x 12-month forward P/E ratio, we believe regulatory, financing and AI capex risks have been largely priced in' https://t.co/6MpKTxge8n",
+      "ko": "스탠다드차타드: 글로벌 반도체 12개월 선행 주가수익비율(PER)이 30배 이상에서 10.5배로 하락, 규제·자금·AI 투자 위험은 대부분 반영됐다는 판단(차트).",
+      "url": "https://x.com/MikeZaccardi/status/2129247178996465911",
+      "media": [
+        "https://pbs.twimg.com/media/HYybBsuWkAAxMDl.png"
+      ],
+      "media_note": "글로벌 반도체 선행 PER 차트",
+      "views": 18857,
+      "likes": 175
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-05 11:42",
+      "text": "FOXCONN, APPLE'S BIGGEST IPHONE ASSEMBLER & NVIDIA'S LARGEST AI SERVER MAKER, SAYS NOVEMBER SALES JUMPED 49% FROM A YEAR EARLIER TO ABOUT $38 BILLION ON AI SERVER DEMAND",
+      "ko": "폭스콘 11월 매출 전년 대비 +49%, 약 380억 달러. AI 서버 수요 덕분.",
+      "url": "https://x.com/wallstengine/status/2129255157510664357",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 136974,
+      "likes": 940
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(헤드라인 속보 계정)",
+      "time_et": "2026-12-05 12:29",
+      "text": "OPENAI AND ANTHROPIC CONFIRM AI DISCOVERED WEAKNESSES IN INTERNET ENCRYPTION\n\nOpenAI and Anthropic jointly confirmed that unreleased AI models independently identified mathematical weaknesses in cryptography used to protect the internet.\n\nBoth companies emphasized that there is no immediate threat to the public and NIST’s post-quantum standards are unaffected.\n\nThe findings were shared with the U.S. government and prompted accelerated security preparations.\n\nOpenAI and Anthropic are now targeting the first half of 2027 for migrating their systems to post-quantum cryptography, with critical systems transitioning earlier.\n\nBoth labs have restricted access to the discoveries and are withholding technical details to limit potential misuse.",
+      "ko": "오픈AI·앤트로픽 공동 확인: 미공개 AI 모델이 인터넷 암호 체계의 수학적 약점을 각각 발견, 당장 위협은 없고 2027년 상반기까지 양자내성암호로 전환 목표.",
+      "url": "https://x.com/DeItaone/status/2129266993433846216",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 434948,
+      "likes": 1628
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-05 16:19",
+      "text": "US tech profitability has never been stronger:\n\nProfit margins across tech-related sectors are up to a record 23.5% over the last 12 months.\n\nThis is more than double the ~10.0% margins across non-tech-related sectors.\n\nTo put this into perspective, from 2005 to 2007, tech and https://t.co/6tHIeIrkNp",
+      "ko": "미국 기술 업종 이익률이 최근 12개월 23.5%로 사상 최고, 비기술 업종(약 10%)의 두 배 이상(차트).",
+      "url": "https://x.com/KobeissiLetter/status/2129324772274163817",
+      "media": [
+        "https://pbs.twimg.com/media/HYyEkVHXwAAemtA.jpg"
+      ],
+      "media_note": "기술 vs 비기술 이익률 차트",
+      "views": 209133,
+      "likes": 1489
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "바차트(시장 데이터·차트 회사)",
+      "time_et": "2026-12-05 20:48",
+      "text": "JUST IN 🚨: Bitcoin $BTC falls to its most oversold level in history on the weekly chart 📉 📉 https://t.co/H1yO7a75hx",
+      "ko": "바차트: 비트코인 주봉 기준 역사상 가장 과매도 수준(차트).",
+      "url": "https://x.com/Barchart/status/2129392444315746544",
+      "media": [
+        "https://pbs.twimg.com/media/HY0fJOSXsAA_goG.png"
+      ],
+      "media_note": "비트코인 주봉 RSI 차트",
+      "views": 87316,
+      "likes": 1236
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문",
+      "time_et": "2026-12-06 00:59",
+      "text": "In a week when the world lost Warren Buffett, the best example of enduring and humble stewardship, the global economy and markets navigated more Nvidia-related uncertainties, crypto contagion, a disappointing US Jobs Report, and widening emerging-market divergences.\nFor more details, please use one of the two links below to my weekly look back at the global economy and markets, and what to watch in a busy week ahead, featuring US CPI, the Fed, and lots of other data and central bank meetings around the world.\nhttps://t.co/bL79xtyyOc\nhttps://t.co/smtOlkS1T0\n#economy #Markets",
+      "ko": "엘에리언: 버핏을 잃은 한 주, 엔비디아 불확실성·코인 전염·실망스러운 고용·신흥국 격차가 겹쳤고 다음 주는 CPI·연준이 핵심.",
+      "url": "https://x.com/elerianm/status/2129455767292141610",
+      "media": [
+        "https://pbs.twimg.com/media/HY1Ytm8boAE0HEh.jpg"
+      ],
+      "media_note": "주간 회고 글 대표 이미지",
+      "views": 25913,
+      "likes": 142
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-06 02:49",
+      "text": "AMAZON'S AWS HAS CUT THE TIME TO BUILD & BRING NEW DATA CENTER CAPACITY ONLINE FROM 30 MONTHS TO ABOUT 12.\n\nAWS HAS BEEN BRINGING 20 DATA CENTER ROOMS ONLINE A WEEK IN 2026, ADDING TENS OF THOUSANDS OF AI CHIPS WEEKLY.\n\n$AMZN'S FOOTPRINT WILL DOUBLE FROM END-2024 TO END-2026. https://t.co/F2QFwFuPgl",
+      "ko": "아마존 AWS, 새 데이터센터 가동까지 걸리는 시간을 30개월→약 12개월로 단축, 2026년 매주 데이터센터 방 20개씩 가동.",
+      "url": "https://x.com/wallstengine/status/2129483452617834784",
+      "media": [],
+      "media_note": "첨부 없음(인용한 원글 미확인)",
+      "views": 109143,
+      "likes": 1086
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신",
+      "time_et": "2026-12-06 03:10",
+      "text": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports https://t.co/PfIrpC1thN",
+      "ko": "교도통신: 일본은행(BOJ)이 다음 주 기준금리를 1.5%로 올리겠다고 정부에 전달.",
+      "url": "https://x.com/Reuters/status/2129488558587003012",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 89329,
+      "likes": 150
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "더 트랜스크립트(어닝콜 발언 정리 계정)",
+      "time_et": "2026-12-06 09:11",
+      "text": "Key earnings to watch next week include Oracle and Broadcom (AI), Costco and Lululemon (consumer), and Toll Brothers (housing).\n\nM: $ORCL $TOL\nT: $SNPS $LULU $AZO $CASY $AVAV $OLLI $SAIL $BRZE $THO\nW: $AVGO $ADBE $CHWY $CPB\nTh: $COST $CIEN $BIRK $PL https://t.co/9qx44MFimI",
+      "ko": "다음 주 주요 실적: 월 오라클, 수 브로드컴·어도비, 목 코스트코·시에나 등(일정표 이미지).",
+      "url": "https://x.com/TheTranscript_/status/2129579512283447459",
+      "media": [
+        "https://pbs.twimg.com/media/HY3JSARaoAAMmRb.jpg"
+      ],
+      "media_note": "다음 주 실적 일정표",
+      "views": 5761,
+      "likes": 28
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-06 09:36",
+      "text": "Key Events This Week:\n\n1. US 10Y Note Auction - Tuesday\n\n2. November Existing Home Sales data - Wednesday\n\n3. December Fed Interest Rate Decision - Wednesday\n\n4. Broadcom, $AVGO, Reports Earnings - Wednesday\n\n5. Nvidia's, $NVDA, Delayed 10-Q Due by 5:30 PM ET - Wednesday\n\n6. November CPI Inflation data - Thursday\n\n7. Jensen Huang Testifies Before US House Intelligence Committee - Thursday\n\n8. IEA Monthly Report - Friday\n\n A highly eventful week is ahead of us.",
+      "ko": "이번 주 핵심 일정: 화 10년물 입찰, 수 연준 금리 결정·브로드컴 실적·엔비디아 10-Q 마감, 목 11월 CPI·젠슨 황 하원 정보위 증언, 금 IEA 보고서.",
+      "url": "https://x.com/KobeissiLetter/status/2129585864682459393",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 198257,
+      "likes": 1333
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "공인재무분석사(CFA)·시장 분석가",
+      "time_et": "2026-12-06 09:38",
+      "text": "The Nasdaq 100 is expected to grow earnings by 28% next year... but that's gotta be a wide confidence interval... all hinges on AI GS https://t.co/wBylhoLpsx",
+      "ko": "골드만삭스: 나스닥100의 내년 주당순이익 증가율 전망 +28%, 결국 AI에 달렸다(차트).",
+      "url": "https://x.com/MikeZaccardi/status/2129586158384316517",
+      "media": [
+        "https://pbs.twimg.com/media/HY3PU4ZXkAADzKH.png"
+      ],
+      "media_note": "나스닥100 EPS 증가율 전망 차트",
+      "views": 4457,
+      "likes": 32
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-06 10:18",
+      "text": "BREAKING: President Trump calls on the Fed to make a \"giant\" interest rate cut this week.\n\n\"We don't need a little rate cut, we need a giant one,\" Trump says.\n\nThe Fed is expected to hike rates on Wednesday. https://t.co/2RPa2QWSeB",
+      "ko": "트럼프 \"작은 인하가 아니라 거대한 금리 인하가 필요하다\" — 연준은 수요일 인상이 예상되는 상황.",
+      "url": "https://x.com/KobeissiLetter/status/2129596311741567294",
+      "media": [
+        "https://pbs.twimg.com/media/HY3YT0fXwAAqYW5.png"
+      ],
+      "media_note": "트럼프 발언 관련 이미지",
+      "views": 615093,
+      "likes": 7860
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "베스포크 인베스트먼트 그룹(시장 리서치)",
+      "time_et": "2026-12-06 10:48",
+      "text": "Here are two charts showing the explosion in data center spending from the US Census' monthly construction spending report.\n\nPrivate construction spending on data centers crossed $100 billion annualized for the first time, and it now makes up 13.1% of private nonresidential. https://t.co/LvyK6r3Nqh",
+      "ko": "베스포크: 미국 민간 데이터센터 건설 지출이 연율 1,000억 달러를 처음 돌파, 민간 비주거 건설의 13.1%(차트 2장).",
+      "url": "https://x.com/bespokeinvest/status/2129603934545383755",
+      "media": [
+        "https://pbs.twimg.com/media/HY3eflmXgAAD3kZ.png"
+      ],
+      "media_note": "데이터센터 건설 지출 차트 2개",
+      "views": 6422,
+      "likes": 11
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널 수석 경제 기자",
+      "time_et": "2026-12-06 11:05",
+      "text": "Ahead of this week’s widely expected rate increase, the Fed gets an all caps message from President Trump, who says there is “no real inflation” and that prices are falling https://t.co/2b1YCzQwCM",
+      "ko": "티미라오스: 금리 인상이 유력한 연준 회의 직전, 트럼프가 대문자 글로 '진짜 인플레이션은 없다, 물가는 내리고 있다'고 압박.",
+      "url": "https://x.com/NickTimiraos/status/2129608261187916284",
+      "media": [
+        "https://pbs.twimg.com/media/HY3jbVgWkAA99uP.jpg"
+      ],
+      "media_note": "트럼프 트루스소셜 글 캡처",
+      "views": 97336,
+      "likes": 610
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-06 11:24",
+      "text": "BREAKING: Major US stock exchanges will officially begin 23-hour trading, 5 days a week, tonight at 9 PM ET.\n\nBoth the Nasdaq and NYSE Arca will transition to the new trading schedule.\n\nThis includes just a 1-hour daily pause from 8 PM to 9 PM ET during the trading week.",
+      "ko": "나스닥·NYSE 아카, 한국시간 월요일 오전 11시(미 동부 일요일 21시)부터 주 5일 하루 23시간 거래 시작(20~21시 1시간만 휴장).",
+      "url": "https://x.com/KobeissiLetter/status/2129612832513953822",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 973525,
+      "likes": 10192
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-06 11:44",
+      "text": "U.S. ATTORNEY GENERAL TODD BLANCHE SAYS THE DOJ HAS NO EVIDENCE THAT $NVDA OR CEO JENSEN HUANG COMMITTED A CRIME.\n\nBLANCHE SAYS NVIDIA IS NOT A TARGET OF THE MEGASPEED INVESTIGATION.\n\n“NVIDIA HAS BEEN A GOOD CORPORATE CITIZEN UP TO THIS POINT.” https://t.co/4cz6mHCB2A",
+      "ko": "블랜치 법무장관: 엔비디아·젠슨 황의 범죄 증거는 없고 엔비디아는 메가스피드 수사의 대상이 아니다(인터뷰 영상).",
+      "url": "https://x.com/wallstengine/status/2129618036152013224",
+      "media": [
+        "https://video.twimg.com/amplify_video/2129616912762216448/vid/avc1/1280x720/hz1WCNiHFZDSVt1o.mp4"
+      ],
+      "media_note": "블랜치 인터뷰 동영상 1개(mp4 원본 주소, 영상 내용은 보지 않음)",
+      "views": 61879,
+      "likes": 714
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-06 12:01",
+      "text": "$NVDA perpetual futures are now trading higher on @liquidtrading, erasing all after-hours losses tied to its delayed SEC filing after U.S. AG Todd Blanche said the DOJ has no evidence that Nvidia or Jensen Huang committed a crime. https://t.co/VlfvElMS7u https://t.co/yZfrqeLUC1",
+      "ko": "블랜치 발언 뒤 엔비디아 무기한 선물이 상승, 10-Q 지연으로 인한 시간외 낙폭을 모두 회복.",
+      "url": "https://x.com/wallstengine/status/2129622231059943800",
+      "media": [
+        "https://pbs.twimg.com/media/HY3wILUawAAGcM1.jpg"
+      ],
+      "media_note": "엔비디아 무기한 선물 가격 화면",
+      "views": 40100,
+      "likes": 275
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-06 12:53",
+      "text": "BREAKING: Short interest in the S&P 500 ETF, $SPY, is down to ~0.5% of its outstanding shares, its lowest since January 2018.\n\nThis figure has dropped -3.5 percentage points since March.\n\nBy comparison, during the 2022 bear market, this metric surged to ~7.0%, while during the 2020 pandemic sell-off, it peaked at ~7.3%.\n\nThis follows significant short-covering after the S&P 500 bottomed on Friday, November 20th, and has rallied +6% since then.\n\nGoldman Sachs' basket of the most-shorted stocks rallied +18% over the same period.\n\nInvestors are rapidly reducing their bearish bets.",
+      "ko": "S&P500 ETF(SPY) 공매도 잔고가 주식 수의 약 0.5%로 2018년 1월 이후 최저, 11월 20일 저점 이후 숏커버링 진행(차트).",
+      "url": "https://x.com/KobeissiLetter/status/2129635362821505069",
+      "media": [
+        "https://pbs.twimg.com/media/HY3XEFBWcAAb0M3.jpg"
+      ],
+      "media_note": "SPY 공매도 비율 차트",
+      "views": 136569,
+      "likes": 639
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신",
+      "time_et": "2026-12-06 15:20",
+      "text": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work https://t.co/IOs3iMAJ2X",
+      "ko": "로이터 단독: 미국 국가안보국(NSA), AI를 이용한 암호 연구 제한을 검토.",
+      "url": "https://x.com/Reuters/status/2129672287645270101",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 22603,
+      "likes": 10
+    }
+  ],
+  "pick": {
+    "index": 5,
+    "reason": [
+      "금요일 장 마감 뒤 나온 엔비디아 10-Q 지연·내부통제 '중대한 취약점' 공시가 주말 내내 AI 밸류체인과 코인 공포 서사의 중심이었습니다.",
+      "일요일 블랜치 법무장관의 '범죄 증거 없음' 발언으로 무기한 선물이 시간외 낙폭을 되돌려, 9일 10-Q 마감·연준 결정까지 한 흐름으로 이어 쓰기 좋습니다."
+    ]
+  }
+}
