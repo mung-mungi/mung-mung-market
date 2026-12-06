@@ -1,0 +1,479 @@
+{
+ "at": "2026-12-06 13:15",
+ "weekend": true,
+ "problems": [
+  "p-bond.html: 쉬는 동안 화면이 계속 바뀜 3초에 50번(버벅임·배터리) — attributes @I.dot 14번, childList @DIV.mm-bd-steps 12번",
+  "p-prices.html: 쉬는 동안 화면이 계속 바뀜 3초에 20번(버벅임·배터리) — childList @SPAN.mm-new 10번, attributes @SPAN.mm-new 10번",
+  "IR 서재: 101.7시간 갱신 없음(마지막 12.02 07:36)",
+  "옛 코드로 덮인 페이지 20개(정리 다시 입히면 바뀜): index.html, p-bond.html, p-brief.html, p-cal.html, p-capex.html, p-earn.html"
+ ],
+ "total_kb": 4277,
+ "total_inline": 346,
+ "prev_total_kb": 3386,
+ "prev_total_inline": 245,
+ "heaviest": [
+  [
+   1264,
+   "p-earn.html"
+  ],
+  [
+   753,
+   "p-trend.html"
+  ],
+  [
+   382,
+   "p-cal.html"
+  ]
+ ],
+ "fresh": [
+  {
+   "name": "시세(5분)",
+   "path": "live/stamp.json",
+   "age_h": 4.2,
+   "limit_h": 62,
+   "state": "ok",
+   "last": "12.06 09:03"
+  },
+  {
+   "name": "시장 경고등",
+   "path": "d/lights",
+   "age_h": 3.8,
+   "limit_h": 90,
+   "state": "ok",
+   "last": "12.06 09:29"
+  },
+  {
+   "name": "옵션 온도계",
+   "path": "d/opt",
+   "age_h": 3.8,
+   "limit_h": 90,
+   "state": "ok",
+   "last": "12.06 09:29"
+  },
+  {
+   "name": "주요 뉴스",
+   "path": "d/policy",
+   "age_h": 1.8,
+   "limit_h": 30,
+   "state": "ok",
+   "last": "12.06 11:26"
+  },
+  {
+   "name": "AI·테크 뉴스",
+   "path": "d/tech",
+   "age_h": 4.4,
+   "limit_h": 36,
+   "state": "ok",
+   "last": "12.06 08:49"
+  },
+  {
+   "name": "유튜브 영상",
+   "path": "d/yt.json",
+   "age_h": 17.7,
+   "limit_h": 9999,
+   "state": "ok",
+   "last": "12.05 19:33"
+  },
+  {
+   "name": "공포·탐욕",
+   "path": "d/fng.json",
+   "age_h": 5.7,
+   "limit_h": 90,
+   "state": "ok",
+   "last": "12.06 07:30"
+  },
+  {
+   "name": "금융 스트레스",
+   "path": "d/stress",
+   "age_h": 25.3,
+   "limit_h": 90,
+   "state": "ok",
+   "last": "12.05 11:55"
+  },
+  {
+   "name": "시황 브리핑",
+   "path": "d/brief",
+   "age_h": 5.8,
+   "limit_h": 90,
+   "state": "ok",
+   "last": "12.06 07:28"
+  },
+  {
+   "name": "목표주가",
+   "path": "d/targets",
+   "age_h": 5.8,
+   "limit_h": 26,
+   "state": "ok",
+   "last": "12.06 07:28"
+  },
+  {
+   "name": "실적 노트",
+   "path": "d/notes.json",
+   "age_h": 19.8,
+   "limit_h": 132,
+   "state": "ok",
+   "last": "12.05 17:26"
+  },
+  {
+   "name": "공매도",
+   "path": "d/short",
+   "age_h": 3.8,
+   "limit_h": 132,
+   "state": "ok",
+   "last": "12.06 09:27"
+  },
+  {
+   "name": "경제지표",
+   "path": "d/econ",
+   "age_h": 5.8,
+   "limit_h": 72,
+   "state": "ok",
+   "last": "12.06 07:28"
+  },
+  {
+   "name": "아이디어(저평가·고수)",
+   "path": "d/ideas",
+   "age_h": 0.8,
+   "limit_h": 90,
+   "state": "ok",
+   "last": "12.06 12:28"
+  },
+  {
+   "name": "IR 서재",
+   "path": "d/ir",
+   "age_h": 101.7,
+   "limit_h": 96,
+   "state": "late",
+   "last": "12.02 07:36"
+  }
+ ],
+ "posts": {
+  "total_24h": 29,
+  "by_author": {
+   "github-actions[bot]": 12,
+   "mung-mungi": 14,
+   "mung-bot": 3
+  },
+  "bot_under_5min": 0,
+  "busiest_hour_posts": 7,
+  "hours_over_10": 0
+ },
+ "drift": [
+  "index.html",
+  "p-bond.html",
+  "p-brief.html",
+  "p-cal.html",
+  "p-capex.html",
+  "p-earn.html",
+  "p-econ.html",
+  "p-fx.html",
+  "p-insider.html",
+  "p-lights.html",
+  "p-neo.html",
+  "p-opt.html",
+  "p-policy.html",
+  "p-prices.html",
+  "p-qtr.html",
+  "p-short.html",
+  "p-supply.html",
+  "p-targets.html",
+  "p-tech.html",
+  "p-trend.html"
+ ],
+ "lost": [],
+ "live_lag": null,
+ "pages": {
+  "index.html": {
+   "kb": 135,
+   "inline": 18,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 2377,
+   "elements": 437
+  },
+  "p-bond.html": {
+   "kb": 74,
+   "inline": 16,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 50,
+   "idle_top": [
+    "attributes @I.dot 14번",
+    "childList @DIV.mm-bd-steps 12번"
+   ],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 6034,
+   "elements": 2848
+  },
+  "p-brief.html": {
+   "kb": 116,
+   "inline": 29,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 46550,
+   "elements": 2465
+  },
+  "p-cal.html": {
+   "kb": 382,
+   "inline": 15,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 8199,
+   "elements": 816
+  },
+  "p-capex.html": {
+   "kb": 61,
+   "inline": 12,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 8210,
+   "elements": 993
+  },
+  "p-earn.html": {
+   "kb": 1264,
+   "inline": 27,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 16646,
+   "elements": 28055
+  },
+  "p-econ.html": {
+   "kb": 66,
+   "inline": 12,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 6169,
+   "elements": 1562
+  },
+  "p-fx.html": {
+   "kb": 80,
+   "inline": 13,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 5351,
+   "elements": 966
+  },
+  "p-insider.html": {
+   "kb": 69,
+   "inline": 12,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 6227,
+   "elements": 2954
+  },
+  "p-lights.html": {
+   "kb": 183,
+   "inline": 26,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 10620,
+   "elements": 2622
+  },
+  "p-neo.html": {
+   "kb": 130,
+   "inline": 13,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 12142,
+   "elements": 1550
+  },
+  "p-opt.html": {
+   "kb": 91,
+   "inline": 16,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 5402,
+   "elements": 2307
+  },
+  "p-policy.html": {
+   "kb": 89,
+   "inline": 16,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 4236,
+   "elements": 8952
+  },
+  "p-prices.html": {
+   "kb": 157,
+   "inline": 15,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 20,
+   "idle_top": [
+    "childList @SPAN.mm-new 10번",
+    "attributes @SPAN.mm-new 10번"
+   ],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 8819,
+   "elements": 2814
+  },
+  "p-pros.html": {
+   "kb": 56,
+   "inline": 7,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 4749,
+   "elements": 1306
+  },
+  "p-qtr.html": {
+   "kb": 80,
+   "inline": 13,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 3644,
+   "elements": 2985
+  },
+  "p-short.html": {
+   "kb": 110,
+   "inline": 15,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 6486,
+   "elements": 2624
+  },
+  "p-supply.html": {
+   "kb": 83,
+   "inline": 13,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 6895,
+   "elements": 1744
+  },
+  "p-targets.html": {
+   "kb": 150,
+   "inline": 18,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 7250,
+   "elements": 5221
+  },
+  "p-tech.html": {
+   "kb": 91,
+   "inline": 16,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 4109,
+   "elements": 5557
+  },
+  "p-trend.html": {
+   "kb": 753,
+   "inline": 17,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 849,
+   "elements": 2254
+  },
+  "p-value.html": {
+   "kb": 57,
+   "inline": 7,
+   "missing_core": [],
+   "doctype_first": true,
+   "idle_changes": 0,
+   "idle_top": [],
+   "errors": [],
+   "missing_files": [],
+   "overflow": false,
+   "height": 3965,
+   "elements": 2830
+  }
+ }
+}
