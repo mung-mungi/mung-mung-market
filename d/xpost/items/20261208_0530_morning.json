@@ -1,0 +1,417 @@
+{
+  "req": "12/7(월) 뉴욕장 — 엔비디아 10-Q 대기 속 -8%대 급락(고점 대비 -48%)·밴스 '젠슨 황 수사 대상 아님'·첫 최고준법감시인 채용, 테슬라·스페이스X 합병 결렬로 테슬라 -10%대, 코어위브 제인스트리트 30억 달러 자금·오라클 대출·회사채 불안, 블룸버그 네오클라우드 지출 전망 하향, 메모리주 급락, 뉴욕 연은 기대 인플레 하락, 은행 파산, 호르무즈 유조선 기뢰, 트럼프 셧다운·미군 발언, 반도체 데드크로스 — 영향력 있는 계정만, 루머·익명·밈 제외 (05:30 KST = 미 동부 15:30, 장 마감 전이라 오라클 등 월요일 장후 실적 반응은 아직 없음)",
+  "at": "2026-12-08T05:37:53+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "공인재무분석사(CFA)·시장 분석가",
+      "time_et": "2026-12-07 07:23",
+      "text": "Neoclouds to spend 40% less than previously forecast through 2030: Bloomberg @seekingalpha https://t.co/wIUh1QjVCs",
+      "ko": "블룸버그: 네오클라우드(코어위브 등) 2030년까지 지출 전망 40% 하향.",
+      "url": "https://x.com/MikeZaccardi/status/2129914698292232305",
+      "media": [
+        "https://pbs.twimg.com/media/HY76IafX0AA_6aO.png"
+      ],
+      "media_note": "네오클라우드 지출 전망 차트",
+      "views": 5554,
+      "likes": 52
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 07:53",
+      "text": "*NASDAQ 100 FUTURES EXTEND LOSSES, NOW DOWN 1.1%\n\n*SANDISK SHARES EXTEND LOSSES TO HIT SESSION LOW OF 7.3%",
+      "ko": "나스닥100 선물 -1.1%로 낙폭 확대, 샌디스크 장중 -7.3% 저점.",
+      "url": "https://x.com/zerohedge/status/2129922134344618257",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 101225,
+      "likes": 656
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-07 08:14",
+      "text": "COREWEAVE $CRWV IS OFFERING $3 BILLION OF STOCK & WARRANTS AT $60 A UNIT, A 25% PREMIUM TO FRIDAY'S CLOSE\n\nTHE 50 MILLION UNITS ARE MADE UP OF 7 MILLION SHARES & 43 MILLION PRE-FUNDED WARRANTS\n\nEACH UNIT COMES WITH A WARRANT TO BUY ANOTHER SHARE AT $95 THROUGH 2031 https://t.co/RAZV4vI50f",
+      "ko": "코어위브, 주식·워런트 30억 달러어치를 단위당 60달러(금요일 종가 대비 25% 프리미엄)에 발행.",
+      "url": "https://x.com/wallstengine/status/2129927596007973133",
+      "media": [
+        "https://pbs.twimg.com/media/HY8F2q0akAEUoQF.jpg"
+      ],
+      "media_note": "발행 조건 헤드라인 이미지",
+      "views": 118198,
+      "likes": 318
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 08:16",
+      "text": "*JANE STREET INVESTS AN ADDITIONAL $3 BILLION IN COREWEAVE\n\nRescue financing",
+      "ko": "제인스트리트, 코어위브에 30억 달러 추가 투자 — 제로헤지는 '구제 자금'이라고 표현.",
+      "url": "https://x.com/zerohedge/status/2129928114168049828",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 223276,
+      "likes": 1428
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-07 09:01",
+      "text": "SOME OF THE 20+ BANKS BEHIND $18B IN LOANS FOR AN ORACLE DATA CENTER IN NEW MEXICO ARE NOW EXPLORING LOAN SALES.\n\nPER SEMAFOR, THE PROJECT HAS HIT PERMITTING SNAGS, & $ORCL HAS WARNED IT MAY DELAY THE START OF LEASE PAYMENTS BACKING THE DEBT.",
+      "ko": "오라클 뉴멕시코 데이터센터 180억 달러 대출에 참여한 은행 일부가 대출 매각 검토(세마포 보도), 인허가 차질·리스료 지급 연기 경고.",
+      "url": "https://x.com/wallstengine/status/2129939382249619671",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 88026,
+      "likes": 425
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-07 09:08",
+      "text": "BREAKING: Tesla stock, $TSLA, falls -10% after the company announces that merger talks with SpaceX, $SPCX, have been terminated.\n\nThe talks were terminated after failing to reach an agreement on terms, including valuation. https://t.co/XC0uDw6LgO",
+      "ko": "테슬라·스페이스X 합병 협상 결렬(가치평가 등 조건 불합의)로 테슬라 주가 -10%.",
+      "url": "https://x.com/KobeissiLetter/status/2129941107257770436",
+      "media": [
+        "https://pbs.twimg.com/media/HY8SJXaboAA90E-.jpg"
+      ],
+      "media_note": "테슬라 주가 차트 이미지",
+      "views": 366378,
+      "likes": 3929
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 09:15",
+      "text": "Micron, SanDisk Plunge As Bernstein Calls The Memory Peak Just Days After Goldman Said \"Buy\" https://t.co/ygE5skF3tT",
+      "ko": "번스타인이 메모리 업황 고점을 선언하며 마이크론·샌디스크 급락(골드만 '매수' 며칠 뒤).",
+      "url": "https://x.com/zerohedge/status/2129942869855060195",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 80572,
+      "likes": 266
+    },
+    {
+      "author": "Liz Ann Sonders",
+      "handle": "@LizAnnSonders",
+      "role": "찰스 슈왑 수석 투자 전략가",
+      "time_et": "2026-12-07 09:31",
+      "text": "For much of 2026, S&P 500 Equal Weighted Index has outperformed cap-weighted S&P 500 Index; through Friday, former was up 14.5% YTD, more than double S&P 500’s 6.6% gain\n[Past performance is no guarantee of future results.] https://t.co/Yjoc2BoH72",
+      "ko": "2026년 S&P500 동일가중 지수 +14.5%로 시가총액가중 +6.6%의 두 배 넘게 앞섬(금요일 기준).",
+      "url": "https://x.com/LizAnnSonders/status/2129946990213792250",
+      "media": [
+        "https://pbs.twimg.com/media/HY8Xf2RaMAE-pkT.jpg"
+      ],
+      "media_note": "동일가중 vs 시총가중 비교 차트",
+      "views": 14841,
+      "likes": 70
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-07 09:34",
+      "text": "BREAKING: Nvidia stock, $NVDA, falls over -8% as investors await the company’s delayed 10-Q filing.\n\nThe stock is now down -48% from its October 6th record high. https://t.co/MqjlB53Ypf",
+      "ko": "엔비디아, 지연된 10-Q 제출을 앞두고 장중 -8% 넘게 하락 — 10월 6일 사상 최고가 대비 -48%.",
+      "url": "https://x.com/KobeissiLetter/status/2129947659750506940",
+      "media": [
+        "https://pbs.twimg.com/media/HY8YGyPbUAEeTcW.jpg"
+      ],
+      "media_note": "엔비디아 주가 차트 이미지",
+      "views": 404656,
+      "likes": 4581
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(헤드라인 속보 계정)",
+      "time_et": "2026-12-07 09:55",
+      "text": "$ANT  - ANTHROPIC SHARES FALL 5.4% AS CEO BACKS GLOBAL AI PAUSE\n\nAnthropic shares fell 5.4% to $119.14 on Monday after CEO Dario Amodei expressed support for a coordinated global pause in AI development.\n\nAmodei emphasized that neither Anthropic nor the U.S. AI industry should pause unilaterally. Any agreement would need to include China and be independently verifiable.\n\nHe also pledged to push for stronger state and federal AI regulations in the coming months.\n\nThe comments come amid growing regulatory scrutiny, including potential NSA restrictions on AI-powered cryptography research.",
+      "ko": "앤트로픽 CEO가 중국 포함·검증 가능한 '전 세계 공동 AI 개발 중단'을 지지하자 앤트로픽 주가 -5.4%.",
+      "url": "https://x.com/DeItaone/status/2129952945022107676",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 155359,
+      "likes": 448
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(헤드라인 속보 계정)",
+      "time_et": "2026-12-07 10:03",
+      "text": "IRAN'S NAVY SAYS OIL TANKER CATCHES FIRE AFTER HITTING MINE IN EASTERN STRAIT OF HORMUZ - FARS NEWS AGENCY",
+      "ko": "이란 해군: 호르무즈 해협 동쪽에서 유조선이 기뢰에 부딪혀 화재(파르스 통신).",
+      "url": "https://x.com/DeItaone/status/2129954943490781471",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 126916,
+      "likes": 338
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "공인재무분석사(CFA)·시장 분석가",
+      "time_et": "2026-12-07 10:24",
+      "text": "S&P 500 down 8 of 12 months in 2026... more than in 2022. @markets https://t.co/wYqSW0cXup",
+      "ko": "S&P500이 2026년 12개월 중 8개월 하락 — 2022년보다 많음.",
+      "url": "https://x.com/MikeZaccardi/status/2129960296164798734",
+      "media": [
+        "https://pbs.twimg.com/media/HY8jmgoXkAAmOaV.png"
+      ],
+      "media_note": "월별 S&P500 수익률 차트(블룸버그)",
+      "views": 6203,
+      "likes": 60
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-07 10:34",
+      "text": "BREAKING: The largest Bitcoin ETF, $IBIT, recorded -$1.6 billion in outflows last week, its largest weekly withdrawal since its inception in January 2024.\n\nThis also marks its 5th consecutive weekly outflow, totaling -$6.5 billion.\n\nOn Friday alone, $IBIT saw -$571 million in outflows, its 2nd-largest daily withdrawal on record.\n\nThe fund has posted outflows in 23 out of the last 25 trading days.\n\nMeanwhile, US-listed spot Bitcoin ETFs recorded -$1.8 billion in outflows last week, their 2nd-largest on record.\n\nThis follows a record -$6.0 billion outflow for the full month of November.\n\nBitcoin ETFs are experiencing massive redemptions.",
+      "ko": "최대 비트코인 ETF IBIT, 지난주 -16억 달러 유출로 출시 이후 최대 주간 유출, 5주 연속 유출.",
+      "url": "https://x.com/KobeissiLetter/status/2129962678571377011",
+      "media": [
+        "https://pbs.twimg.com/media/HY8lqxuWEAAxopE.jpg"
+      ],
+      "media_note": "IBIT 자금 흐름 차트",
+      "views": 147344,
+      "likes": 841
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 11:04",
+      "text": "NY Fed inflation expectations: \n\n1Yr: 3.49%, Exp. 3.70%, Last 3.91%\n3Yr: 3.19%, Last 3.29%\n5Yr: 3.00%, Last 3.00%",
+      "ko": "뉴욕 연은 11월 기대 인플레이션: 1년 3.49%(예상 3.70%, 이전 3.91%)로 하락.",
+      "url": "https://x.com/zerohedge/status/2129970329472643495",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 82204,
+      "likes": 279
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(헤드라인 속보 계정)",
+      "time_et": "2026-12-07 11:05",
+      "text": "$1.8 TRILLION APARTMENT-DEBT CRISIS CLAIMS FIRST BANKING VICTIM\n\nUnited Fidelity Bank collapsed with $5.9B in assets, marking the largest U.S. bank failure since 2024, as apartment loans accounted for 89% of its loan portfolio.\n\nThe broader commercial real estate sector faces mounting refinancing pressure:\n\n🔸 Apartment debt maturing over the next decade: $1.8T\n🔸 Debt due in 2026–2028: $757B\n🔸 Apartment CMBS delinquency rate: 8.25%, an 11-year high\n🔸 Bank-held apartment loan distress: 1.13%\n\nTrepp identified 10 other banks with elevated apartment-loan distress, including Flagstar, American Momentum Bank and EagleBank.\n\nAnalysts do not currently expect a widespread wave of bank failures.",
+      "ko": "아파트 대출 비중 89%였던 유나이티드 피델리티 은행(자산 59억 달러) 파산 — 2024년 이후 최대 미국 은행 파산.",
+      "url": "https://x.com/DeItaone/status/2129970654430851126",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 181914,
+      "likes": 747
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-07 11:49",
+      "text": "NVIDIA, MICROSOFT & OPENAI ARE FORMING A CONSORTIUM SO AI AGENTS FROM DIFFERENT COMPANIES CAN SHARE DATA & CONTEXT. https://t.co/2iDGNnfSrV",
+      "ko": "엔비디아·마이크로소프트·오픈AI, 서로 다른 회사 AI 에이전트가 데이터·맥락을 공유하도록 컨소시엄 결성.",
+      "url": "https://x.com/wallstengine/status/2129981574959804461",
+      "media": [
+        "https://pbs.twimg.com/media/HY82739acAEV9lJ.png"
+      ],
+      "media_note": "관련 헤드라인 이미지",
+      "views": 44012,
+      "likes": 309
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(헤드라인 속보 계정)",
+      "time_et": "2026-12-07 11:52",
+      "text": "$NVDA  - NYT REVEALS JENSEN HUANG'S $26 BILLION ESTATE-TAX STRATEGY\n\nNvidia CEO Jensen Huang transferred approximately $26B in shares into six LLCs starting in 2025, according to The New York Times.\n\nThe shares were subsequently placed into trusts designed to reduce estate taxes.\n\n🔸 Previously estimated estate taxes avoided: ~$8B\n🔸 New strategy: LLCs combined with GRAT trusts\n🔸 Estimated savings from initial transfers: ~$160M\nNvidia corrected SEC disclosures that had obscured ownership of the trusts.\nHuang's spokesperson says he has paid billions in taxes and complies with all legal tax obligations.",
+      "ko": "뉴욕타임스: 젠슨 황, 2025년부터 약 260억 달러 주식을 LLC·신탁으로 옮겨 상속세 절감 — 대변인은 합법 납세 주장.",
+      "url": "https://x.com/DeItaone/status/2129982514210980122",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 177531,
+      "likes": 469
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-07 12:27",
+      "text": "BREAKING: Nvidia, $NVDA, has hired executive recruitment firm Russell Reynolds Associates to search for its first-ever Chief Compliance Officer, per Bloomberg.\n\nThe new executive will report directly to both Jensen Huang and Nvidia’s board.\n\nNvidia is also recruiting a Chief Security Officer and a VP of Global Intelligence and National Security.",
+      "ko": "엔비디아, 헤드헌팅 회사를 통해 사상 첫 최고준법감시인(CCO) 채용 착수(블룸버그) — 젠슨 황과 이사회에 직접 보고.",
+      "url": "https://x.com/KobeissiLetter/status/2129991279492673638",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 282613,
+      "likes": 2527
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "베스포크 인베스트먼트 그룹(시장 리서치)",
+      "time_et": "2026-12-07 12:33",
+      "text": "If the year were to end today, this would be value's best year versus growth in the Russell 1,000's history dating back to 1979: https://t.co/7YBd0aeFAl",
+      "ko": "올해가 지금 끝나면 러셀1000 기준 가치주가 성장주 대비 1979년 이후 최고의 해.",
+      "url": "https://x.com/bespokeinvest/status/2129992703970787825",
+      "media": [
+        "https://pbs.twimg.com/media/HY9A6XsXQAEutBX.png"
+      ],
+      "media_note": "가치주 vs 성장주 연도별 차트",
+      "views": 7754,
+      "likes": 39
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 13:03",
+      "text": "3Y auction high yield 4.819% WI 4.827%, stop through 0.8bps",
+      "ko": "미 3년물 국채 입찰 낙찰금리 4.819%(발행 전 4.827%) — 0.8bp 스톱스루로 수요 양호.",
+      "url": "https://x.com/zerohedge/status/2130000236982755467",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 51472,
+      "likes": 76
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 13:10",
+      "text": "\"Sold Into Any Strength\": Oracle Bonds Blow Out 30bps, Six Junk Bonds Crater And Goldman's Credit Desks Brace For A Trillion In AI Supply https://t.co/iOnUgafqfR",
+      "ko": "오라클 회사채 스프레드 30bp 급등, 정크본드 6종 급락 — 골드만 크레딧 데스크는 1조 달러 규모 AI 채권 공급 대비.",
+      "url": "https://x.com/zerohedge/status/2130002010158113255",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 78077,
+      "likes": 105
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-07 13:29",
+      "text": "BREAKING: President Trump says the US will be “forced” to move troops from Asia, Europe, Africa, and other parts of the world “if the Democrats force a shutdown.” https://t.co/scFqj68J0C",
+      "ko": "트럼프: 민주당이 셧다운을 강요하면 아시아·유럽·아프리카 등에서 미군을 '철수할 수밖에 없다'.",
+      "url": "https://x.com/KobeissiLetter/status/2130006788225585313",
+      "media": [
+        "https://pbs.twimg.com/media/HY9Nt-bXMAAc5fQ.jpg"
+      ],
+      "media_note": "트럼프 발언 캡처 이미지",
+      "views": 251380,
+      "likes": 2635
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-07 13:53",
+      "text": "BREAKING: Vice President JD Vance says Nvidia, $NVDA, CEO Jensen Huang is not under investigation.\n\n“What we said to Jensen Huang was that he is not under investigation, because he's not,” Vance says.\n\n“We do not try people in the court of public opinion. We do not try people based on anonymous leaks to the New York Times. We try people based on evidence.\"",
+      "ko": "JD 밴스 부통령: 젠슨 황은 수사 대상이 아니다 — '익명 유출이 아니라 증거로 판단한다'.",
+      "url": "https://x.com/KobeissiLetter/status/2130012819881853312",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 230431,
+      "likes": 2855
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 14:22",
+      "text": "Oil drops to LOD, WTI at $81.80\n\n*ARAGHCHI: IRAN READY FOR IAEA STEPS IF US NUCLEAR TALKS RESUME",
+      "ko": "유가 장중 저점, WTI 81.80달러 — 이란 외무장관 '미국과 핵 협상 재개 시 IAEA 조치 준비'.",
+      "url": "https://x.com/zerohedge/status/2130020224430723348",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 58482,
+      "likes": 220
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-07 14:55",
+      "text": "The Great AI CapEx Downgrade Begins: Bloomberg Slashes Neocloud Spending By Half A Trillion As \"Nearly Every Enabling Condition Has Since Weakened\" https://t.co/H95dlrPAbB",
+      "ko": "'AI 설비투자 하향 시작' — 블룸버그 인텔리전스가 네오클라우드 지출 전망을 5천억 달러 낮춤.",
+      "url": "https://x.com/zerohedge/status/2130028440816419176",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 63759,
+      "likes": 87
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "바차트(시장 데이터·차트 회사)",
+      "time_et": "2026-12-07 15:06",
+      "text": "JUST IN 🚨: S&P 500 $SPX now on track for its 3rd consecutive red December 📉 📉 This would be the first time in history that's occurred 👀 https://t.co/AvrEe6ZB7b",
+      "ko": "S&P500, 사상 처음으로 3년 연속 12월 하락 페이스.",
+      "url": "https://x.com/Barchart/status/2130031127091945549",
+      "media": [
+        "https://pbs.twimg.com/media/HY9kBcQXkAA6nj4.jpg"
+      ],
+      "media_note": "12월 수익률 표·차트",
+      "views": 16965,
+      "likes": 178
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "공인재무분석사(CFA)·시장 분석가",
+      "time_et": "2026-12-07 15:23",
+      "text": "$TSLA pacing for its worst single-session market cap loss @markets https://t.co/ZSyrFZ5cmh",
+      "ko": "테슬라, 하루 시가총액 감소 사상 최대 페이스(블룸버그).",
+      "url": "https://x.com/MikeZaccardi/status/2130035520277217434",
+      "media": [
+        "https://pbs.twimg.com/media/HY9oBJtXkAABcVH.png"
+      ],
+      "media_note": "테슬라 시총 변동 차트",
+      "views": 1490,
+      "likes": 4
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "바차트(시장 데이터·차트 회사)",
+      "time_et": "2026-12-07 15:30",
+      "text": "Semiconductor Stocks have formed a Death Cross ☠️ for the first time since November 2024 🚨 The last one sent prices tumbling 33% over the next 5 months 📉 📉 https://t.co/on7bFim8Xv",
+      "ko": "반도체주 '데드크로스' 2024년 11월 이후 처음 — 지난번엔 이후 5개월간 33% 하락.",
+      "url": "https://x.com/Barchart/status/2130037220455125453",
+      "media": [
+        "https://pbs.twimg.com/media/HY9pkH1WwAA9D1Y.jpg"
+      ],
+      "media_note": "반도체 지수 이동평균 차트",
+      "views": 7796,
+      "likes": 40
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신",
+      "time_et": "2026-12-07 15:30",
+      "text": "Wall Street drops as AI growth worries mount, Tesla tumbles https://t.co/JTqWRSAGUd",
+      "ko": "로이터: AI 성장 우려 커지며 월가 하락, 테슬라 급락.",
+      "url": "https://x.com/Reuters/status/2130037214650183957",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 12825,
+      "likes": 3
+    }
+  ],
+  "pick": {
+    "index": 8,
+    "reason": [
+      "엔비디아가 10-Q 마감(12/9)을 앞두고 하루 -8% 넘게 빠져 사상 최고가 대비 -48%가 됐고, 이날 AI 밸류체인(코어위브·오라클·메모리·네오클라우드) 약세의 중심이었습니다.",
+      "같은 날 밴스 부통령의 '수사 대상 아님' 발언, 첫 최고준법감시인 채용 소식과 함께 묶어 수요일 연준·CPI 전 흐름으로 이어 쓰기 좋습니다."
+    ]
+  }
+}
