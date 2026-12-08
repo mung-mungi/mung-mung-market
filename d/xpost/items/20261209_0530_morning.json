@@ -1,0 +1,292 @@
+{
+  "req": "12/8(화) 뉴욕장(05:30 KST = 미 동부 15:30, 장 마감 전) — 월요일 마감 정리, 엔비디아 10-Q 마감(12/9) 대기 속 장중 -47% 저점 후 상승 전환·의회 증언록·SEC 공시 오류·칩 우회 기소, 코어위브 CFO GPU 가격·수요, 오라클 CDS 최고, 마이크론 자사주 매입, 인텔 PC 전망, 12/9 연준 인상 예상(MNI·JP모건·칼시), 10년물 입찰·기대인플레, 주택·비트코인 차트 — 영향력 있는 계정만, 루머·익명·밈 제외 (월요일 장후 AI 밸류체인 실적 발표는 확인되지 않음)",
+  "at": "2026-12-09T05:41:43+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "스톡마켓뉴즈(주식 시장 뉴스 계정)",
+      "time_et": "2026-12-07 16:12",
+      "text": "NVIDIA $NVDA GENERAL COUNSEL TIM TETER WAS QUESTIONED BY CONGRESS BEHIND CLOSED DOORS FOR A FULL DAY\n\nThe transcipt (with some stuff redacted) was just posted\n\nHere are the biggest takeaways:\n\nON CHINA\n• The H200 program for China has been canceled. Per the transcript, Nvidia shipped only a \"relatively small number,\" and Beijing asked for even lower volumes than the US allowed\n• Teter says the administration expected a 15% revenue share on H20 sales. Nvidia refused, saying no law required it, and paid nothing on the few H20s it shipped\n• He described Trump asking Jensen what would happen at fees of 5%, 10%, 15% and 25%. Jensen's answer on 25%: he can't sell it\n• He isn't aware of any post-shipment checks on H200s inside China\n• No active Blackwell talks that he knows of, but he says Jensen thinks selling it makes sense \"at some point\"\n\nON MEGASPEED\n• Megaspeed is a Singapore neocloud. Per the committee, it was handed to a company formed days earlier and had $0 in revenue at the time\n• Teter said Nvidia's 2023 diligence found no red flags and wasn't sure it saw those records. He believes outside counsel Akin Gump did no diligence on it\n• He says he ordered the block in October 2025 after Nvidia staff weren't allowed into a Malaysia site\n• Revenue is disputed. Chairman Mast estimated $10B to $12B, Jensen said $2B to $3B, and Teter had no number\n\nON TRACKING\n• Does Nvidia know where all its export-controlled GPUs are? His answer: \"Every one? No.\"\n• Its Fleet Intelligence tracking covers over 100,000 GPUs\n\nTHE NEOCLOUD ANGLE\n• Teter described Nvidia's partner program as a way to build small regional clouds that could \"supplant the big U.S. CSPs\"\n• He named CoreWeave $CRWV, Lambda, Nebius $NBIS and Nscale as the model\n• He says Nvidia has strong visibility into AWS, Google, Microsoft, OpenAI and Oracle, and less the further down the chain you go\n\nGOVERNANCE\n• A new chief compliance officer role is being created but isn't filled. Teter knew of no plans for it before the scandal\n• The board hired Wachtell for an independent investigation\n• The board asked Teter whether he'd resign if Jensen was reinstated. He said he'd stay\n• Teter says Jensen acknowledged his relationship with Alice Huang, who called herself Megaspeed's CEO, before the FT story ran\n• To his knowledge, neither Jensen nor Nvidia is under federal criminal investigation\n• Nvidia contributed to the trust funding the White House ballroom (the committee put it at $25M)",
+      "ko": "엔비디아 법무책임자 팀 티터 의회 비공개 증언록 공개 — 중국 H200 프로그램 취소, 메가스피드, 수출통제 GPU 추적 '전부는 모른다', 준법감시인 신설 등.",
+      "url": "https://x.com/StockMKTNewz/status/2130047745029267911",
+      "media": [
+        "https://pbs.twimg.com/media/HY9zIXCX0AAb2GR.png"
+      ],
+      "media_note": "증언록 요약 이미지",
+      "views": 161580,
+      "likes": 705
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "퍼스트 스쿼크(시장 속보 계정)",
+      "time_et": "2026-12-07 16:46",
+      "text": "STOCKS FALL AS NVIDIA PRESSURE MOUNTS, WITH THE S&P 500 DOWN 1%, THE NASDAQ 100 DOWN 1.6%, NVIDIA DOWN 5.7% AND TESLA DOWN 10% AFTER ENDING MERGER TALKS WITH SPACEX, WHILE THE 10-YEAR TREASURY YIELD FELL 1 BASIS POINT TO 5.00%, WTI CRUDE FELL 2.3% TO $81.25 AND BITCOIN ROSE 2.5% TO $47,687.88.\n\nHUANG WILL RETURN TO WASHINGTON FOR A CLASSIFIED HOUSE INTELLIGENCE COMMITTEE SESSION THURSDAY, WHILE AG BLANCHE SAYS HE HAS SEEN NO EVIDENCE HUANG COMMITTED ANY CRIMES, AND NVIDIA FACES A WEDNESDAY DEADLINE TO FILE A DELAYED QUARTERLY STATEMENT.\n\nTRADERS SEE A QUARTER-POINT FED HIKE ON WEDNESDAY AS VIRTUALLY ASSURED, THE SECOND SINCE CHAIRMAN WARSH TOOK OVER IN MAY, WITH MORGAN STANLEY'S WILSON EXPECTING A MORE MEASURED MESSAGE THAN SOME INVESTORS ANTICIPATE.",
+      "ko": "월요일 마감: S&P500 -1%, 나스닥100 -1.6%, 엔비디아 -5.7%, 테슬라 -10%, 10년물 5.00%, WTI -2.3%, 비트코인 +2.5%.",
+      "url": "https://x.com/FirstSquawk/status/2130056335953887696",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 29866,
+      "likes": 51
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-07 21:29",
+      "text": "BREAKING: Nvidia, $NVDA, expects to publish its delayed 10-Q filing on Wednesday, per Semafor.\n\nNvidia’s finance team is reportedly \"rushing\" to complete the filing and currently expects to finalize it on Wednesday.",
+      "ko": "세마포: 엔비디아, 지연된 10-Q(분기보고서)를 수요일 공개 예정 — 재무팀이 서두르는 중.",
+      "url": "https://x.com/KobeissiLetter/status/2130127582846685638",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 479086,
+      "likes": 4679
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-08 00:17",
+      "text": "ORCL CDS closes at a record 420bps, +20 https://t.co/TQNAWM1yZm",
+      "ko": "오라클 신용부도스와프(CDS) 사상 최고 420bp로 마감(+20bp).",
+      "url": "https://x.com/zerohedge/status/2130169919459451118",
+      "media": [],
+      "media_note": "첨부 없음(인용 게시물 있음)",
+      "views": 92992,
+      "likes": 601
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-08 04:08",
+      "text": "COREWEAVE SAYS PRICING FOR ITS OLDER NVIDIA AMPERE & HOPPER GPUs ROSE 30% TO 50% QUARTER ON QUARTER\n\n$CRWV CFO said it has 10x more qualified demand than its remaining unallocated 2027 capacity.\n\nShort 3-6 month deals are approaching $40M of revenue per megawatt, vs. $20-25M for 4-5 year contracts, with margins 5-10 points higher than past deals.\n\nAbout 300,000 GPUs come off contract in 2027-28, a roughly $10B ARR opportunity. Some renewals now run into a 7th year, past the GPUs' 6-year depreciation life.\n\nBacklog stands at $132.5B, with 4.6 GW of power contracted and 1.7 GW active. Its managed inference product has passed $250M in booked ARR, and it has no Chinese customers.",
+      "ko": "코어위브 CFO: 구형 엔비디아 암페어·호퍼 GPU 가격이 전 분기 대비 30~50% 상승, 2027년 미배정 용량 대비 수요 10배, 수주잔고 1,325억 달러.",
+      "url": "https://x.com/wallstengine/status/2130228060242977267",
+      "media": [
+        "https://pbs.twimg.com/media/HZAWh6IaQAAwoia.png",
+        "https://pbs.twimg.com/media/HZAWm3maAAAevNp.png"
+      ],
+      "media_note": "코어위브 발언 요약 이미지 2장",
+      "views": 109012,
+      "likes": 1066
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(시장 헤드라인 속보 계정)",
+      "time_et": "2026-12-08 06:26",
+      "text": "FED EXPECTED TO HIKE 25 BPS ON DECEMBER 9 - MNI\n\nMNI expects the Federal Reserve to raise rates by 25 bps to 4.00%–4.25%, with its updated dot plot signaling further tightening in 2027.\n\n🔸 December vote: 11–1 expected, with Waller favoring a 50 bp hike\n🔸 2027 rate projection: ~4.5% median, implying 1–2 additional hikes\n🔸 January meeting: Back-to-back hike possible if inflation remains near 0.3% monthly\n🔸 Core PCE inflation: 3.26% YoY in October\n🔸 November payrolls: -6K, unemployment at 4.0%\n🔸 Q3 GDP: +4.3% annualized\n\nMNI expects persistent inflation and resilient economic growth to keep the Fed focused on tightening, despite weaker payrolls and the AI stock selloff.\n\nChair Warsh's assessment of financial conditions and market volatility will be a key focus of Wednesday's press conference.",
+      "ko": "MNI: 연준 12/9 0.25%p 인상(4.00~4.25%) 예상, 11대1 표결·월러는 0.5%p 선호 전망, 점도표는 2027년 추가 긴축 시사.",
+      "url": "https://x.com/DeItaone/status/2130262714442289495",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 180477,
+      "likes": 578
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "언유주얼 웨일스(옵션 흐름·시장 뉴스 계정)",
+      "time_et": "2026-12-08 07:37",
+      "text": "JPMorgan predicts the Fed will hike rates three straight times, in December, January and March, lifting the federal funds rate to 4.50% to 4.75%.\n\nThe driver is sticky inflation, not jobs, JPM says.",
+      "ko": "JP모건: 연준이 12월·1월·3월 3연속 인상해 4.50~4.75%까지 올릴 것 — 고용이 아닌 끈질긴 물가 때문.",
+      "url": "https://x.com/unusual_whales/status/2130280481967288525",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 377722,
+      "likes": 2752
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "퍼스트 스쿼크(시장 속보 계정)",
+      "time_et": "2026-12-08 09:55",
+      "text": "NASDAQ 100 CLIMBS 1.2% TO SESSION HIGH AS S&P 500 ADVANCES 0.6%",
+      "ko": "화요일 장중 나스닥100 +1.2% 장중 최고, S&P500 +0.6%.",
+      "url": "https://x.com/FirstSquawk/status/2130315284108190012",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 19717,
+      "likes": 46
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "찰리 빌렐로(크리에이티브 플래닝 수석 시장 전략가)",
+      "time_et": "2026-12-08 10:55",
+      "text": "Pending home sales in the US have moved down to their lowest level since April 2020, a month where much of US economy was shut down. The housing market is essentially frozen. https://t.co/oaSJLPDlP1",
+      "ko": "미국 잠정 주택판매 2020년 4월 이후 최저 — 주택시장 사실상 얼어붙음.",
+      "url": "https://x.com/charliebilello/status/2130330513319612623",
+      "media": [
+        "https://pbs.twimg.com/media/HZB0QecXAAAmPRL.png"
+      ],
+      "media_note": "잠정 주택판매 추이 차트",
+      "views": 84170,
+      "likes": 682
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "찰리 빌렐로(크리에이티브 플래닝 수석 시장 전략가)",
+      "time_et": "2026-12-08 11:15",
+      "text": "The round trip is complete.\n\nAfter gaining as much as 168% following its launch in January 2024, the iShares Bitcoin ETF ($IBIT) is now down 2% since inception.\n\nThe euphoria and panic buying at the October 2025 peak has given way to extreme fear and panic selling. https://t.co/z2B4emF5dF",
+      "ko": "아이셰어즈 비트코인 ETF(IBIT), 최대 +168% 상승분을 모두 반납하고 상장 이후 -2%.",
+      "url": "https://x.com/charliebilello/status/2130335427253150166",
+      "media": [
+        "https://pbs.twimg.com/media/HZB4cykWoAArEZl.jpg"
+      ],
+      "media_note": "IBIT 상장 이후 수익률 차트",
+      "views": 39991,
+      "likes": 446
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "언유주얼 웨일스(옵션 흐름·시장 뉴스 계정)",
+      "time_et": "2026-12-08 11:16",
+      "text": "BREAKING: The US has indicted a Chinese CEO for allegedly working on behalf of Megaspeed to divert Nvidia, $NVDA, AI chips to China, per AP.\n\nHe joins two ex-Supermicro, $SMCI, figures charged in March over $2.5 billion in servers with Nvidia chips.",
+      "ko": "AP: 미국, 메가스피드를 위해 엔비디아 AI 칩을 중국으로 빼돌린 혐의로 중국인 CEO 기소 — 3월 슈퍼마이크로 전 관계자 2명 기소에 이어.",
+      "url": "https://x.com/unusual_whales/status/2130335843013542168",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 177801,
+      "likes": 717
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-08 11:37",
+      "text": "BREAKING: Nvidia stock, $NVDA, extends losses to fall below $129/share, nearly erasing all of its gains since Jensen Huang returned as CEO.\n\nIf Nvidia closes lower today, the stock will have closed in the red in 22 of the last 30 trading sessions.\n\nNvidia is now down -47% from its record high.",
+      "ko": "엔비디아 장중 129달러 아래로 — 젠슨 황 복귀 후 상승분 거의 반납, 사상 최고가 대비 -47%.",
+      "url": "https://x.com/KobeissiLetter/status/2130340919744270817",
+      "media": [
+        "https://pbs.twimg.com/media/HZB9TblW4AAqIuI.png"
+      ],
+      "media_note": "엔비디아 주가 차트",
+      "views": 340293,
+      "likes": 3732
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "언유주얼 웨일스(옵션 흐름·시장 뉴스 계정)",
+      "time_et": "2026-12-08 12:39",
+      "text": "Nvidia, $NVDA, admits its SEC filings on Jensen Huang's $26 billion in stock were wrong, per FORTUNE\n\nThey said the LLCs holding it were owned by his family trust. They're actually owned by new trusts built to cut his estate tax bill, per NYT.",
+      "ko": "포춘: 엔비디아, 젠슨 황 보유 260억 달러 주식 관련 SEC 공시가 틀렸다고 인정(NYT: 상속세 절감용 신탁 소유).",
+      "url": "https://x.com/unusual_whales/status/2130356482516636041",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 310579,
+      "likes": 2091
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-08 13:02",
+      "text": "MICRON $MU COULD BUY BACK 15% OF ITS ~$830 BILLION MARKET VALUE OVER THE NEXT YEAR AS ITS CHIPS ACT BUYBACK BAN LIFTS ON WEDNESDAY: MELIUS",
+      "ko": "멜리우스: 마이크론, 수요일 반도체법(CHIPS Act) 자사주 매입 금지 해제 후 1년간 시총 약 8,300억 달러의 15%를 사들일 수 있음.",
+      "url": "https://x.com/wallstengine/status/2130362479779954977",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 46060,
+      "likes": 769
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-08 13:20",
+      "text": "BREAKING: Nvidia, $NVDA, erases losses and turns green on the day as investors await the company’s 10-Q filing.\n\nNvidia’s delayed 10-Q is due in 28 hours. https://t.co/6l5vFBmz9i",
+      "ko": "엔비디아 낙폭 모두 만회하고 상승 전환 — 지연된 10-Q 마감까지 28시간.",
+      "url": "https://x.com/KobeissiLetter/status/2130366976115814450",
+      "media": [
+        "https://pbs.twimg.com/media/HZCVeRDXkAAl9wV.jpg"
+      ],
+      "media_note": "엔비디아 장중 주가 차트",
+      "views": 154957,
+      "likes": 1630
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스·속보 사이트)",
+      "time_et": "2026-12-08 13:36",
+      "text": "Strong 10Y Auction Stops Through As Dealers Drop To Second Lowest On Record https://t.co/Y8eAcoY3Lb",
+      "ko": "10년물 국채 입찰 강한 수요(스톱스루), 딜러 인수 비중 역대 두 번째로 낮음.",
+      "url": "https://x.com/zerohedge/status/2130370940798210192",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 50659,
+      "likes": 68
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-08 14:10",
+      "text": "INTEL $INTC SAYS THE PC MARKET MAY BE HEADING FOR ITS WORST TWO YEARS EVER, WITH CONSUMPTION DOWN ~12% THIS YEAR & ANOTHER ~10% IN 2027 AS MEMORY PRICES SURGE",
+      "ko": "인텔: 메모리 가격 급등으로 PC 시장이 사상 최악의 2년 — 올해 소비 약 -12%, 2027년 약 -10% 더.",
+      "url": "https://x.com/wallstengine/status/2130379555370369118",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 28847,
+      "likes": 162
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베이시 레터(거시·시장 분석 뉴스레터)",
+      "time_et": "2026-12-08 14:30",
+      "text": "US inflation expectations are falling:\n\nThe US 10Y breakeven inflation rate is down to 2.11%, its lowest since September 2024.\n\nSince early May, this figure has declined -39 basis points.\n\nExcluding August and September 2024, the 10Y breakeven rate stands at its lowest since January 2021.\n\nThis is also in-line with the levels recorded from February to October 2018.\n\nThis comes as bond investors expect tariff-related and oil-price pressures to ease, with weakening wage growth and tighter financial conditions further adding to disinflationary pressures.\n\nBond investors are increasingly expecting lower inflation ahead.",
+      "ko": "미국 10년 기대인플레이션(브레이크이븐) 2.11%로 2024년 9월 이후 최저, 5월 초 이후 -39bp.",
+      "url": "https://x.com/KobeissiLetter/status/2130384446675206366",
+      "media": [
+        "https://pbs.twimg.com/media/HZBMV9QXYAAsoSj.jpg"
+      ],
+      "media_note": "10년 브레이크이븐 추이 차트",
+      "views": 97497,
+      "likes": 664
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-08 14:36",
+      "text": "MICHAEL BURRY SAYS HE IS SHORT PALO ALTO NETWORKS $PANW & CROWDSTRIKE $CRWD, ARGUING POST-QUANTUM CRYPTO FEARS HAVE SENT CYBERSECURITY STOCKS SOARING",
+      "ko": "마이클 버리, 팔로알토·크라우드스트라이크 공매도 공개 — 양자내성암호 공포로 사이버보안주가 과열됐다는 주장.",
+      "url": "https://x.com/wallstengine/status/2130385955488145625",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 24232,
+      "likes": 210
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트리트 엔진(실적·시장 속보 계정)",
+      "time_et": "2026-12-08 15:23",
+      "text": "KALSHI TRADERS SEE A 99% CHANCE OF A 25 BP FED HIKE ON WEDNESDAY\n\nTHEY SEE A 1-IN-3 CHANCE AT LEAST ONE FED OFFICIAL DISSENTS\n\nAND A 57% CHANCE OF ANOTHER HIKE IN JANUARY https://t.co/UQuFFURSFF",
+      "ko": "칼시(예측시장): 수요일 0.25%p 인상 확률 99%, 반대표 1명 이상 1/3, 1월 추가 인상 57%.",
+      "url": "https://x.com/wallstengine/status/2130397934865006731",
+      "media": [
+        "https://pbs.twimg.com/media/HZCxcsmbAAAe-ys.jpg",
+        "https://pbs.twimg.com/media/HZCxbL2bkAA09Pg.png"
+      ],
+      "media_note": "칼시 확률 화면 캡처 2장",
+      "views": 9560,
+      "likes": 38
+    }
+  ],
+  "pick": {
+    "index": 14,
+    "reason": [
+      "엔비디아가 10-Q 마감(12/9)을 하루 앞두고 장중 129달러 아래(사상 최고가 대비 -47%)까지 밀렸다가 상승 전환해, 이날 AI 밸류체인 흐름의 중심이었습니다.",
+      "같은 날 의회 증언록·SEC 공시 오류·칩 우회 기소 소식, 그리고 수요일 연준 인상(시장 확률 99%)과 묶어 수요일 이벤트 전 장면으로 쓰기 좋습니다."
+    ]
+  }
+}
