@@ -3661,5 +3661,135 @@
     "u": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
    }
   ]
+ },
+ "e27": {
+  "updated": "12.10 07:40",
+  "lead": "연준이 예상대로 금리를 0.25%p 올려 4.00~4.25%로 만들었고, 반대표는 없었습니다. 위원들은 2027년에 두 번 더 올리는 경로를 그려, 금리 인상기가 해를 넘겨 이어질 수 있음을 보였습니다.",
+  "blocks": [
+   {
+    "k": "어떻게 여기까지 왔나",
+    "type": "steps",
+    "items": [
+     [
+      "9.16",
+      "워시 의장 체제 첫 인상 — 3.75~4.00%"
+     ],
+     [
+      "10.28",
+      "동결 — 이란 전쟁·유가 흐름 지켜보기"
+     ],
+     [
+      "11.18",
+      "월러 이사 \"0.5%p 인상으로 놀라게 해야 할 수도\""
+     ],
+     [
+      "12.6~8",
+      "트럼프, 인하 요구 글에 이어 보좌관이 연준 이사들에게 인하 요구 이메일(CNBC·NYT 보도)"
+     ],
+     [
+      "12.9",
+      "0.25%p 인상, 4.00~4.25% — 12대 0, 2027년 두 번 추가 인상 전망"
+     ]
+    ]
+   },
+   {
+    "k": "쟁점, 어디까지 왔나",
+    "type": "conds",
+    "note": "보도를 바탕으로 한 우리 판단입니다.",
+    "items": [
+     {
+      "n": "물가",
+      "s": "쟁점",
+      "t": "성명은 물가가 \"여전히 높다\"고 적었고, 2027년 물가·성장 전망을 함께 올렸습니다"
+     },
+     {
+      "n": "고용",
+      "s": "미정",
+      "t": "워시 의장은 11월 고용 감소를 짚으면서도 한 번의 지표보다 추세를 본다고 했습니다"
+     },
+     {
+      "n": "백악관 압박",
+      "s": "쟁점",
+      "t": "트럼프 쪽의 인하 요구에도 만장일치 인상이 나왔습니다. 워시 의장은 그 이메일을 받지 못했다고 했습니다"
+     }
+    ]
+   },
+   {
+    "k": "누가 뭐라 했나",
+    "type": "quotes",
+    "items": [
+     {
+      "who": "워시",
+      "role": "연준 의장",
+      "say": "물가가 목표 쪽으로 분명하고 충분한 속도로 움직여야 한다",
+      "media": "키플링어",
+      "src": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+     },
+     {
+      "who": "워시",
+      "role": "연준 의장",
+      "say": "주식시장 자체에 크게 신경 쓰고 있지는 않다",
+      "media": "키플링어",
+      "src": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+     },
+     {
+      "who": "트럼프",
+      "role": "대통령",
+      "say": "경제가 잘되면 금리는 올라가는 게 아니라 내려가야 한다",
+      "media": "포브스",
+      "src": "https://www.forbes.com/sites/siladityaray/2026/12/09/trump-reportedly-emailed-fed-governors-demanding-rate-cuts-ahead-of-key-policy-decision/"
+     }
+    ]
+   },
+   {
+    "k": "시장과 어떻게 이어지나",
+    "type": "text",
+    "text": "인상 자체는 예상대로였고, 나스닥은 발표 뒤 흔들렸다가 0.16% 오른 채 끝났습니다. 우리 판단으로는 2027년 두 번 추가 인상 경로가 장기 할인율을 높게 붙잡아 두어, 이익이 먼 미래에 몰린 AI·소프트웨어 종목 평가에 부담으로 남습니다. 그날 소프트웨어주가 약했던 것도 같은 결입니다."
+   },
+   {
+    "k": "시나리오",
+    "type": "scen",
+    "items": [
+     {
+      "h": "경로 유지",
+      "c": "dn",
+      "t": "물가가 더디게 내려오면 2027년 상반기 추가 인상이 현실화되고, 이익이 먼 미래에 몰린 성장주 평가에 계속 부담이 됩니다(우리 판단)."
+     },
+     {
+      "h": "속도 조절",
+      "c": "up",
+      "t": "고용 약화가 이어지거나 유가가 내려가면 인상 횟수가 줄어들 수 있습니다(우리 판단)."
+     }
+    ],
+    "con": "반대 시각 — 생산성 개선으로 물가가 빨리 잡히면 점도표만큼 올리지 않을 수 있다는 시각도 있습니다. 워시 의장도 생산성에 기대를 보였습니다."
+   },
+   {
+    "k": "다음 볼 것",
+    "type": "list",
+    "items": [
+     "12.11 자정 예산 시한 — 셧다운 여부",
+     "12월 소비자물가(1월 발표)",
+     "2027년 1월 연준 회의와 회견 방식 변경 예고",
+     "유가 — 호르무즈 통항"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "media": "연준",
+    "t": "12월 FOMC 성명",
+    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   {
+    "media": "키플링어",
+    "t": "12월 연준 회의 라이브",
+    "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+   },
+   {
+    "media": "포브스",
+    "t": "트럼프 쪽, 연준 이사들에게 인하 요구 이메일",
+    "u": "https://www.forbes.com/sites/siladityaray/2026/12/09/trump-reportedly-emailed-fed-governors-demanding-rate-cuts-ahead-of-key-policy-decision/"
+   }
+  ]
  }
 }
