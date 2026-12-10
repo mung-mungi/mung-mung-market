@@ -1,0 +1,522 @@
+{
+  "req": "12/10(목) 뉴욕장(05:30 KST = 미 동부 15:30, 장 마감 전) — 수요일 장후 브로드컴·어도비 실적과 엔비디아 10-Q(헤드라인 오해로 3분 새 5,650억 달러 출렁임, 젠슨 황 연봉 1달러), 11월 CPI 3.7%·1월 인상 확률 74~80%, 연준 인상 후 매도 확대(다우 -1,300p, S&P500·나스닥100 -2.5%), 트럼프 대통령 연준 비난, 엔비디아 -6%·200주선 위협·하원 정보위 증언과 칩 대여 방안, 엔스케일 자금난·머스크 경고, 헤지펀드 AI 비중 축소, 30년물 입찰 부진·달러 19개월 최대 상승·금 -3%, 다리오 아모데이 타임 올해의 인물, TSMC 11월 매출 — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-11T05:33:43+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-09 16:17",
+      "text": "BROADCOM $AVGO Q4’26 EARNINGS HIGHLIGHTS\n\n🔹 Revenue: $35.4B (Est. $34.88B) 🟢; +97% YoY\n🔹 Adj. EPS: $3.91 (Est. $3.81) 🟢; +100% YoY\n🔹 AI Semiconductor Revenue: $22.3B; +245% YoY\n\nQ1 Guide:\n🔹 Revenue: ~$38.7B (Est. $37.21B) 🟢; +100% YoY\n🔹 AI Semiconductor Revenue: $26.0B\n🔹 Non-GAAP Oper Income: ~66% of projected revenue\n\nSegment Net Revenue:\n🔹 Semiconductor Solutions: $26.5B; +140% YoY\n🔹 Infrastructure Software: $8.9B; +28% YoY\n\nOther Q4 Metrics:\n🔹 Non-GAAP Oper Income: $23.6B (Est. $23.03B) 🟢; +98% YoY\n🔹 Free Cash Flow: $13.3B (Est. $15.76B) 🔴\n\nCapital Return:\n🔹 Quarterly Dividend: $0.72/share; +11% QoQ\n🔹 Share Repurchases: authorized up to $20B",
+      "ko": "브로드컴 4분기 매출 354억 달러(예상 348.8억), AI 반도체 매출 223억 달러(+245%), 1분기 매출 전망 약 387억 달러로 모두 예상을 넘었습니다.",
+      "url": "https://x.com/wallstengine/status/2130773975194009993",
+      "media": [
+        "https://pbs.twimg.com/media/HZIHo3fWAAA0Y-Z.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 170977,
+      "likes": 1024
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-09 17:19",
+      "text": "BROADCOM $AVGO RAISES ITS FY27 AI REVENUE GUIDANCE TO $125B, UP FROM $115B\n\nEXPECTS TO SHIP CUSTOM AI CHIPS IN VOLUME TO 4 FRONTIER AI LABS IN FY27\n\nCEO HOCK TAN: AI DEMAND \"CONTINUES TO EXCEED OUR ABILITY TO SUPPLY\"\n\nWORKING WITH ALL 5 FRONTIER LABS ON CHIPS FOR 2029 AND BEYOND https://t.co/HNWpwOHSSh",
+      "ko": "브로드컴이 2027 회계연도 AI 매출 전망을 1,150억 → 1,250억 달러로 올렸고, 혹 탄 CEO는 AI 수요가 공급 능력을 계속 넘는다고 말했습니다.",
+      "url": "https://x.com/wallstengine/status/2130789495998177425",
+      "media": [
+        "https://pbs.twimg.com/media/HZIVvsEboAAYCEN.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 56710,
+      "likes": 399
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-09 18:02",
+      "text": "$AVGO CEO HOCK TAN, ASKED AGAIN IF HE STILL STANDS BY $230 BILLION IN 2028 AI REVENUE:\n\n\"I AM NOT ANSWERING THAT QUESTION... HOW MANY WAYS DO YOU WANT ME TO SAY IT? YOU ARE REALLY NITPICKING\"\n\nEARLIER ON THE CALL HE SAID 2028 IS IN LINE WITH WHAT BROADCOM HAD GIVEN https://t.co/ygO0iPaAfR",
+      "ko": "혹 탄 CEO가 '2028년 AI 매출 2,300억 달러' 유지 여부 질문에 '대답하지 않겠다, 트집 잡지 말라'고 답했습니다.",
+      "url": "https://x.com/wallstengine/status/2130800238613139749",
+      "media": [
+        "https://pbs.twimg.com/media/HZIfHHdbYAAgLLK.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 236684,
+      "likes": 802
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-09 16:09",
+      "text": "BREAKING: Adobe stock, $ADBE, falls over -8% after reporting weaker than expected revenue guidance. https://t.co/E7Hzeeopyo",
+      "ko": "어도비가 매출 전망이 예상보다 약해 시간외에서 8% 넘게 떨어졌습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2130771795573936182",
+      "media": [
+        "https://pbs.twimg.com/media/HZIFpIPWsAE_iD8.png"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 293454,
+      "likes": 3083
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "퍼스트 스쿼크(시장 헤드라인 속보 계정)",
+      "time_et": "2026-12-09 16:14",
+      "text": "ADOBE SEES Q1 REVENUE OF $7.30B-$7.35B (EST $7.07B) AND ADJUSTED EPS OF $7.30-$7.35 (EST $6.77), WHILE 2027 REVENUE OF $27.90B-$28.10B MISSES THE $29.05B ESTIMATE AND 2027 ADJUSTED EPS OF $28.00-$28.20 TOPS THE $27.51 ESTIMATE.",
+      "ko": "어도비 1분기 전망은 예상보다 높지만, 2027년 매출 전망 279억~281억 달러는 예상(290.5억)에 못 미쳤습니다.",
+      "url": "https://x.com/FirstSquawk/status/2130773122827878684",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 23207,
+      "likes": 23
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-09 16:50",
+      "text": "$NVDA files its delayed 10-Q. Here's everything you need to know:\n\nNo restatement needed: Nvidia says its financial statements were not misstated.\n\nExport controls: It will self-report if it determines it violated export rules.\n\nSubpoena: The US Attorney's Office in Northern California served Nvidia with a grand jury subpoena in December 2025 seeking information on Megaspeed.\n\nExport fines: Reviewing Taiwan deliveries of controlled products to one customer. Potential fines are “reasonably possible and could be material.”\n\nProbes: The SEC, DOJ, Commerce Department and multiple states are investigating Megaspeed, export controls, Jensen Huang's relationships and the board's oversight.\n\nBoard investigation (ongoing): Huang's relationship with a former Megaspeed executive, his relationships with Nvidia employees, and possible export control violations.\n\nControls: Material weaknesses after senior management “failed to set an appropriate tone at the top.” Its fiscal 2026 internal control sign-off and PwC's opinion on it “should no longer be relied upon.”\n\nWhistleblowers: Prior hotline reports about a former executive were not escalated. Its chief compliance officer will now report to the board.\n\nChina: Q3 revenue from China-based customers jumped to $11.05B from $2.97B a year ago. $400M charge on H200 chips.\n\nFuture commitments: Nvidia has $518B in future commitments, including:\n\n• Supply and capacity: $390B\n• Data center leases not yet started: $74B\n• Cloud service agreements: $28B\n• Equity investments: $20B\n• Capex: $6B\n\n$222B of those commitments come due in fiscal 2028.\n\nOpenAI: Nvidia has agreed to guarantee up to $105B in lease and power payments on behalf of OpenAI at SB Energy's 4.25 GW data center campus in Ohio. The guarantees phase in over nine construction stages, beginning in fiscal 2029.\n\nEquity investments: Nvidia holds $114B in equity investments in AI labs, infrastructure financiers and other private companies, with another $20B committed. It added $11B in new investments between the end of Q3 and Dec. 7.\n\nNeocloud guarantees: Nvidia's maximum exposure on guarantees covering neocloud partners' data center leases, power and GPU systems is $9.5B. It has not made any payments so far.\n\nHuang: Resigned Nov. 11 over code of conduct violations and forfeited ~$189M in stock. Now reinstated on a $1 salary through fiscal 2028.\n\nNext: Huang testifies before the House Intelligence Committee tomorrow.",
+      "ko": "엔비디아가 늦어진 10-Q를 냈습니다. 재무제표 수정은 없지만 수출 규제 조사·과징금 가능성, 내부통제 중대한 약점, 5,180억 달러 미래 약정, 오픈AI 리스 보증 최대 1,050억 달러가 담겼습니다.",
+      "url": "https://x.com/wallstengine/status/2130782102333661193",
+      "media": [
+        "https://pbs.twimg.com/media/HZIOosdboAANR29.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 194778,
+      "likes": 1061
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-09 16:55",
+      "text": "SUMMARY OF NVIDIA'S, $NVDA, 10-Q FILING:\n\n1. Nvidia confirms material weaknesses did NOT result in misstatements of previously issued financial statements\n\n2. Nvidia says the US government had \"no evidence\" that Jensen Huang violated any laws\n\n3. The White House provided assurances that it had no national security concerns with Jensen Huang's reinstatement as CEO\n\n4. Nvidia's board determined that Jensen Huang's lack of candor regarding his personal relationships did not extend to other aspects of his performance as CEO\n\n5. Nvidia says its independent investigation into Jensen Huang and potential export control violations remains ongoing.\n\n6. Nvidia confirms it received a grand jury subpoena in December 2025 related to Megaspeed\n\n7. Nvidia says potential fines and penalties related to certain deliveries of controlled products to Taiwan \"could be material\"\n\n8. Nvidia says it cannot estimate how long it will take to remediate its material weaknesses in internal controls\n\nThe stock is trading higher on the news.",
+      "ko": "엔비디아 10-Q 요약: 재무제표 오류 없음, 미 정부는 젠슨 황의 위법 '증거 없음', 독립 조사는 진행 중, 대만 관련 과징금은 '중대할 수 있음'이라고 밝혔습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2130783433144340808",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 568345,
+      "likes": 4120
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-09 17:02",
+      "text": "You can't make this up:\n\nAt 4:40 PM ET, Nvidia, $NVDA, published its widely anticipated, delayed 10-Q filing.\n\nSeconds later, Bloomberg published a headline stating \"Jensen Huang resigns as President and CEO on November 11, 2026.\"\n\nThe headline was summarizing a section of the 10-Q which detailed the situation over the last few weeks.\n\nHowever, traders initially interpreted the headline to mean that Jensen Huang had resigned AGAIN.\n\nThis sent $NVDA down -7%, erasing -$225 billion in market cap, before surging +11% from its low 3 minutes later, adding back +$340 billion in market cap.\n\nThat's a $565 billion swing in a matter of minutes because of a misinterpreted headline.\n\nAbsolutely insane.",
+      "ko": "10-Q 공개 직후 '젠슨 황 사임' 블룸버그 헤드라인을 재사임으로 오해해 엔비디아가 3분 만에 -7% → +11%로 움직이며 시가총액 5,650억 달러가 출렁였습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2130785187923390976",
+      "media": [
+        "https://pbs.twimg.com/media/HZIQkCiWIAAcZxG.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 2150437,
+      "likes": 15387
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-09 17:20",
+      "text": "BREAKING: Nvidia, $NVDA, announces that CEO Jensen Huang's annual salary will be reduced to $1 through the end of FY2028 and that he has forfeited ~$189 million in unvested equity awards.\n\nHuang will also forgo cash bonuses and new equity awards in the upcoming compensation cycle.",
+      "ko": "엔비디아가 젠슨 황 CEO 연봉을 2028 회계연도 말까지 1달러로 낮추고, 약 1억 8,900만 달러의 미확정 주식 보상을 몰수했다고 밝혔습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2130789586733335036",
+      "media": [
+        "https://pbs.twimg.com/media/HZISmkiXEAAi9_1.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 868008,
+      "likes": 7339
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-09 17:45",
+      "text": "BREAKING: Nvidia, $NVDA, awards CFO Colette Kress $20.25 million in compensation for serving as interim CEO during the 11 days Jensen Huang was out of the company.\n\nKress was also awarded an additional $15 million in restricted stock units as a retention award, bringing her total additional compensation to $35.25 million.",
+      "ko": "젠슨 황이 빠졌던 11일 동안 임시 CEO를 맡은 콜레트 크레스 CFO에게 2,025만 달러와 유지 보상 1,500만 달러, 총 3,525만 달러를 줬습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2130795878952669187",
+      "media": [
+        "https://pbs.twimg.com/media/HZITUKkXoAEAObB.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 3975419,
+      "likes": 14440
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 08:33",
+      "text": "BREAKING: November CPI inflation comes in at 3.7%, matching its highest level since May 2026.\n\nCore CPI inflation rises to 2.9%, its highest level since May 2026.\n\nCPI, PPI, and PCE inflation all continue to stand well above the Fed's 2% target.\n\nThe Fed is projecting more rate hikes ahead.",
+      "ko": "11월 소비자물가(CPI)가 3.7%, 근원 CPI가 2.9%로 둘 다 2026년 5월 이후 가장 높았습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131019519267123374",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 423441,
+      "likes": 4330
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널 연준 담당 수석 기자",
+      "time_et": "2026-12-10 11:14",
+      "text": "The CPI report mattered less than what the Fed showed yesterday: 17 of 18 officials see either two or three more rate increases, and one monthly inflation reading won't change this math.\n\nThe difference between two increases and three matters less than what it showed: broad agreement by the committee to err on the side of doing more. That they revised up their inflation forecasts also speaks to the risk being tilted toward still-higher rates.\n\nKevin Warsh said Wednesday he didn't think inflation had gotten worse since he started at the Fed in May. But officials had expected it to fall this year. They have turned more hawkish because it hasn’t. https://t.co/dPOgNwfVNj",
+      "ko": "티미라오스: CPI보다 어제 연준이 보여준 것이 더 중요하며, 위원 18명 중 17명이 2~3번 추가 인상을 예상합니다.",
+      "url": "https://x.com/NickTimiraos/status/2131060088731304216",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 48953,
+      "likes": 259
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-10 08:43",
+      "text": "69.\n\nAs in 69 consecutive months with US inflation above the Fed's 2% target.\n\n50 bps is not enough. More Fed rate hikes are coming. https://t.co/CFIZvyoS0Q",
+      "ko": "미국 물가가 69개월 연속 연준 목표 2%를 넘었고, 추가 인상이 올 것이라는 글입니다.",
+      "url": "https://x.com/charliebilello/status/2131021888227098970",
+      "media": [
+        "https://pbs.twimg.com/media/HZLoaCUWsAA6QET.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 44383,
+      "likes": 529
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(시장 헤드라인 속보 계정)",
+      "time_et": "2026-12-10 11:11",
+      "text": "FED JANUARY RATE HIKE ODDS SURGE DESPITE COOLER CPI\n\nPrediction markets now price a 74% chance of a 25bps hike in January, while CME data puts the probability of another hike at around 80%.\n\n🔸 25bps hike — 74%\n🔸 Hold rates — 25%\n🔸 Larger hike — 3%\n\nDespite softer November inflation, 17 of 18 Fed officials anticipate two or three additional hikes in 2027.\n\nWSJ's Nick Timiraos suggests one cooler inflation report is unlikely to derail the Fed's tightening plans.",
+      "ko": "예측시장은 1월 0.25%p 인상 확률을 74%, CME 데이터는 약 80%로 반영하고 있습니다.",
+      "url": "https://x.com/DeItaone/status/2131059362651058572",
+      "media": [
+        "https://pbs.twimg.com/media/HZMLMacXMAAgfoI.png"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 113689,
+      "likes": 262
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 12:28",
+      "text": "BREAKING: The Dow extends losses to nearly -1,300 points on the day as the post-Fed selloff gains momentum.\n\nThe S&P 500 has erased -$1.3 trillion worth of market cap today. https://t.co/mLAUf81SkI",
+      "ko": "연준 인상 뒤 매도세가 커지며 다우가 장중 약 1,300포인트 떨어졌고, S&P500 시가총액 1.3조 달러가 사라졌습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131078618457452903",
+      "media": [
+        "https://pbs.twimg.com/media/HZMctZPXsAA0NM0.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 155494,
+      "likes": 1644
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 13:16",
+      "text": "BREAKING: The S&P 500 and Nasdaq 100 extend losses to over -2.5% on the day.\n\nUS stocks have now erased more than $1.5 trillion worth of market cap today. https://t.co/HTQpZupr0y",
+      "ko": "S&P500과 나스닥100이 장중 2.5% 넘게 떨어졌고, 미국 주식 시가총액 1.5조 달러 넘게 사라졌습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131090578519798013",
+      "media": [
+        "https://pbs.twimg.com/media/HZMnkmxWQAAQ7aB.jpg",
+        "https://pbs.twimg.com/media/HZMnkm0XwAA2MiQ.jpg"
+      ],
+      "media_note": "첨부 이미지 2장(이미지 내용은 열어 보지 않음)",
+      "views": 172204,
+      "likes": 2378
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 14:28",
+      "text": "BREAKING: President Trump accuses the Fed of erasing $2.3 trillion worth of market cap by raising interest rates. https://t.co/qCfuM2FNxd",
+      "ko": "트럼프 대통령이 연준의 금리 인상 때문에 시가총액 2.3조 달러가 사라졌다고 비난했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131108929140662321",
+      "media": [
+        "https://pbs.twimg.com/media/HZM4RpWWoAEfuGs.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 175944,
+      "likes": 2015
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-10 14:14",
+      "text": "TRUMP: \"THE FEDERAL RESERVE BOARD JUST DROVE DOWN THE 🇺🇸 STOCK MARKET 1500 POINTS, OR 2.3 TRILLION DOLLARS. THEIR INTEREST RATE POLICY IS INSANE!\"",
+      "ko": "트럼프 대통령: '연준 이사회가 주식시장을 1,500포인트, 2.3조 달러 끌어내렸다. 금리 정책이 미쳤다'.",
+      "url": "https://x.com/wallstengine/status/2131105352959869367",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 39823,
+      "likes": 262
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널 연준 담당 수석 기자",
+      "time_et": "2026-12-10 11:36",
+      "text": "Trump suggests that Kevin Warsh doesn't really want to raise interest rates but is unwilling to \"take on the board.\"\n\n\"It's not easy for Kevin, he doesn't want to take on the board. So, he'll have a nice easy journey. He's a good man. I mean, I knew pretty much what he was going to do.\"\n\nhttps://t.co/rOjWnv16dC\n\n[clip via C-SPAN]",
+      "ko": "트럼프 대통령이 워시 의장은 사실 인상을 원하지 않지만 이사회와 맞서지 않으려 한다고 말했습니다(C-SPAN 영상).",
+      "url": "https://x.com/NickTimiraos/status/2131065421268738479",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131064782576906240/img/onimdc7brRgCFO5S.jpg",
+        "https://video.twimg.com/amplify_video/2131064782576906240/vid/avc1/1062x538/XLDnQTvg2IEykJP2.mp4"
+      ],
+      "media_note": "C-SPAN 영상 클립(108초) — 썸네일과 MP4 원본(영상 내용은 보지 않음)",
+      "views": 58337,
+      "likes": 238
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 13:58",
+      "text": "BREAKING: Nvidia, $NVDA, extends losses to nearly -6% on the day and erases all gains since Jensen Huang was reinstated as CEO.\n\nThe stock is now down -49% from its October 6th record high. https://t.co/TdGrM2A9rW",
+      "ko": "엔비디아가 장중 약 6% 떨어지며 젠슨 황 복귀 이후 오른 몫을 모두 반납했고, 10월 6일 최고가 대비 -49%입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131101139441778748",
+      "media": [
+        "https://pbs.twimg.com/media/HZMvGVIXgAAOoot.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 191620,
+      "likes": 2249
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "바차트(시장 데이터·차트 회사)",
+      "time_et": "2026-12-10 15:00",
+      "text": "JUST IN 🚨: Nvidia $NVDA now in danger of closing below its 200-week moving average for the first time since October 2022 📉 😱 👻 https://t.co/WtY7MfXi7E",
+      "ko": "엔비디아가 2022년 10월 이후 처음으로 200주 이동평균선 아래로 마감할 위기라는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2131116882602205254",
+      "media": [
+        "https://pbs.twimg.com/media/HZM_gvPWcAEtj-O.png"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 20317,
+      "likes": 224
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-10 13:56",
+      "text": "$NVDA proposes renting AI chips to foreign cloud providers to curb smuggling\n\nStarting with Vera Rubin, Nvidia would retain full ownership for life, track & inspect systems and require end-user disclosure.\n\nTop chip sales only to compliant partners, in coordination with U.S. govt https://t.co/4QmRIH7LpH",
+      "ko": "엔비디아가 밀수 방지를 위해 베라 루빈부터 해외 클라우드 업체에 칩을 팔지 않고 빌려주며 소유권을 유지하는 방안을 제안했습니다.",
+      "url": "https://x.com/wallstengine/status/2131100811157700652",
+      "media": [
+        "https://pbs.twimg.com/media/HZMwjSkacAAm7J-.png",
+        "https://pbs.twimg.com/media/HZMwlQxaIAAfQBH.jpg"
+      ],
+      "media_note": "첨부 이미지 2장(이미지 내용은 열어 보지 않음)",
+      "views": 31110,
+      "likes": 335
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(시장 헤드라인 속보 계정)",
+      "time_et": "2026-12-10 13:45",
+      "text": "$NVDA  - JENSEN HUANG ACKNOWLEDGES SECURITY FAILURES IN HOUSE INTELLIGENCE TESTIMONY\n\nNvidia CEO Jensen Huang acknowledged serious security lapses in prepared remarks for Thursday's classified House Intelligence Committee hearing.\n\nHuang said his relationship with Alice Huang reflected poor judgment regarding security and admitted he had failed to adequately protect his devices.\n\nHe also called for stronger security clearance procedures and acknowledged that complex supply chains do not excuse illegal chip diversions.\n\nNvidia plans to retain ownership of complete AI computer systems and require cloud providers to disclose end users, aiming to prevent unauthorized chip transfers.\n\nHuang said the new framework could have addressed the alleged Megaspeed diversion issues.",
+      "ko": "젠슨 황이 하원 정보위원회 비공개 청문회 서면 발언에서 보안 실패와 판단 잘못을 인정하고, 칩 우회 반출 방지 체계를 내놓았습니다.",
+      "url": "https://x.com/DeItaone/status/2131098006279671912",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 107477,
+      "likes": 267
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-10 10:03",
+      "text": "$AVGO +8%\n\nBROADCOM BEAT ON EVERYTHING & RAISED ITS FY27 AI REVENUE OUTLOOK TO $125B FROM $115B\n\nCEO HOCK TAN SAYS AI LAB DEMAND \"CONTINUES TO EXCEED OUR ABILITY TO SUPPLY,\" & ANTHROPIC IS SET TO BECOME ITS BIGGEST CUSTOMER IN 2027 https://t.co/UTJpdT7x4q https://t.co/WVVreVcYCj",
+      "ko": "브로드컴이 실적 발표 다음 날 정규장에서 8% 올랐고, 앤스로픽이 2027년 최대 고객이 될 것이라고 했습니다.",
+      "url": "https://x.com/wallstengine/status/2131042245193429441",
+      "media": [
+        "https://pbs.twimg.com/media/HZL6dEQa4AAYOU4.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 27512,
+      "likes": 226
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 07:52",
+      "text": "BREAKING: Elon Musk warns that there is \"little hope\" for non-investment grade AI companies without other major sources of income to raise debt.\n\nThis comes after Nscale announced it is pausing construction of a major data center for Anthropic, $ANT, in West Virginia due to \"financing challenges.\"\n\nMusk says even Meta, who has \"Niagara Falls levels of free cash flow,\" is having trouble raising debt.",
+      "ko": "일론 머스크가 투자등급이 아닌 AI 기업은 빚을 내기 어렵다고 경고했고, 엔스케일은 자금 문제로 앤스로픽용 데이터센터 공사를 멈췄습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131009276743188762",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 506539,
+      "likes": 4357
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월스트엔진(시장 속보·실적 요약 계정)",
+      "time_et": "2026-12-10 14:33",
+      "text": "NSCALE'S BOARD IS HOLDING TALKS ON URGENTLY RAISING CAPITAL, INCLUDING SELLING ITS FLAGSHIP WEST VIRGINIA DATA CENTER SITE BUILT TO SUPPORT ANTHROPIC: FT",
+      "ko": "FT: 엔스케일 이사회가 앤스로픽용 웨스트버지니아 데이터센터 부지 매각을 포함해 긴급 자금 조달을 논의 중입니다.",
+      "url": "https://x.com/wallstengine/status/2131110043085099088",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 50555,
+      "likes": 250
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 09:27",
+      "text": "BREAKING: Hedge fund exposure to global AI stocks, as a % of their total global exposure, is down to ~20%, its lowest since August 2025.\n\nThis figure has declined -11 percentage points in a matter of weeks, driven by a sharp reduction in semiconductor stock positioning.\n\nHowever, exposure is still more than double the level recorded in November 2022, when ChatGPT was launched.\n\nMeanwhile, hedge fund exposure to US semiconductor stocks, as a % of total US exposure, has more than halved from its June peak, to 6%, its lowest since October 2025.\n\nBy comparison, in April 2025, this figure stood at just 2%.\n\nHedge funds are rapidly reducing exposure to AI stocks.",
+      "ko": "헤지펀드의 글로벌 AI 주식 비중이 약 20%로 2025년 8월 이후 가장 낮아졌고, 미국 반도체 비중은 6월 고점의 절반 아래인 6%입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131033158527123812",
+      "media": [
+        "https://pbs.twimg.com/media/HZLzJqSWoAAKRJy.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 163698,
+      "likes": 811
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "제로헤지(금융 뉴스 블로그)",
+      "time_et": "2026-12-10 13:07",
+      "text": "30Y auction 5.300% high yield, WI 5.289%, 1.1bps tail, 3rd in a row and biggest tail since June https://t.co/b4rjv9MUkK",
+      "ko": "30년물 국채 입찰 낙찰 금리 5.300%로 예상보다 높게 나와(테일 1.1bp) 3회 연속 부진했습니다.",
+      "url": "https://x.com/zerohedge/status/2131088550737395833",
+      "media": [
+        "https://pbs.twimg.com/media/HZMlq9TXsAAfnFs.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 50270,
+      "likes": 66
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "마이크 자카디(CFA·CMT, 시장 차트 분석가)",
+      "time_et": "2026-12-10 15:16",
+      "text": "The dollar's best day in 19 months $DXY $UUP $USD \n\n+1.1% https://t.co/W3IBKZq4So",
+      "ko": "달러가 하루 1.1% 올라 19개월 만에 가장 크게 올랐습니다.",
+      "url": "https://x.com/MikeZaccardi/status/2131120857808326821",
+      "media": [
+        "https://pbs.twimg.com/media/HZNDIJIXwAE7xRj.png"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 1432,
+      "likes": 1
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "바차트(시장 데이터·차트 회사)",
+      "time_et": "2026-12-10 13:58",
+      "text": "JUST IN 🚨: Stock Market on the brink of Extreme Fear 👻 😱 📉 https://t.co/api8yKgCyq",
+      "ko": "공포·탐욕 지수가 '극단적 공포' 직전까지 내려갔다는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2131101383700906300",
+      "media": [
+        "https://pbs.twimg.com/media/HZMxamLWEAALawC.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 30719,
+      "likes": 445
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "코베시 레터(시장 분석 뉴스레터)",
+      "time_et": "2026-12-10 08:25",
+      "text": "BREAKING: Anthropic, $ANT, Co-Founder and CEO Dario Amodei has been named TIME’s 2026 Person of the Year. https://t.co/2OZvJXIf9c",
+      "ko": "앤스로픽 공동창업자 다리오 아모데이 CEO가 타임지 2026년 올해의 인물로 뽑혔습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2131017351818616961",
+      "media": [
+        "https://pbs.twimg.com/media/HZLk2e1XwAALdcX.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 427082,
+      "likes": 2386
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "스톡마켓뉴즈(주식 속보 계정)",
+      "time_et": "2026-12-10 12:16",
+      "text": "Meta Platforms $META just posted this:\n\n“Our first NVIDIA Vera Rubin NVL72 racks are in production!” https://t.co/MXsSCNzj97",
+      "ko": "메타가 첫 엔비디아 베라 루빈 NVL72 랙이 생산(가동)에 들어갔다고 올렸습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2131075643467342313",
+      "media": [
+        "https://pbs.twimg.com/media/HZL4CzVawAAAnc6.png"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 39369,
+      "likes": 677
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "스톡마켓뉴즈(주식 속보 계정)",
+      "time_et": "2026-12-10 09:15",
+      "text": "Taiwan Semiconductor $TSM reported November revenue of $17 Billion up 64% YoY https://t.co/mhHQQ68WCl",
+      "ko": "TSMC 11월 매출이 170억 달러로 1년 전보다 64% 늘었습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2131030093942190267",
+      "media": [
+        "https://pbs.twimg.com/media/HZLwjl0WkAAc0k_.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(이미지 내용은 열어 보지 않음)",
+      "views": 38645,
+      "likes": 308
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "월터 블룸버그(시장 헤드라인 속보 계정)",
+      "time_et": "2026-12-10 12:29",
+      "text": "SPOT GOLD EXTENDS LOSSES, DOWN OVER 3% AT $3,714.66/OZ",
+      "ko": "금 현물 가격이 3% 넘게 떨어져 온스당 3,714.66달러가 됐습니다.",
+      "url": "https://x.com/DeItaone/status/2131078865502208322",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 92808,
+      "likes": 209
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "베스포크 인베스트먼트 그룹(시장 리서치 회사)",
+      "time_et": "2026-12-10 11:39",
+      "text": "Q4 2026 is set to be the first 5%+ drop in Q4 since 2018 (Trump's 1st term midterm year) and just the 14th since 1928.",
+      "ko": "2026년 4분기는 2018년 이후 처음으로 4분기에 5% 넘게 떨어지는 해가 될 수 있으며, 1928년 이후 14번째입니다.",
+      "url": "https://x.com/bespokeinvest/status/2131066188117766304",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 5840,
+      "likes": 12
+    }
+  ],
+  "pick": {
+    "index": 15,
+    "reason": [
+      "연준의 두 번째 인상 다음 날 S&P500·나스닥100이 2.5% 넘게 빠지며 시가총액 1.5조 달러가 사라진 오늘 장의 핵심 장면이고, 트럼프 대통령의 '2.3조 달러' 연준 비난(16번)과 엔비디아 -6%(19번)로 바로 이어집니다.",
+      "가장 많이 보는 시장 속보 계정 글(조회 17만+, 좋아요 2천+)이고 지수 차트 2장이 붙어 있어 영상 첫 장면으로 쓰기 좋습니다."
+    ]
+  }
+}
