@@ -3810,5 +3810,240 @@
     "u": "https://www.forbes.com/sites/siladityaray/2026/12/09/trump-reportedly-emailed-fed-governors-demanding-rate-cuts-ahead-of-key-policy-decision/"
    }
   ]
+ },
+ "e540": {
+  "updated": "12.11 07:40",
+  "lead": "이스라엘 의회가 아이젠코트 정부를 찬성 58, 반대 50으로 승인해 네타냐후 시대가 끝났습니다. 초정통파 유대토라연합의 지지를 얻은 소수 연정이라, 연정을 넓히고 이란 정책을 미국과 맞추는 일이 첫 과제입니다.",
+  "blocks": [
+   {
+    "k": "어떻게 여기까지 왔나",
+    "type": "steps",
+    "items": [
+     [
+      "10.27",
+      "총선 — 네타냐후 블록 53석, 아이젠코트 쪽 48석, 아랍계 19석으로 누구도 과반 못 넘김"
+     ],
+     [
+      "11.8",
+      "헤르초그 대통령, 67명 추천받은 아이젠코트에게 조각 공식 위임(28일, 14일 연장 가능)"
+     ],
+     [
+      "11.17",
+      "크네세트 의장에 아이젠코트 진영 카하나 선출(66대 52)"
+     ],
+     [
+      "11.22~29",
+      "리쿠드와 통합정부 협상 — 네타냐후 먼저 총리 순번제 요구로 합의 없이 끝남"
+     ],
+     [
+      "11.30",
+      "트럼프 \"새 정부 서기 전 이란 공습 안 돼\", 베넷 \"쟁점 90% 합의\""
+     ],
+     [
+      "12.1",
+      "야샤르·베야하드(라피드 포함) 연정 협약 서명 합의, 트럼프와 첫 통화"
+     ],
+     [
+      "12.2",
+      "AP \"새 정부 구성 문턱\" — 블록 48석, 아랍계·초정통파·소수정부 중 선택, 카츠는 \"공습 막으려 서두른다\" 비난"
+     ],
+     [
+      "12.2",
+      "베넷 \"아랍계 기댄 48석 소수정부 반대\", 징집 개혁도 조건으로 — 아이젠코트 셈법 흔들"
+     ],
+     [
+      "12.3",
+      "베넷 당 의원 6명 아이젠코트 지지로 이탈, 초정통파 UTJ 협상 재개 — 연합 지도자들 '원칙 합의'"
+     ],
+     [
+      "12.4",
+      "네타냐후 '통합정부면 10·7 국가조사위·사법개혁 동결' 제안, 아이젠코트는 헤르초그 대통령 면담"
+     ],
+     [
+      "12.4~5",
+      "아이젠코트, 네타냐후 제안 거절·\"안 되면 비상정부\" — 채널12 \"초정통파 합의 없어도 조각 가능 선언 계획\""
+     ],
+     [
+      "12.5",
+      "베넷계 의원 6명 야샤르 합류로 27석, 리쿠드와 동률 — 라피드는 예시 아티드로 복귀, 아이젠코트-라피드 회동"
+     ],
+     [
+      "12.6",
+      "아이젠코트, 시한 3시간 전 \"조각 완료\" 통보 — UTJ 합의 없이 47석 비상정부, 아랍계 밖 지지"
+     ],
+     [
+      "12.7",
+      "네타냐후, 의회 앞 반대 집회 소집·재판 연기 요청 — 표결은 늦어도 13일까지, 이르면 수요일 거론"
+     ],
+     [
+      "12.7",
+      "로이터 \"아이젠코트 47표 대 네타냐후 블록 46표\" — 이란 공습 재개는 당장 필요 없다는 입장, 연정 못 넓히면 재총선"
+     ],
+     [
+      "12.9",
+      "의회, 네타냐후 사법개편 핵심 법(법관선출위 구성) 65대 44로 폐지 — 아이젠코트 블록 첫 입법 승리"
+     ],
+     [
+      "12.9",
+      "네타냐후 모사드 시상식서 \"이란 정권 무너뜨리거나 우리가 무너진다\" — 표결 전날 강경 발언"
+     ],
+     [
+      "12.9",
+      "트럼프 하누카 행사서 \"곡괭이산 하나 더 남았을지도\" — 이란 핵시설 추가 공습 시사"
+     ],
+     [
+      "12.10",
+      "의회 신임 58대 50(기권 11) 통과 — 아이젠코트 15번째 총리 취임, 유대토라연합은 징집 결정 미루는 조건으로 지지"
+     ]
+    ]
+   },
+   {
+    "k": "쟁점, 어디까지 왔나",
+    "type": "conds",
+    "note": "보도를 바탕으로 한 우리 판단입니다.",
+    "items": [
+     {
+      "n": "신임 표결",
+      "s": "진전",
+      "t": "10일 찬성 58, 반대 50, 기권 11로 통과해 새 정부가 출범했습니다(악시오스)"
+     },
+     {
+      "n": "초정통파 UTJ",
+      "s": "진전",
+      "t": "징집 면제 폐지 결정을 미루는 대신 지지를 얻었습니다(CBS). 대신 선거 공약이 뒤로 밀렸습니다"
+     },
+     {
+      "n": "연정 넓히기",
+      "s": "미정",
+      "t": "소수 연정이라 아랍계 정당 합류나 리쿠드 쪽 협력 없이는 법안마다 표 계산이 필요합니다"
+     },
+     {
+      "n": "이란·가자 정책",
+      "s": "쟁점",
+      "t": "아이젠코트는 미국과 함께 이란 핵 보유를 막고 트럼프 가자 평화안을 이행하겠다고 했고, 네타냐후는 이란 정권 전복을 요구하고 있습니다"
+     }
+    ]
+   },
+   {
+    "k": "누가 뭐라 했나",
+    "type": "quotes",
+    "items": [
+     {
+      "who": "아이젠코트",
+      "role": "총리",
+      "say": "(미국 등 우방에) 우려를 듣고 있다, 우리 행동으로 판단해 달라",
+      "media": "악시오스",
+      "src": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+     },
+     {
+      "who": "네타냐후",
+      "role": "야당 대표(전 총리)",
+      "say": "사기 정부 — 야당을 이끌어 이 정부를 무너뜨리겠다",
+      "media": "악시오스",
+      "src": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+     },
+     {
+      "who": "트럼프",
+      "role": "미국 대통령",
+      "say": "아이젠코트가 아주 잘할 것이라고 생각한다",
+      "media": "악시오스",
+      "src": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+     },
+     {
+      "who": "트럼프",
+      "role": "미국 대통령",
+      "say": "아마 하나 더 할 게 있다 — 곡괭이산",
+      "media": "타임스오브이스라엘",
+      "src": "https://www.timesofisrael.com/liveblog_entry/trump-teases-us-attack-on-irans-pickaxe-mountain-nuclear-site-at-white-house-hanukkah-party"
+     },
+     {
+      "who": "네타냐후",
+      "role": "과도정부 총리",
+      "say": "우리가 이 정권을 무너뜨리거나, 그 정권이 우리를 무너뜨릴 것이다",
+      "media": "AFP(로리앙)",
+      "src": "https://today.lorientlejour.com/article/1557224/on-eve-of-govt-vote-netanyahu-says-israel-must-topple-irans-islamic-republic.html"
+     },
+     {
+      "who": "아베드 아부 샤다",
+      "role": "정치 분석가",
+      "say": "네타냐후는 아이젠코트에 맞서 선동을 더 세게 밀어붙일 것이다",
+      "media": "알자지라",
+      "src": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+     },
+     {
+      "who": "아이젠코트",
+      "role": "야샤르 대표",
+      "say": "대통령님, 38번째 정부를 꾸리게 됐음을 알려 드립니다",
+      "media": "타임스오브이스라엘",
+      "src": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+     }
+    ]
+   },
+   {
+    "k": "시장과 어떻게 이어지나",
+    "type": "text",
+    "text": "트럼프는 이스라엘 새 정부가 서기 전에는 이란 공습을 하지 않겠다고 했는데, 이제 그 조건이 채워졌습니다. 출범 하루 전 트럼프가 곡괭이산 공습을 다시 꺼낸 만큼, 앞으로는 새 정부와 미국의 조율 발언이 유가를 움직이는 재료가 된다는 것이 우리 판단입니다. 10일 나스닥 하락(-3.03%)은 이 사건보다 다른 재료의 영향이 커 보여, 이스라엘 정권 교체 자체의 시장 영향은 아직 작다고 봅니다."
+   },
+   {
+    "k": "시나리오",
+    "type": "scen",
+    "items": [
+     {
+      "h": "조율 뒤 압박",
+      "c": "up",
+      "t": "새 정부가 미국과 이란 정책을 맞추며 경제 압박·협상을 앞세우면 공습 재개는 늦춰지고 유가 위험도 줄어듭니다."
+     },
+     {
+      "h": "공습 재개",
+      "c": "dn",
+      "t": "트럼프가 곡괭이산 공습을 밀어붙이고 새 정부가 동의하면 호르무즈 긴장이 다시 커질 수 있습니다."
+     }
+    ],
+    "con": "반대 시각 — 아이젠코트도 군 출신으로 이란 핵에 강경해, 정권이 바뀌어도 공습 가능성은 크게 다르지 않다는 시각이 있습니다."
+   },
+   {
+    "k": "다음 볼 것",
+    "type": "list",
+    "items": [
+     "장관 인선(국방·외무)과 첫 내각회의",
+     "아이젠코트-트럼프 첫 회담·통화에서 이란 공습 언급",
+     "아랍계 정당 연정 합류 여부",
+     "네타냐후 야당의 불신임 공세",
+     "레바논 헤즈볼라 시위와 이스라엘 북부 대응"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "t": "아이젠코트 취임",
+    "u": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+    "media": "악시오스"
+   },
+   {
+    "t": "새 정부 출범",
+    "u": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
+    "media": "CBS"
+   },
+   {
+    "t": "곡괭이산 발언",
+    "u": "https://www.timesofisrael.com/liveblog_entry/trump-teases-us-attack-on-irans-pickaxe-mountain-nuclear-site-at-white-house-hanukkah-party",
+    "media": "타임스오브이스라엘"
+   },
+   {
+    "media": "알자지라",
+    "t": "아이젠코트 조각, 다음은 무엇인가",
+    "u": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+   },
+   {
+    "media": "타임스오브이스라엘",
+    "t": "아이젠코트, 헤르초그에 조각 통보",
+    "u": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/"
+   },
+   {
+    "media": "알자지라",
+    "t": "아이젠코트 \"비상정부 구성\"",
+    "u": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+   }
+  ]
  }
 }
