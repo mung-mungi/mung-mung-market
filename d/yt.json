@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "WI3TOzfynQg",
+   "title": "AI 돈줄 막혔다? 엔비디아 은행 금 갔나 |  미국증시 시황",
+   "published": "2026-12-11T09:01:26+00:00",
+   "url": "https://www.youtube.com/watch?v=WI3TOzfynQg",
+   "short": false,
+   "thumb": "https://i.ytimg.com/vi/WI3TOzfynQg/mqdefault.jpg"
+  },
+  {
    "id": "PfOmEVFJ6rg",
    "title": "금리 올리고, 브로드컴 +245%, 엔비디아 보고서까지… 그런데 왜 또 빠질까 | 미국증시 시황",
    "published": "2026-12-10T09:15:52+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/watch?v=LzMoQJnxLCc",
    "short": false,
    "thumb": "https://i.ytimg.com/vi/LzMoQJnxLCc/mqdefault.jpg"
-  },
-  {
-   "id": "voUzhTF3Tpg",
-   "title": "장부는 적자, 통장은 흑자 | 앤트로픽 상장 서류로 본 AI 가계부",
-   "published": "2026-12-01T13:31:44+00:00",
-   "url": "https://www.youtube.com/watch?v=voUzhTF3Tpg",
-   "short": false,
-   "thumb": "https://i.ytimg.com/vi/voUzhTF3Tpg/mqdefault.jpg"
   }
  ]
 }
