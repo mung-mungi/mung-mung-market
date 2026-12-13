@@ -1,0 +1,606 @@
+{
+ "req": "12/12(토)~12/14(월) 05:30 KST 1차 수집 — 12/11(금) 뉴욕장 마감 직후부터 주말까지(미 동부 12/13 일 15:30 기준): 연준 단기국채 매입 재개·월러 발언, 에너지 업종 급락·유가 약세장, RH -23%, 오픈AI 매출 부진·상장 추진, 앤트로픽 나스닥100 편입·코어위브 제외, 임시예산 서명, 2년-5년 금리 역전·1월 인상 확률 80%, 은행주 약세장, 엔비디아 9/10주 하락, 기술주 상대 약세, 오라클 실적(월) 예상 변동 ±15%, 이번 주 일정 — 영향력 있는 계정만, 루머·익명·밈 제외",
+ "at": "2026-12-14T05:38:39+09:00",
+ "by": "그록봇",
+ "posts": [
+  {
+   "author": "Nick Timiraos",
+   "handle": "@NickTimiraos",
+   "role": "월스트리트저널 연준 담당 수석 기자",
+   "time_et": "2026-12-11 15:42",
+   "text": "NY Fed says that $10 billion in \"reserve management purchases\" will resume this month.\n\nThis follows firmer money-market pressures around November month end.\n\nThe Fed stopped purchasing securities as part of the effort to maintain ample reserves in Aug. https://t.co/pw02ZXqX6V",
+   "ko": "뉴욕 연은이 이달부터 100억 달러 규모 '준비금 관리용 매입'을 다시 시작한다고 밝혔습니다.",
+   "url": "https://x.com/NickTimiraos/status/2131489918757323000",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 187019,
+   "likes": 630
+  },
+  {
+   "author": "Nick Timiraos",
+   "handle": "@NickTimiraos",
+   "role": "월스트리트저널 연준 담당 수석 기자",
+   "time_et": "2026-12-11 15:30",
+   "text": "\"I read it, and deleted it.\"\n\n—Fed governor Chris Waller on the email from Trump about rate cuts delivered via Natalie Harp https://t.co/zCncR2EGjC",
+   "ko": "월러 연준 이사가 트럼프 쪽에서 온 금리 인하 요구 이메일을 \"읽고 지웠다\"고 말했습니다.",
+   "url": "https://x.com/NickTimiraos/status/2131486852402036839",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 82176,
+   "likes": 488
+  },
+  {
+   "author": "Nick Timiraos",
+   "handle": "@NickTimiraos",
+   "role": "월스트리트저널 연준 담당 수석 기자",
+   "time_et": "2026-12-11 16:34",
+   "text": "A Fed staff note out today finds energy shocks pass through to core inflation far more when the economy is hot. After 18 months, pass-through is nearly 3x larger with 4% inflation than with 2%.\n\nOne possible implication here is that cooling the economy also limits how much of the shock gets passed on.",
+   "ko": "연준 직원 보고서: 경기가 뜨거울 때 에너지 충격이 근원 물가로 약 3배 더 많이 번진다는 내용입니다.",
+   "url": "https://x.com/NickTimiraos/status/2131502816380502387",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 82120,
+   "likes": 445
+  },
+  {
+   "author": "Bespoke Investment Group",
+   "handle": "@bespokeinvest",
+   "role": "비스포크(시장 분석·리서치 회사)",
+   "time_et": "2026-12-11 17:10",
+   "text": "Today's 4.85% drop for Energy was its worst day since 4/10/2025 during the tariff tantrum.  None of the sector's 21 stocks were higher, and they're now all below their 50-DMAs.  $XLE",
+   "ko": "금요일 에너지 업종이 -4.85%로 2025년 4월 관세 충격 이후 최악의 하루였고, 21개 종목 모두 하락했습니다.",
+   "url": "https://x.com/bespokeinvest/status/2131511847916302499",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 8589,
+   "likes": 27
+  },
+  {
+   "author": "Bespoke Investment Group",
+   "handle": "@bespokeinvest",
+   "role": "비스포크(시장 분석·리서치 회사)",
+   "time_et": "2026-12-11 17:14",
+   "text": "What an insane market.  The 10-day A/D line went from oversold to overbought to nearly oversold again in just a few weeks: https://t.co/dudZPfdvqs",
+   "ko": "10일 상승·하락 종목 선이 몇 주 만에 과매도→과매수→다시 과매도 근처로 오갔습니다.",
+   "url": "https://x.com/bespokeinvest/status/2131512985327997037",
+   "media": [
+    "https://pbs.twimg.com/media/HZSnm5cXsAASOK3.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 13540,
+   "likes": 142
+  },
+  {
+   "author": "Bespoke Investment Group",
+   "handle": "@bespokeinvest",
+   "role": "비스포크(시장 분석·리서치 회사)",
+   "time_et": "2026-12-11 15:58",
+   "text": "Gas prices have now fallen more than $1/gallon since September highs.  Down to $3.45/gallon for regular unleaded nationally according to @AAA_Travel. https://t.co/ozxUQQ0N9u",
+   "ko": "미국 휘발유 가격이 9월 고점보다 갤런당 1달러 넘게 떨어져 3.45달러가 됐습니다.",
+   "url": "https://x.com/bespokeinvest/status/2131493944923943414",
+   "media": [
+    "https://pbs.twimg.com/media/HZSWIQPXoAA6UYy.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 7391,
+   "likes": 21
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-11 19:53",
+   "text": "BREAKING: Restoration Hardware stock, $RH, closed the day down -23% after its CEO warned that the US housing market downturn has “intensified” in recent months.\n\nThe stock is now down -91% from its record high.\n\nCEO Gary Friedman says the “only reason” the US economy is not in a full-blown recession is because of AI and the technology sector.",
+   "ko": "RH(레스토레이션 하드웨어)가 CEO의 '주택시장 침체 심화' 경고에 하루 -23%, 고점 대비 -91%가 됐습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2131552947448274952",
+   "media": [
+    "https://pbs.twimg.com/media/HZTMG9EXUAAu-2P.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 1272568,
+   "likes": 7645
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-11 18:15",
+   "text": "BREAKING: US household net worth fell -$1.3 trillion in Q3 2026, to $186.0 trillion, the largest quarterly decline since Q3 2022.\n\nThis follows a +$14.0 trillion increase in Q2 2026, the biggest quarterly increase on record by a wide margin.\n\nThe loss was driven by declines in the value of equities and debt securities, including corporate and government bonds and mortgage-backed securities.\n\nHowever, US household net worth is still $84 trillion above the 2020 pandemic low.\n\nThe stock market selloff is reversing some of the gains in household net worth.",
+   "ko": "미국 가계 순자산이 3분기 -1.3조 달러 줄어 2022년 3분기 이후 가장 큰 감소를 기록했습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2131528254863327588",
+   "media": [
+    "https://pbs.twimg.com/media/HZRLn6iWoAE_PVs.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 196884,
+   "likes": 1091
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "제로헤지(금융 뉴스·논평 사이트)",
+   "time_et": "2026-12-11 18:42",
+   "text": "*OPENAI TRAILS 4Q BUSINESS PRODUCT REVENUE GOAL BY 42%: WSJ",
+   "ko": "오픈AI가 4분기 기업용 제품 매출 목표에 42% 못 미치고 있다고 WSJ가 보도했습니다.",
+   "url": "https://x.com/zerohedge/status/2131535169773531326",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 396192,
+   "likes": 1358
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월스트리트 엔진(시장 뉴스 속보 계정)",
+   "time_et": "2026-12-12 07:55",
+   "text": "OPENAI'S REVENUE GREW JUST 3% FROM OCTOBER TO NOVEMBER, WITH ENTERPRISE UP 1% & CONSUMER UP 6%: WSJ",
+   "ko": "오픈AI 매출이 10월→11월 3%만 늘었고(기업용 +1%, 소비자용 +6%) WSJ 보도입니다.",
+   "url": "https://x.com/wallstengine/status/2131734673831452889",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 153416,
+   "likes": 846
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "언유주얼 웨일즈(옵션 흐름·시장 뉴스 플랫폼)",
+   "time_et": "2026-12-11 17:04",
+   "text": "BREAKING: OpenAI is looking to IPO in early 2027, per BI",
+   "ko": "오픈AI가 2027년 초 상장(IPO)을 검토한다고 비즈니스인사이더가 보도했습니다.",
+   "url": "https://x.com/unusual_whales/status/2131510508708831275",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 242247,
+   "likes": 1575
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월스트리트 엔진(시장 뉴스 속보 계정)",
+   "time_et": "2026-12-12 04:19",
+   "text": "ANTHROPIC $ANT JOINS THE NASDAQ 100 AND COREWEAVE $CRWV IS OUT, EFFECTIVE DEC. 21\n\nALSO ADDED: GM, HILTON, KIMBERLY-CLARK, MEDLINE\n\nALSO REMOVED: ALNYLAM, DEXCOM, MICROCHIP, OLD DOMINION",
+   "ko": "앤트로픽이 나스닥100에 편입되고 코어위브는 빠집니다(12월 21일부터).",
+   "url": "https://x.com/wallstengine/status/2131680322945511715",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 72633,
+   "likes": 525
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월스트리트 엔진(시장 뉴스 속보 계정)",
+   "time_et": "2026-12-11 20:56",
+   "text": "U.S. 🇺🇸 SENATE PASSES STOPGAP FUNDING BILL TO AVERT A GOVERNMENT SHUTDOWN\n\nTHE BILL FUNDS THE GOVERNMENT THROUGH MARCH 19 AND HEADS TO TRUMP FOR HIS SIGNATURE: REUTERS",
+   "ko": "미 상원이 3월 19일까지 정부 예산을 잇는 임시 예산안을 통과시켜 트럼프 서명만 남았습니다.",
+   "url": "https://x.com/wallstengine/status/2131568791096094968",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 40113,
+   "likes": 262
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "언유주얼 웨일즈(옵션 흐름·시장 뉴스 플랫폼)",
+   "time_et": "2026-12-12 14:47",
+   "text": "JUST IN: Trump signs 3-month funding stopgap to avoid holiday shutdown",
+   "ko": "트럼프 대통령이 3개월짜리 임시 예산안에 서명해 연휴 셧다운을 피했습니다.",
+   "url": "https://x.com/unusual_whales/status/2131838287518285827",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 283669,
+   "likes": 1777
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-12 09:51",
+   "text": "BREAKING: The US 2Y/5Y Treasury yield curve has inverted for the first time in nearly 730 days.\n\nThe US 2Y Treasury yield now stands at 4.76%, above the 5Y Treasury yield of 4.75%.\n\nThis comes after the 2Y/5Y spread reached +28 basis points earlier this year, marking a sharp reversal in expectations for monetary policy.\n\nHistorically, yield curve inversions have been associated with slowing economic growth and rising expectations of eventual Fed rate cuts, even as near-term interest rates remain elevated.\n\nMeanwhile, the Fed is still guiding 2 interest rate hikes in 2027.\n\nThe bond market is increasingly pricing in a policy reversal down the road.",
+   "ko": "미국 2년물 금리(4.76%)가 5년물(4.75%)보다 높아져 약 730일 만에 2년-5년 금리가 역전됐습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2131763883006181789",
+   "media": [
+    "https://pbs.twimg.com/media/HZWL1hYXgAAZfbr.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 520712,
+   "likes": 4115
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-12 13:14",
+   "text": "BREAKING: China’s trade surplus jumped +$92 billion YoY in the first 11 months of 2026, or +8.6%, to a record $1.16 trillion.\n\nThis puts China's trade surplus on track to surpass the 2025 all-time high of $1.18 trillion.\n\nIn November alone, China's surplus rose +$8 billion YoY, to $118 billion, the highest November total on record.\n\nThis comes as exports surged +30% YoY last month, to $430 billion, their 2nd-highest on record, while imports rose +42% YoY, to $312 billion, also their 2nd-highest on record.\n\nMeanwhile, shipments of semiconductors jumped +112% YoY in value terms in the first 11 months, and +3% YoY in volume terms. \n\nAt the same time, exports of automatic data processing equipment and components soared +63% YoY.\n\nChina's global trade dominance is growing amid the AI boom.",
+   "ko": "중국 1~11월 무역흑자가 1.16조 달러로 사상 최대, 반도체 수출액은 +112%입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2131814842235531333",
+   "media": [
+    "https://pbs.twimg.com/media/HZWROT3WIAE5xOC.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 181953,
+   "likes": 1349
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-12 14:33",
+   "text": "AI is taking over global exports:\n\nWorld semiconductor exports surged +$82 billion in Q3 2026, to a record $600 billion.\n\nThis marks the 6th consecutive quarterly increase, totaling +$334 billion.\n\nSince 2020, global semiconductor exports have more than tripled.\n\nMeanwhile, oil and gas exports fell -$73 billion last quarter, to $384 billion. \n\nFor perspective, these exports peaked at $630 billion in Q1 2012.\n\nDuring the first 3 quarters of 2026, global semiconductor trade hit $1.5 trillion, materially exceeding oil and gas exports at $1.2 trillion.\n\nThe AI boom is reshaping global trade flows.",
+   "ko": "세계 반도체 수출이 3분기 6,000억 달러로 사상 최대, 석유·가스 수출을 넘어섰습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2131834802928263558",
+   "media": [
+    "https://pbs.twimg.com/media/HY3X-kVW4AA5Ptc.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 162758,
+   "likes": 967
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-12 11:14",
+   "text": "BREAKING: The US federal deficit rose +$9 billion YoY in November to $183 billion.\n\nThis comes as government spending surged +$30 billion YoY, to $540 billion.\n\nAt the same time, receipts jumped +$21 billion, to $357 billion, including $20 billion in tariff revenue.\n\nIn the first 2 months of FY2027, the deficit rose +$129 billion YoY, to $587 billion, the 2nd-largest deficit on record at this point in the fiscal year.\n\nThe first 2 months of FY2027 were affected by significant calendar shifts, as November began on a weekend, moving several benefit payments into October.\n\nWithout these shifts, the November deficit would have risen +$45 billion YoY, to $301 billion.\n\nDeficit spending is out of control.",
+   "ko": "미국 11월 재정적자가 1,830억 달러로 1년 전보다 90억 달러 늘었습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2131784643301249390",
+   "media": [
+    "https://pbs.twimg.com/media/HZWRJtGWIAAk3op.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 166210,
+   "likes": 834
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "언유주얼 웨일즈(옵션 흐름·시장 뉴스 플랫폼)",
+   "time_et": "2026-12-12 12:23",
+   "text": "BREAKING: Representative Tim Burchett calls for Federal Reserve to be abolished after rate hike",
+   "ko": "팀 버쳇 하원의원이 금리 인상 뒤 연준을 없애야 한다고 주장했습니다.",
+   "url": "https://x.com/unusual_whales/status/2131802229330018755",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 335966,
+   "likes": 6037
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "언유주얼 웨일즈(옵션 흐름·시장 뉴스 플랫폼)",
+   "time_et": "2026-12-12 12:41",
+   "text": "BREAKING: Trump: \"The election obviously had a very negative impact on the stock market\"",
+   "ko": "트럼프 대통령: \"선거가 주식시장에 분명히 매우 나쁜 영향을 줬다\".",
+   "url": "https://x.com/unusual_whales/status/2131806567322550611",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 259027,
+   "likes": 1836
+  },
+  {
+   "author": "Bespoke Investment Group",
+   "handle": "@bespokeinvest",
+   "role": "비스포크(시장 분석·리서치 회사)",
+   "time_et": "2026-12-12 06:56",
+   "text": "Here’s a look at NVIDIA $NVDA drawdowns in terms of absolute market cap rather than percentage drop.  More than $2.7 trillion this time around: https://t.co/mIho1yYQLC",
+   "ko": "엔비디아 하락을 시가총액 금액으로 보면 이번에 2.7조 달러 넘게 줄었습니다.",
+   "url": "https://x.com/bespokeinvest/status/2131719856844087392",
+   "media": [
+    "https://pbs.twimg.com/media/HZVj6YZW4AAJweq.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 14762,
+   "likes": 84
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "바차트(시장 데이터·차트 회사)",
+   "time_et": "2026-12-12 19:34",
+   "text": "Nvidia $NVDA has now declined in 9 of the last 10 weeks 📉 📉 https://t.co/Qo4fmJnI5n",
+   "ko": "엔비디아가 최근 10주 중 9주 하락했습니다.",
+   "url": "https://x.com/Barchart/status/2131910695218287073",
+   "media": [
+    "https://pbs.twimg.com/media/HZYReudW0AARnEy.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 56531,
+   "likes": 1073
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "언유주얼 웨일즈(옵션 흐름·시장 뉴스 플랫폼)",
+   "time_et": "2026-12-12 13:01",
+   "text": "Not everyone at Nvidia is cheering Jensen Huang's return, per Wired.\n\nWhile staff gave him an ovation, some quietly stewed.\n\n\"If Jensen comes back, I'm not doing any HR trainings ever again,\" one employee wrote on an internal platform.",
+   "ko": "와이어드 보도: 젠슨 황 복귀에 엔비디아 내부 일부 직원은 불만을 보였습니다.",
+   "url": "https://x.com/unusual_whales/status/2131811571303383544",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 410568,
+   "likes": 5295
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "바차트(시장 데이터·차트 회사)",
+   "time_et": "2026-12-12 16:52",
+   "text": "Crude Oil plunges to its lowest price since August 📉 📉 https://t.co/JSJCgPSc9B",
+   "ko": "국제유가가 8월 이후 가장 낮은 가격으로 떨어졌습니다.",
+   "url": "https://x.com/Barchart/status/2131869811688808454",
+   "media": [
+    "https://pbs.twimg.com/media/HZXsS-TWcAAxwLq.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 91131,
+   "likes": 1608
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "바차트(시장 데이터·차트 회사)",
+   "time_et": "2026-12-13 14:04",
+   "text": "Crude Oil has now entered a bear market after falling more than 20% from its October high 📉 🐻 https://t.co/1CLEID1lic",
+   "ko": "국제유가가 10월 고점 대비 20% 넘게 떨어져 약세장에 들어갔습니다.",
+   "url": "https://x.com/Barchart/status/2132189831648129380",
+   "media": [
+    "https://pbs.twimg.com/media/HZcPWllWcAAk9cF.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 33623,
+   "likes": 595
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "바차트(시장 데이터·차트 회사)",
+   "time_et": "2026-12-12 22:58",
+   "text": "Bank Stocks have now entered a bear market after plunging more than 20% from their all-time high 📉 🐻 👻 https://t.co/DIWahdqm2Z",
+   "ko": "은행주가 사상 최고치 대비 20% 넘게 떨어져 약세장에 들어갔습니다.",
+   "url": "https://x.com/Barchart/status/2131962028336050453",
+   "media": [
+    "https://pbs.twimg.com/media/HZZAKoXW4AATB9B.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 53159,
+   "likes": 858
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-13 15:13",
+   "text": "US bank stocks are under severe pressure:\n\nThe US bank ETF, $KBE, has dropped for 10 consecutive daily trading sessions, its longest losing streak since its inception in 2005.\n\nOver this period, $KBE has declined -10.5%, to its lowest since March 2026.\n\nBy comparison, the fund previously recorded several 8-session losing streaks, in 2006, 2010, 2015, and 2018.\n\n$KBE is now down -19% from its August peak, its biggest drawdown since April 2025.\n\nMeanwhile, the KBW Bank Index is down -22% from its August peak, to its lowest since March 2026.\n\nThe US banking sector is experiencing a historic selloff.",
+   "ko": "미국 은행 ETF(KBE)가 10거래일 연속 하락, 2005년 출시 이후 최장 연속 하락입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132207177377210395",
+   "media": [
+    "https://pbs.twimg.com/media/HZbu83yWUAANGyn.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 53316,
+   "likes": 179
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "바차트(시장 데이터·차트 회사)",
+   "time_et": "2026-12-12 23:33",
+   "text": "The odds of a January rate hike have now jumped above 80% 🚨 🚨 https://t.co/kr2oQEro5x",
+   "ko": "1월 금리 인상 확률이 80% 위로 뛰었습니다.",
+   "url": "https://x.com/Barchart/status/2131970816107565160",
+   "media": [
+    "https://pbs.twimg.com/media/HZZF4UbXAAAEmnQ.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 47918,
+   "likes": 678
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "바차트(시장 데이터·차트 회사)",
+   "time_et": "2026-12-13 00:00",
+   "text": "Stock Market is now facing the most amount of fear since before Thanksgiving 👀 👻 😱 https://t.co/7DZR4eR1aD",
+   "ko": "주식시장 공포 지수가 추수감사절 이전 이후 가장 높은 수준입니다.",
+   "url": "https://x.com/Barchart/status/2131977485659074992",
+   "media": [
+    "https://pbs.twimg.com/media/HZZOOcDWIAAwK9P.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 42629,
+   "likes": 743
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-13 12:10",
+   "text": "Global equity markets are becoming increasingly oversold:\n\nJust ~15% of the MSCI All Country World Index (ACWI) markets are now trading above their 200-day moving average, near the lowest percentage since the 2022 bear market low.\n\nThis proportion has declined -80 percentage points since early-October, marking its sharpest decline since the 2020 pandemic.\n\nTo put this into perspective, this metric bottomed near 0% in late 2018, April 2020 and June 2022.\n\nMeanwhile, the MSCI ACWI Index is down -10% from its August peak, near its lowest since April 2026.\n\nThe index is also on track for its 4th consecutive monthly decline, its longest losing streak since 2011.\n\nGlobal market breadth is near its historic lows.",
+   "ko": "세계 주식시장 중 200일 이동평균선 위에 있는 곳이 약 15%뿐으로 2022년 약세장 바닥 수준에 가깝습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132161123977740718",
+   "media": [
+    "https://pbs.twimg.com/media/HZbufn2W4AAGCpD.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 123731,
+   "likes": 720
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-13 13:47",
+   "text": "BREAKING: The S&P 500 Information Technology-to-S&P 500 ratio is down to 0.82 points, its lowest since March 2025.\n\nThis figure has declined -0.13 points since September, putting it on track for its largest 3-month decline since December 2000.\n\nOver this period, the S&P 500 Information Technology Sector is down -20%, while the S&P 500 is down -8%.\n\nThis follows 4 years of almost unstoppable tech outperformance, during which the sector rallied +249% from September 2022 to September 2026.\n\nOver the same time period, the S&P 500 rose +113%, less than half the sector's gain.\n\nTechnology stocks are facing one of their most volatile periods in decades.",
+   "ko": "S&P500 대비 기술주 비율이 0.82로 2025년 3월 이후 최저, 9월 이후 기술 업종 -20%입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132185534789193779",
+   "media": [
+    "https://pbs.twimg.com/media/HZb_lxYWkAEPlIQ.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 101694,
+   "likes": 581
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-13 12:54",
+   "text": "Keep watching emotion and sentiment.\n\nTomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&P 500 market cap.\n\nWe believe this will be a key determinant of sentiment around the AI trade heading into year-end.\n\nOracle has become a barometer for investor confidence in AI infrastructure spending and the ability to generate returns on that investment.\n\nFurthermore, over the last 6 weeks, sentiment has seen massive swings, often without a proportionate change in the underlying fundamentals.\n\nCrypto arguably experienced some of its most \"fearful\" conditions in history last week, with its Fear and Greed Index falling to a record low of 2.\n\nHow you react to these periods of volatility and shifts in sentiment is what differentiates great investors from everyone else.\n\nVolatility is a great investor's best friend and a bad investor's biggest enemy.\n\nIn our latest Article, we break down the common themes we have identified among the top 1% of investors over the last 10+ years and what it means for today's markets.\n\nRead it below.",
+   "ko": "오라클이 내일(월요일) 실적을 발표하며 옵션 시장이 예상하는 주가 변동 폭은 ±15%입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132172441791128013",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 125018,
+   "likes": 578
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "코베시 레터(글로벌 자본시장 분석 뉴스레터)",
+   "time_et": "2026-12-13 08:42",
+   "text": "Key Events This Week:\n\n1. OPEC Monthly Report - Monday\n\n2. November PPI Inflation data - Tuesday\n\n3. November Retail Sales data - Wednesday\n\n4. December Philly Fed Manufacturing Index - Thursday\n\n5. Commerce Secretary Lutnick Testifies Before Senate Banking Committee - Thirsday",
+   "ko": "이번 주 일정: OPEC 월간보고서(월), 11월 PPI(화), 11월 소매판매(수), 필라델피아 연은 지수·러트닉 상원 증언(목).",
+   "url": "https://x.com/KobeissiLetter/status/2132108971825664109",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 194394,
+   "likes": 1395
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "제로헤지(금융 뉴스·논평 사이트)",
+   "time_et": "2026-12-13 12:57",
+   "text": "December looks set to be the first month ever in which the Big 4 central banks - Fed, BoJ, BoE and ECB (Bundesbank before 1999) - all raise rates, going back to 1972 (Nick Savone).",
+   "ko": "12월에 연준·일본은행·영란은행·ECB 4대 중앙은행이 모두 금리를 올리는 첫 달이 될 전망입니다.",
+   "url": "https://x.com/zerohedge/status/2132173057317835209",
+   "media": [
+    "https://pbs.twimg.com/media/HZb_-stWQAENMRj.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 56450,
+   "likes": 201
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "제로헤지(금융 뉴스·논평 사이트)",
+   "time_et": "2026-12-13 12:30",
+   "text": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation\n\nideally without triggering a recession to do it",
+   "ko": "카시카리 미니애폴리스 연은 총재: 가능하면 경기침체 없이 물가를 낮추겠다.",
+   "url": "https://x.com/zerohedge/status/2132166399304859796",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 81043,
+   "likes": 463
+  },
+  {
+   "author": "Mohamed A. El-Erian",
+   "handle": "@elerianm",
+   "role": "모하메드 엘에리언(알리안츠 수석 경제고문, 케임브리지 퀸스칼리지 학장)",
+   "time_et": "2026-12-11 15:36",
+   "text": "Still seemingly flying too much under the radar screen: the sharp flattening of the US yield curve.\n2s-10s is now just 13 bps.\n(Bloomberg chart below.)\n#economy #markets #bonds https://t.co/fEToHvBiqR",
+   "ko": "미국 2년-10년 금리 차이가 13bp까지 좁아졌는데 시장이 잘 주목하지 않는다는 지적입니다.",
+   "url": "https://x.com/elerianm/status/2131488405003358672",
+   "media": [
+    "https://pbs.twimg.com/media/HZSRaJZXcAAvWwu.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 84207,
+   "likes": 601
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "바차트(시장 데이터·차트 회사)",
+   "time_et": "2026-12-13 00:17",
+   "text": "BREAKING 🚨: China\n\nChinese stocks are underperforming the S&P 500 by the largest margin in history 📉 👀 https://t.co/EnJdo3cozE",
+   "ko": "중국 증시가 S&P500보다 역사상 가장 큰 폭으로 뒤처지고 있습니다.",
+   "url": "https://x.com/Barchart/status/2131981941612138564",
+   "media": [
+    "https://pbs.twimg.com/media/HZZSRziWQAAlKv0.png"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 120764,
+   "likes": 1192
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월스트리트 엔진(시장 뉴스 속보 계정)",
+   "time_et": "2026-12-13 05:59",
+   "text": "4 IN 10 AMERICANS WHO TRY $META’S MUSE AI APP ARE STILL USING IT A WEEK LATER, ABOUT 3X THE RATE OF RIVAL APPS: CITI",
+   "ko": "씨티: 메타 '뮤즈' AI 앱을 써 본 미국인 10명 중 4명이 1주 뒤에도 계속 쓰고, 경쟁 앱의 약 3배입니다.",
+   "url": "https://x.com/wallstengine/status/2132067838164947412",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 100872,
+   "likes": 993
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "언유주얼 웨일즈(옵션 흐름·시장 뉴스 플랫폼)",
+   "time_et": "2026-12-13 14:01",
+   "text": "\"Nvidia's vendor financing created a closed loop of artificial demand that was central in blowing up the AI bubble. It will be equally so in bursting it,\" per Bloomberg Opinion.\n\nNvidia had $99 billion in equity stakes across the AI ecosystem as of July, plus $25 billion more committed and $36 billion pledged to buy cloud capacity from partners.\n\nIt's put $30 billion into OpenAI and guaranteed up to $105 billion of leases for an OpenAI data center campus.",
+   "ko": "블룸버그 오피니언: 엔비디아의 투자·보증(벤더 파이낸싱)이 AI 수요를 부풀렸다는 비판입니다.",
+   "url": "https://x.com/unusual_whales/status/2132189058247860284",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 136554,
+   "likes": 625
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "제로헤지(금융 뉴스·논평 사이트)",
+   "time_et": "2026-12-13 11:10",
+   "text": "Most Data Centers Planned In Texas \"Have No End-Use Customer Under Contract\" https://t.co/lIsCSYc1A9",
+   "ko": "텍사스에 계획된 데이터센터 대부분이 '최종 고객 계약이 없다'는 기사입니다.",
+   "url": "https://x.com/zerohedge/status/2132146137687605511",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 78637,
+   "likes": 405
+  },
+  {
+   "author": "Charlie Bilello",
+   "handle": "@charliebilello",
+   "role": "찰리 빌렐로(크리에이티브 플래닝 수석 시장전략가)",
+   "time_et": "2026-12-13 10:18",
+   "text": "In the first 2 months of the 2027 Fiscal Year the US Federal Government took in $726 billion and spent $1.31 trillion. Don’t try this at home. https://t.co/S5sos7FrcA",
+   "ko": "2027 회계연도 첫 두 달 미국 정부 수입 7,260억 달러, 지출 1.31조 달러였습니다.",
+   "url": "https://x.com/charliebilello/status/2132133039560110417",
+   "media": [
+    "https://pbs.twimg.com/media/HZbbFp0XYAAP2af.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 28444,
+   "likes": 256
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월스트리트 엔진(시장 뉴스 속보 계정)",
+   "time_et": "2026-12-12 10:22",
+   "text": "Quick weekend market check on @liquidtrading\n\nS&P 500 and Nasdaq 100 perps are both trading slightly higher. https://t.co/W8w7nOZjpZ",
+   "ko": "주말 무기한 선물(perps) 기준 S&P500·나스닥100이 소폭 오르고 있습니다.",
+   "url": "https://x.com/wallstengine/status/2131771582888681727",
+   "media": [
+    "https://pbs.twimg.com/media/HZWS8yeacAAf1k0.jpg"
+   ],
+   "media_note": "첨부 이미지 1개(내용은 열어 보지 않음)",
+   "views": 27701,
+   "likes": 76
+  }
+ ],
+ "pick": {
+  "index": 14,
+  "reason": [
+   "미국 2년물 금리가 5년물보다 높아져 약 730일 만에 2년-5년 구간이 역전됐다는 글로, 1월 금리 인상 확률 80%·은행주 약세장·엘에리언의 2년-10년 13bp 축소 글과 한 흐름으로 이어지는 이번 주말 핵심 장면입니다.",
+   "조회 52만+, 좋아요 4천+의 시장 분석 계정 글이고 차트 1장이 붙어 있어 영상 장면으로 쓰기 좋습니다."
+  ]
+ }
+}
