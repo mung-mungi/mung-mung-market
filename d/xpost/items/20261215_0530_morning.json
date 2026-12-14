@@ -1,0 +1,496 @@
+{
+ "req": "12/15(화) 05:30 KST 1차 수집 — 12/14(월) 뉴욕장(미 동부 15:40 기준, 장 마감 전): S&P500 하락 전환·오라클 실적 대기, 엔비디아(L&T 지분·중국 수출허가 압박·젠슨 황 G20 만찬), 앤트로픽(증권사 분석 개시·락업 해제), 구글·오픈AI 에이전트, 달러 2025년 3월 이후 최고, 은행주 약세장, 주택 경기, 연준·리사 쿡 — 영향력 있는 계정만, 루머·익명·밈 제외",
+ "at": "2026-12-15T05:42:04+09:00",
+ "by": "그록봇",
+ "posts": [
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 12:15",
+   "text": "BREAKING: The S&P 500 erases gains and turns negative on the day as investors await Oracle's, $ORCL, earnings. https://t.co/VMcpq06ojh",
+   "ko": "S&P500이 상승분을 모두 반납하고 하락 전환했으며, 시장은 오라클 실적을 기다리고 있습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132524953811722734",
+   "media": [
+    "https://pbs.twimg.com/media/HZhACppWYAAwWxG.png"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 194231,
+   "likes": 2146
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-13 18:20",
+   "text": "BREAKING: US stock market futures open higher as investors prepare for economic data and US Commerce Secretary Lutnick's Senate testimony on Nvidia, $NVDA:\n\n1. S&P 500: +0.5%\n2. Nasdaq 100: +0.4%\n3. Dow Jones: +0.5%\n4. Volatility Index: -4.5%\n\nMarkets also await Oracle's, $ORCL, earnings on Monday.",
+   "ko": "(일요일 저녁) 미국 주가지수 선물이 0.4~0.5% 상승 출발했고, 러트닉 상무장관의 엔비디아 관련 상원 증언과 월요일 오라클 실적이 대기 중이었습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132254401230180430",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 377533,
+   "likes": 2459
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 09:42",
+   "text": "*NVIDIA BUYS 14% STAKE IN LARSEN AND TOUBRO'S LTN COMPUTE",
+   "ko": "엔비디아가 라센앤드투브로(L&T)의 LTN 컴퓨트 지분 14%를 인수한다는 속보입니다.",
+   "url": "https://x.com/zerohedge/status/2132486397156037031",
+   "media": [],
+   "media_note": "첨부 없음(속보 헤드라인)",
+   "views": 275080,
+   "likes": 2519
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 15:11",
+   "text": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang is expected to attend a dinner with President Trump and Chinese President Xi Jinping tonight at Mar-a-Lago, per Bloomberg.\n\nSeveral other G20 leaders and corporate executives are also expected to attend.",
+   "ko": "블룸버그에 따르면 젠슨 황 엔비디아 CEO가 오늘 밤 마러라고에서 트럼프 대통령·시진핑 주석과의 만찬에 참석할 예정입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132569159540077025",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 89747,
+   "likes": 1176
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 08:21",
+   "text": "Nasdaq Futures Flip Red As Washington Comes For Nvidia's China Licenses; Dollar Hits 2026 High Ahead Of Oracle https://t.co/qbnDi3MeF0",
+   "ko": "워싱턴이 엔비디아의 중국 수출 허가를 문제 삼으면서 나스닥 선물이 하락 전환했고, 달러는 올해 최고치를 기록했다는 기사입니다.",
+   "url": "https://x.com/zerohedge/status/2132465992575942924",
+   "media": [],
+   "media_note": "첨부 없음(기사 링크)",
+   "views": 64494,
+   "likes": 171
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 10:15",
+   "text": "Lutnick Clamps Down On Code-Breaking Quantum Tech As Senators Demand He Hit Nvidia https://t.co/fUgP7J3zgo",
+   "ko": "러트닉 장관이 암호 해독용 양자 기술 수출을 조이는 가운데 상원의원들은 엔비디아 제재를 요구했다는 기사입니다.",
+   "url": "https://x.com/zerohedge/status/2132494689446048100",
+   "media": [],
+   "media_note": "첨부 없음(기사 링크)",
+   "views": 62928,
+   "likes": 81
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 04:22",
+   "text": "UBS initiates $ANT at Buy, PT $160.\n\nAnthropic revenue estimates:\n2027: $140B (~167% YoY)\n2028: $280B (+100% YoY)\n\nUBS sees substantial enterprise demand for both frontier and lower-cost AI models heading into 2027. It believes the AI coding market is far from saturated, while new markets such as cyber defense could emerge quickly.\n\nOn competition from cheaper AI models:\n\n“LLMs are not commoditizing and open model traction outside the Bay Area is less than most think.”\n\nUBS also sees Anthropic's ability to directly manage its compute resources and drive efficiency gains as an “under-appreciated edge,” though it flags exposure to neocloud providers as an offsetting risk.",
+   "ko": "UBS가 앤트로픽(ANT)을 '매수', 목표가 160달러로 분석을 시작했고 매출을 2027년 1,400억 달러, 2028년 2,800억 달러로 예상했습니다.",
+   "url": "https://x.com/wallstengine/status/2132405785020006681",
+   "media": [
+    "https://pbs.twimg.com/media/HZfTnzybkAAvYaP.png",
+    "https://pbs.twimg.com/media/HZfTu2UbQAAqqke.jpg"
+   ],
+   "media_note": "첨부 이미지 2장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 31337,
+   "likes": 206
+  },
+  {
+   "author": "Bloomberg",
+   "handle": "@business",
+   "role": "블룸버그 공식 계정",
+   "time_et": "2026-12-14 01:10",
+   "text": "Anthropic shares fell in overnight trading ahead of the expiry of post-IPO lockup restrictions that could unleash fresh selling pressure https://t.co/LhacCtt8BO",
+   "ko": "앤트로픽 주가가 상장 후 보호예수(락업) 해제를 앞두고 시간외 거래에서 하락했다는 블룸버그 기사입니다.",
+   "url": "https://x.com/business/status/2132357426909217231",
+   "media": [],
+   "media_note": "첨부 없음(기사 링크)",
+   "views": 38601,
+   "likes": 109
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 09:28",
+   "text": "ANT revenue groupthink: all 2028 revenue forecasts are within 4% of $276BN (Leopold may be just a bit off) https://t.co/LQVRFvPAbB https://t.co/MytvIF4Per",
+   "ko": "증권사들의 앤트로픽 2028년 매출 전망이 모두 2,760억 달러의 ±4% 안에 몰려 있다는 비교 표입니다.",
+   "url": "https://x.com/zerohedge/status/2132482796752867827",
+   "media": [
+    "https://pbs.twimg.com/media/HZgZxsmWUAAq9D9.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 81665,
+   "likes": 123
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 07:30",
+   "text": "TERAWULF $WULF PLANS A $5.25 BILLION BOND SALE TO HELP BUILD A KENTUCKY DATA CENTER CAMPUS LEASED TO ANTHROPIC FOR 20 YEARS\n\nTHE DEBT IS MORE THAN TERAWULF'S ROUGHLY $4.6 BILLION MARKET VALUE. \n\nGOOGLE AGREED IN NOVEMBER TO BACKSTOP THE PROJECT'S FINANCING https://t.co/cK9kO88f4W",
+   "ko": "테라울프가 앤트로픽에 20년간 임대할 켄터키 데이터센터를 위해 52.5억 달러 채권 발행을 계획하며, 이는 회사 시가총액(약 46억 달러)보다 큽니다.",
+   "url": "https://x.com/wallstengine/status/2132453198632042584",
+   "media": [
+    "https://pbs.twimg.com/media/HZf-3ldaEAA4MC9.png",
+    "https://pbs.twimg.com/media/HZf-3ltaYAAB8zv.png"
+   ],
+   "media_note": "첨부 이미지 2장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 38882,
+   "likes": 196
+  },
+  {
+   "author": "CNBC",
+   "handle": "@CNBC",
+   "role": "미국 경제방송 CNBC 공식 계정",
+   "time_et": "2026-12-14 12:13",
+   "text": "Oracle set to report earnings after the bell. Investors are nervous about capital costs https://t.co/WpY3kg5i8p",
+   "ko": "오라클이 장 마감 후 실적을 발표하며, 투자자들은 설비투자 비용을 걱정하고 있다는 CNBC 기사입니다.",
+   "url": "https://x.com/CNBC/status/2132524413622812985",
+   "media": [],
+   "media_note": "첨부 없음(기사 링크)",
+   "views": 18113,
+   "likes": 33
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 11:04",
+   "text": "*MICROSOFT: CONFIRMED AZURE NETWORKING ROUTING ISSUE IN W EUROPE\n*MICROSOFT: INVESTIGATING ROOT CAUSE, POTENTIAL MITIGATION",
+   "ko": "마이크로소프트가 서유럽 애저(Azure) 네트워크 경로 문제를 확인하고 원인을 조사 중이라는 속보입니다.",
+   "url": "https://x.com/zerohedge/status/2132506989804577125",
+   "media": [],
+   "media_note": "첨부 없음(속보 헤드라인)",
+   "views": 79997,
+   "likes": 350
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 12:58",
+   "text": "$GOOGL LAUNCHES A FREE PERSONAL AI AGENT INSIDE GEMINI.\n\nThe new Gemini agent can handle multiple tasks simultaneously, work in the background and proactively reach out to users without being prompted.\n\nIt can call local businesses to compare quotes or book appointments, track product prices, make purchases through Google Pay, draft emails and manage your calendar.\n\nGemini will also provide personalized morning briefings and notify users about things that need their attention, such as unpaid invoices, delayed flights, urgent emails or conflicting meetings.\n\nThe agent integrates directly with Gmail, Calendar, Drive, Photos and Google Password Manager. Users can track its progress in real time, take over at any point and approve actions before it sends messages or completes purchases.\n\nGoogle is also introducing Gemini 4 Live, allowing users to assign tasks through voice, camera or screen sharing. Gemini continues working even after users end the call or lock their phones.\n\nThe new personal agent is rolling out for free starting today in the U.S., Canada, Australia and South Korea across Android, iOS, web, Mac and Windows, with more countries coming in early 2027.\n\nThe upgraded Gemini Live is also rolling out across 70+ languages and dialects. https://t.co/G3HyHaMtsi",
+   "ko": "구글이 제미나이 안에 무료 개인 AI 에이전트를 출시했으며, 한국 포함 4개국에서 오늘부터 제공됩니다.",
+   "url": "https://x.com/wallstengine/status/2132535637144469953",
+   "media": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132521918427521024/img/epMdiKZ3IeVGCrBT.jpg"
+   ],
+   "media_note": "영상 썸네일 1장(36초 영상, 영상 내용은 보지 않음)",
+   "views": 51265,
+   "likes": 569
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 14:04",
+   "text": "OpenAI has launched “Skydive,” allowing ChatGPT to control your Mac up to 17x faster than before, powered by its new GPT-6.1 Terra model.\n\nOn a desktop-task benchmark, it completed tasks in about 2 minutes vs. 11 minutes previously.\n\nIt's rolling out to ChatGPT Pro users on macOS https://t.co/4hzO1TPYhx",
+   "ko": "오픈AI가 GPT-6.1 테라 모델 기반 '스카이다이브'를 내놓아 챗GPT가 맥을 이전보다 최대 17배 빠르게 조작합니다.",
+   "url": "https://x.com/wallstengine/status/2132552331627794641",
+   "media": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132552142603026432/img/fIYn8WmpRK98Ykab.jpg"
+   ],
+   "media_note": "영상 썸네일 1장(44초 영상, 영상 내용은 보지 않음)",
+   "views": 37369,
+   "likes": 246
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-14 13:27",
+   "text": "JUST IN 🚨: U.S. Dollar Index $DXY jumps to highest level since March 2025 📈 📈 https://t.co/R1iz1LZziy",
+   "ko": "미국 달러 인덱스(DXY)가 2025년 3월 이후 최고 수준으로 뛰었습니다.",
+   "url": "https://x.com/Barchart/status/2132542997862490520",
+   "media": [
+    "https://pbs.twimg.com/media/HZhQjheXUAAOugY.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 27371,
+   "likes": 438
+  },
+  {
+   "author": "Mohamed A. El-Erian",
+   "handle": "@elerianm",
+   "role": "알리안츠 수석 경제고문",
+   "time_et": "2026-12-14 08:43",
+   "text": "The US dollar continues to strengthen, as illustrated by this Bloomberg chart of the DXY.\nThis is a far greater focus outside the US than inside, and for good reason:\nAs Treasury Secretary John Connally famously told European finance ministers in 1971, \"The dollar is our currency, but it's your problem.\n#economy #markets #dollar #currency #fx",
+   "ko": "달러 강세가 계속되고 있으며 이는 미국 밖에서 더 큰 문제라는 엘에리언의 글과 블룸버그 DXY 차트입니다.",
+   "url": "https://x.com/elerianm/status/2132471470936694984",
+   "media": [
+    "https://pbs.twimg.com/media/HZgO6KXXwAApK1P.png"
+   ],
+   "media_note": "블룸버그 DXY 차트 1장(본문에 명시)",
+   "views": 42987,
+   "likes": 459
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 08:30",
+   "text": "*CANADA NOV. CONSUMER PRICES FALL 0.6% M/M; EST. -0.4%\n\n*CANADA NOV. CONSUMER PRICES RISE 2.4% Y/Y, EST. +2.6%",
+   "ko": "캐나다 11월 소비자물가가 전월 대비 -0.6%(예상 -0.4%), 전년 대비 +2.4%(예상 +2.6%)로 예상보다 낮았습니다.",
+   "url": "https://x.com/zerohedge/status/2132468284876595435",
+   "media": [],
+   "media_note": "첨부 없음(속보 헤드라인)",
+   "views": 132011,
+   "likes": 335
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-14 14:10",
+   "text": "Goldman Sachs cuts 2027 U.S. GDP Growth Forecast to 2% 🚨 https://t.co/jnmaS3S4q6",
+   "ko": "골드만삭스가 2027년 미국 성장률 전망을 2%로 낮췄습니다.",
+   "url": "https://x.com/Barchart/status/2132553837382639835",
+   "media": [
+    "https://pbs.twimg.com/media/HZhaacrW0AAH65w.png"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 22671,
+   "likes": 162
+  },
+  {
+   "author": "Charlie Bilello",
+   "handle": "@charliebilello",
+   "role": "크리에이티브 플래닝 수석 시장전략가",
+   "time_et": "2026-12-14 09:25",
+   "text": "At the start of 2026, the market was expecting the Fed to cut rates by 50 bps.\n\nInstead, the Fed raised rates by 50 bps.\n\nAnother reminder that the future path of interest rates is far less predictable than we'd like to believe.\n\nVideo: https://t.co/WoRLgXqAj3",
+   "ko": "연초 시장은 연준이 금리를 0.5%p 내릴 것으로 봤지만 실제로는 0.5%p 올렸다는 비교 차트입니다.",
+   "url": "https://x.com/charliebilello/status/2132482110912880658",
+   "media": [
+    "https://pbs.twimg.com/media/HZgYVzxXgAAoQxM.png"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 34748,
+   "likes": 356
+  },
+  {
+   "author": "Charlie Bilello",
+   "handle": "@charliebilello",
+   "role": "크리에이티브 플래닝 수석 시장전략가",
+   "time_et": "2026-12-14 09:45",
+   "text": "The most important indicator for the health of the real economy is how wage growth compares to inflation.\n\nFor the first time since 2023, we're seeing prices in the US rise faster than wages, a decline in prosperity for the American worker.\n\nVideo: https://t.co/97Nh3OaJA4",
+   "ko": "2023년 이후 처음으로 미국 물가가 임금보다 빠르게 오르고 있다는 차트입니다.",
+   "url": "https://x.com/charliebilello/status/2132487022300569874",
+   "media": [
+    "https://pbs.twimg.com/media/HZgZ4QbXsAA48nZ.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 25446,
+   "likes": 203
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장 데이터·뉴스 계정(언유주얼 웨일즈)",
+   "time_et": "2026-12-14 13:37",
+   "text": "BREAKING: \"A housing recession is taking hold,\" per Bloomberg.",
+   "ko": "블룸버그에 따르면 '주택 경기 침체가 자리 잡고 있다'는 속보입니다.",
+   "url": "https://x.com/unusual_whales/status/2132545405879546143",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 343956,
+   "likes": 3229
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 15:10",
+   "text": "BREAKING: The number of active home sellers in the US rose +1.3% MoM in November, or +20,545, to 1,548,366, the highest since February 2020.\n\nAt the same time, the number of active homebuyers fell -0.5%, or -4,129, to 897,035, the lowest on record.\n\nThis raises the gap between active sellers and homebuyers to a record 651,331.\n\nAs a result, there were +72.6% more home sellers than buyers in November, the largest difference on record.\n\nThis also marks the 7th consecutive monthly increase in the gap between sellers and buyers.\n\nTo put this into perspective, the November 2021 low was -36.2%, when buyers outnumbered sellers by 649,394.\n\nThe US housing market is experiencing a historic structural shift.",
+   "ko": "11월 미국 주택 매도자가 매수자보다 72.6% 많아 사상 최대 격차를 기록했습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132569001645543721",
+   "media": [
+    "https://pbs.twimg.com/media/HZhoNEqWEAAfZOL.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 35524,
+   "likes": 356
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 13:23",
+   "text": "U.S. 🇺🇸 BANK STOCKS ARE IN A BEAR MARKET \n\nTHE KBW BANK INDEX IS DOWN 23% FROM ITS AUGUST RECORD, & THE KBW REGIONAL BANK INDEX IS DOWN 21.5% FROM ITS JULY PEAK https://t.co/LBD4F6gMYF",
+   "ko": "미국 은행주가 약세장에 들어섰습니다(KBW 은행지수 8월 고점 대비 -23%, 지역은행지수 7월 고점 대비 -21.5%).",
+   "url": "https://x.com/wallstengine/status/2132542081457607147",
+   "media": [
+    "https://pbs.twimg.com/media/HZhPtslaAAAfO7Q.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 21038,
+   "likes": 150
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-14 14:45",
+   "text": "JP Morgan is nearing bear market after plunging 19% from its August high 📉 🐻 https://t.co/dWRr6BlIoY",
+   "ko": "JP모건 주가가 8월 고점 대비 19% 떨어져 약세장 진입을 앞두고 있습니다.",
+   "url": "https://x.com/Barchart/status/2132562742590480547",
+   "media": [
+    "https://pbs.twimg.com/media/HZhig1aXMAAVua7.png"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 20212,
+   "likes": 256
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 08:04",
+   "text": "BREAKING: Principal Financial Group's, $PFG, outage has entered its 12th day, with millions of Americans reportedly still unable to access their retirement accounts.\n\nAs a result, multiple major US companies, including American Express, McCormick, and Stanley Black & Decker, have disclosed blackout periods restricting access to employee retirement plans.\n\nThe outage began after the company reported  \"suspicious activity\" in its systems on December 2nd.\n\nPrincipal oversees ~$625 billion in retirement assets across 42,000 employer-sponsored plans covering 11.3 million participants.\n\nThere is still no confirmed date for full restoration of services.",
+   "ko": "프린시펄 파이낸셜의 전산 장애가 12일째 이어져 수백만 명이 퇴직계좌에 접속하지 못하고 있습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132461842706399518",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 886569,
+   "likes": 6139
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 11:23",
+   "text": "*TRUMP: US TO SEND OIL TO CHINA FOR REFINING",
+   "ko": "트럼프 대통령이 미국 원유를 중국으로 보내 정제하겠다고 말했다는 속보입니다.",
+   "url": "https://x.com/zerohedge/status/2132511931164692907",
+   "media": [],
+   "media_note": "첨부 없음(속보 헤드라인)",
+   "views": 101164,
+   "likes": 751
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 10:30",
+   "text": "\"Quality\" stocks have become extremely popular.\n\nThe equal-weighted price of Costco, $COST, Walmart, $WMT, Eli Lilly, $LLY, Berkshire Hathaway, $BRK.B, Apple, $AAPL, Procter & Gamble, $PG, Biogen, $BIIB, Visa, $V, and Mastercard, $MA relative to the S&P 500 is up to ~1.55, its highest in at least 8 years.\n\nThis figure has risen +30% since the first week of October.\n\nOver this period, $COST, $WMT, $LLY, and $BRK.B are up +15%, +16%, +19%, and +11% respectively, \n\nAt the same time, $PG, $BIIB, $V, $MA and $AAPL are up +17%, +35%, +16%, +17%, and +2%.\n\nOn the other hand, the S&P 500 is down -10% over the same period. \n\nThe market has experienced a major shift in sentiment.",
+   "ko": "코스트코·월마트·일라이릴리 등 '우량주' 묶음의 S&P500 대비 가격이 최소 8년 만에 최고이며, 같은 기간 S&P500은 -10%입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132498374179869180",
+   "media": [
+    "https://pbs.twimg.com/media/HZgbqhrXUAAIeTY.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 184304,
+   "likes": 752
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 13:42",
+   "text": "Global equities are set for a historic losing streak:\n\nThe MSCI All Country World Index (ACWI) is on track for its 4th consecutive monthly decline, its longest losing streak since 2011.\n\nThis would also mark its 3rd-longest losing streak over the last 22 years.\n\nOver this period, the index has declined -9%, to near its lowest level since April 2026.\n\nBy comparison, the longest streak was recorded during the 2008 Financial Crisis, lasting 6 months.\n\nMeanwhile, the MSCI World ex-USA Index is also on track for its 4th consecutive monthly decline, its longest losing streak since 2011.\n\nSelling pressure is spreading across global equity markets.",
+   "ko": "전 세계 주가지수(MSCI ACWI)가 4개월 연속 하락을 앞두고 있어 2011년 이후 최장 하락 기록이 될 전망입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132546871725899859",
+   "media": [
+    "https://pbs.twimg.com/media/HZgb6iYXAAAiwqh.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 99803,
+   "likes": 478
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 11:52",
+   "text": "BREAKING: US household holdings of equities fell -$1.0 trillion in Q3 2026, to $74.9 trillion, marking the 2nd quarterly decline this year.\n\nThis comes despite gains of +2.0% in the S&P 500 and Nasdaq 100 over the same period.\n\nThis also follows a +$12.1 trillion surge in Q2 2026, the largest quarterly increase on record.\n\nUS households' equity holdings are now +$38.4 trillion, or +105%, above the 2022 bear-market low.\n\nAs a % of total financial assets, equity holdings declined -0.3 percentage points in Q3 2026, to 48.6%, but still at the 2nd-highest level on record.\n\nThis figure stands +9.8 percentage points above the peak recorded during the Dot-Com Bubble in Q1 2000.\n\nSome US households shifted equity exposure prior to the recent downturn.",
+   "ko": "미국 가계의 주식 보유액이 3분기에 1조 달러 줄어 74.9조 달러가 됐습니다(올해 두 번째 분기 감소).",
+   "url": "https://x.com/KobeissiLetter/status/2132519223503020097",
+   "media": [
+    "https://pbs.twimg.com/media/HZgcGA5WkAAa1g9.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 111267,
+   "likes": 406
+  },
+  {
+   "author": "Bespoke",
+   "handle": "@bespokeinvest",
+   "role": "비스포크 투자그룹 리서치",
+   "time_et": "2026-12-13 21:28",
+   "text": "This is one of the charts everyone is talking about lately.  Growth’s discount to Value on a forward basis is at GFC levels. https://t.co/lL1V3GiNh6",
+   "ko": "성장주의 가치주 대비 선행 기준 할인 폭이 금융위기 수준이라는 차트입니다.",
+   "url": "https://x.com/bespokeinvest/status/2132301637897355615",
+   "media": [
+    "https://pbs.twimg.com/media/HZd1CRYWgAAtjMe.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 32916,
+   "likes": 307
+  },
+  {
+   "author": "Nick Timiraos",
+   "handle": "@NickTimiraos",
+   "role": "월스트리트저널 연준 담당 수석 기자",
+   "time_et": "2026-12-14 07:40",
+   "text": "The White House committee weighing whether Trump can fire Fed governor Lisa Cook told her Friday it had been told there's no active criminal investigation into her. Her lawyer, Abbe Lowell, replied Sunday: if there isn't probable cause to charge her, \"there certainly cannot be legal 'cause' to remove her.\"\n\nHere's what this fight is about. The Supreme Court said in June that Trump couldn't fire Cook without giving her a chance to respond. The White House gave her that chance in August (in writing). \n\nSo why, four months later, is there this standoff over a closed-door, in-person hearing? The White House says it's giving Cook the chance she didn't get the first time around, to explain herself in person. Others are skeptical. If the written record had shown cause to fire her, Trump could have done so months ago, says Columbia's Lev Menand. Instead, he says, \"the administration is fishing for cause\" with today's hearing.\n\nhttps://t.co/DKoW2vQ59Z",
+   "ko": "백악관 위원회가 리사 쿡 연준 이사에게 형사 수사가 없다고 알렸고, 쿡 측 변호사는 해임 사유도 없다고 반박했습니다.",
+   "url": "https://x.com/NickTimiraos/status/2132455735715930177",
+   "media": [],
+   "media_note": "첨부 없음(기사 링크)",
+   "views": 71213,
+   "likes": 202
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 09:21",
+   "text": "BREAKING: ~2 million American children have officially received their first shares of SpaceX, $SPCX, in their Trump Accounts, according to the US Treasury.\n\nThe shares were donated by Gwynne and Robert Shotwell to children aged 11 to 17 in lower-income communities.\n\nSpaceX has also pledged to donate one share to every currently active Trump Account, with Elon Musk personally matching the donation in June 2027.\n\nMusk has also pledged to donate an additional SpaceX share to every American child annually.\n\n70 million Trump Accounts have now been created, with more than 28 million accounts holding over $10 billion in contributions.",
+   "ko": "미 재무부에 따르면 약 200만 명의 미국 어린이가 '트럼프 계좌'로 첫 스페이스X 주식을 받았습니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132481069567906018",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 367541,
+   "likes": 3094
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 08:01",
+   "text": "*SAUDI ARABIA TELLS OPEC THAT CRUDE OUTPUT FELL 12% LAST MONTH",
+   "ko": "사우디아라비아가 OPEC에 지난달 원유 생산이 12% 줄었다고 알렸습니다.",
+   "url": "https://x.com/zerohedge/status/2132461042559029565",
+   "media": [],
+   "media_note": "첨부 없음(속보 헤드라인)",
+   "views": 130841,
+   "likes": 929
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 12:35",
+   "text": "Bristol Myers Squibb $BMY is down 9%, on track for its worst day since January 2019, after its blood thinner milvexian, developed with Johnson & Johnson, failed to clearly outperform a placebo in a late-stage stroke study. https://t.co/ou4KisnMuW",
+   "ko": "브리스톨마이어스스큅 주가가 혈전 치료제 임상 실패로 9% 떨어져 2019년 1월 이후 최악의 하루를 향하고 있습니다.",
+   "url": "https://x.com/wallstengine/status/2132529936850473289",
+   "media": [
+    "https://pbs.twimg.com/media/HZhEnRiagAA0dJ_.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(본문 관련 차트·표로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 18256,
+   "likes": 39
+  }
+ ],
+ "pick": {
+  "index": 0,
+  "reason": [
+   "오라클 실적 발표를 앞두고 S&P500이 상승분을 반납하고 하락 전환했다는 글로, AI 밸류체인(오라클·엔비디아·앤트로픽) 경계감과 달러 강세·은행주 약세가 겹친 이날 장의 핵심 장면입니다.",
+   "조회 19만+, 좋아요 2천+의 시장 분석 계정 글이고 당일 흐름 차트 1장이 붙어 있어 영상 장면으로 쓰기 좋습니다."
+  ]
+ }
+}
