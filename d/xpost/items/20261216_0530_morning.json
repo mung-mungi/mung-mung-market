@@ -1,0 +1,625 @@
+{
+ "req": "12/16(수) 05:30 KST 1차 수집 — 12/14(월) 장 마감·장후 오라클 실적(수주잔고 감소·설비투자 급증·공급업체 대출)과 12/15(화) 뉴욕장(미 동부 15:30 기준, 장 마감 전): 엔비디아 고점 대비 -50%·120달러 붕괴, 엔비디아의 아마존 칩 대금 유예(FT), 11월 PPI와 1월 금리 인상 기대, 윌리엄스 뉴욕 연은 총재 매파 발언, 나스닥 데드크로스·다우 연초 대비 하락 전환, JP모건 약세장, 달러 강세, 러트닉 상원 청문회 — 영향력 있는 계정만, 루머·익명·밈 제외",
+ "at": "2026-12-16T05:37:01+09:00",
+ "by": "그록봇",
+ "posts": [
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 16:01",
+   "text": "Dow, S&P Crumble Into Correction; TSY Yields Hit 4-Mo Lows As Tech-Wreck Continues https://t.co/B6HStPX8A6",
+   "ko": "(12/14 월 장 마감) 다우와 S&P500이 조정 국면에 들어섰고, 기술주 급락 속에 미 국채 금리는 4개월 만의 최저로 내려갔다는 기사입니다.",
+   "url": "https://x.com/zerohedge/status/2132581757136351500",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 61574,
+   "likes": 78
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 16:05",
+   "text": "BREAKING: The S&P 500 falls -1.2% after reports that Nvidia CEO Jensen Huang “could not attend” the White House G20 dinner tonight.\n\nUS stocks lost -$800 billion worth of market cap today. https://t.co/yotGXWrEYp",
+   "ko": "S&P500이 1.2% 하락했고, 젠슨 황 엔비디아 CEO가 백악관 G20 만찬에 '참석할 수 없었다'는 보도가 나온 날 미국 증시 시가총액 8천억 달러가 사라졌다는 내용입니다(이후 블룸버그는 '초청받았으나 불참'으로 정정).",
+   "url": "https://x.com/KobeissiLetter/status/2132582850536821184",
+   "media": [
+    "https://pbs.twimg.com/media/HZh0zM3XcAADu7g.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 1905596,
+   "likes": 7196
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 16:07",
+   "text": "BREAKING: Oracle stock, $ORCL, rises over +6% after posting stronger than expected earnings.\n\nThe company posted an +80% jump in cloud revenue. https://t.co/FZPztU1iPC",
+   "ko": "오라클이 예상보다 좋은 실적을 내고 클라우드 매출이 80% 늘면서 시간외에서 주가가 6% 넘게 올랐다는 속보입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132583383171805584",
+   "media": [
+    "https://pbs.twimg.com/media/HZh1SKsWcAEMybc.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 331261,
+   "likes": 3193
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 16:08",
+   "text": "ORACLE CONTRACT BACKLOG FELL TO $638 BILLION FROM $664B, WELL UNDER THE $689B EXPECTED.\n\n$ORCL CLOUD INFRASTRUCTURE REVENUE SURGED 146% TO $10B LAST QUARTER, BEATING ESTIMATES OF $9.1B",
+   "ko": "오라클 수주잔고(RPO)가 6,640억 달러에서 6,380억 달러로 줄어 예상치 6,890억 달러에 크게 못 미쳤고, 클라우드 인프라 매출은 146% 늘어 100억 달러로 예상치(91억 달러)를 넘었다는 내용입니다.",
+   "url": "https://x.com/wallstengine/status/2132583609408369073",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 131618,
+   "likes": 658
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 16:14",
+   "text": "ORACLE $ORCL Q2’27 EARNINGS HIGHLIGHTS\n\n🔹 Revenue: $22.1B (Est. $21.32B) 🟢; +38% YoY\n🔹 Adj. EPS: $2.04 (Est. $1.89) 🟢; +33% YoY*\n🔹 RPO: $638B (Est. $689B) 🔴; +$115B YoY\n🔹 Cloud: $14.3B (Est. $13.37B) 🟢; +80% YoY\n\nFY27 Guide:\n🔹 Rev: Above $90B (Est. $90.44B) 🟡\n🔹 Adj. https://t.co/7JoPA1qL3m",
+   "ko": "오라클 2분기(회계 2027년) 요약: 매출 221억 달러(예상 213.2억), 조정 주당순이익 2.04달러(예상 1.89), 수주잔고 6,380억 달러(예상 6,890억, 미달), 클라우드 매출 143억 달러(80% 증가).",
+   "url": "https://x.com/wallstengine/status/2132584986842947792",
+   "media": [
+    "https://pbs.twimg.com/media/HZh0zRXWMAA1-oT.png"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 89995,
+   "likes": 549
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 16:21",
+   "text": "CLOUDFLARE SIGNS A 7-YEAR DEAL WORTH MORE THAN $8.6B WITH AN UNNAMED U.S. AI COMPANY\n\nThe deal averages over $1.2 billion annually, roughly 41% of $NET's projected 2026 revenue.\n\nThe agreement includes $7.9 billion in CPU computing capacity to run AI workloads and more than $750 million in cloud services.\n\nCloudflare expects to deliver 45% of the computing capacity by the end of Q2 2027 and reach full deployment by year-end.\n\nThe company expects to spend approximately $2.3 billion on infrastructure to support the deal, with roughly half coming this quarter. It says it can fully fund the investment using its existing $5.1 billion in cash and securities.\n\nCloudflare also raised its Q4 revenue guidance by $30 million to $875M-$876M, with minimal contribution from the new deal.\n\nSeparately, Cloudflare unveiled Cloudflare Everywhere, allowing select customers to run its platform in their own data centers and private clouds for the first time.",
+   "ko": "클라우드플레어가 이름을 밝히지 않은 미국 AI 회사와 7년간 86억 달러가 넘는 계약을 맺었고, 연평균 12억 달러 이상으로 2026년 예상 매출의 약 41%에 해당한다는 내용입니다.",
+   "url": "https://x.com/wallstengine/status/2132586771821314470",
+   "media": [
+    "https://pbs.twimg.com/media/HZh3-20b0AAYTh7.png",
+    "https://pbs.twimg.com/media/HZh3-20bYAA9l4e.png"
+   ],
+   "media_note": "첨부 이미지 2장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 118104,
+   "likes": 540
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 16:30",
+   "text": "Oracle Fades Initial Spike As Backlog Unexpectedly Shrinks, CapEx Explodes To Record $31 Billion And Cash Burn Hits $24 Billion https://t.co/QCypB9pQKB",
+   "ko": "오라클이 시간외 초반 급등분을 반납했고, 수주잔고가 예상과 달리 줄었으며 설비투자는 사상 최대 310억 달러, 현금 소진은 240억 달러에 이르렀다는 기사입니다.",
+   "url": "https://x.com/zerohedge/status/2132589058131996736",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 188642,
+   "likes": 379
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장 데이터·뉴스 계정(언유주얼 웨일즈)",
+   "time_et": "2026-12-14 16:31",
+   "text": "Trump and Democrats are moving toward a one-year 10% cap on credit card interest rates, and banks are scrambling to stop it, per AP.\n\nThe average card rate is about 22%. Nothing has passed yet: Senator Warren plans to introduce a bill in January.",
+   "ko": "트럼프 대통령과 민주당이 신용카드 금리를 1년간 10%로 묶는 방안 쪽으로 움직이고 있고 은행들이 막으려 애쓰고 있다는 AP 보도입니다(평균 카드 금리는 약 22%, 아직 통과된 것은 없음).",
+   "url": "https://x.com/unusual_whales/status/2132589194744832410",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 1736433,
+   "likes": 8343
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 16:35",
+   "text": "ORCL backlog shrank by almost $30BN (and missed by $43BN) despite the company signing $42BN in new cloud contracts. First drop since Sept 2025. \n\nHow much was vaporware? https://t.co/oreZnBuwgp https://t.co/GUx3NDJj29",
+   "ko": "오라클이 새 클라우드 계약 420억 달러를 따냈는데도 수주잔고가 약 300억 달러 줄어 예상보다 430억 달러 적었고, 2025년 9월 이후 첫 감소라는 내용입니다.",
+   "url": "https://x.com/zerohedge/status/2132590339948998796",
+   "media": [
+    "https://pbs.twimg.com/media/HZh7OcAW4AAU6UU.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 127735,
+   "likes": 270
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 16:36",
+   "text": "ORCL CapEx $30.8BN, more than its entire 2025 capex, and 50% more than expected. https://t.co/utVxGspPAI https://t.co/qp6TuQe2gs",
+   "ko": "오라클의 분기 설비투자가 308억 달러로 2025년 한 해 전체보다 많고 예상보다 50% 많았다는 내용입니다.",
+   "url": "https://x.com/zerohedge/status/2132590688684609981",
+   "media": [
+    "https://pbs.twimg.com/media/HZh75OtXEAApLRa.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 92738,
+   "likes": 154
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 17:13",
+   "text": "$GOOGL HAS DISCUSSED INVESTING IN NVIDIA-BACKED NSCALE IN EXCHANGE FOR IT BUYING GOOGLE'S AI CHIPS, REUTERS REPORTS\n\nBROADCOM ALSO APPROACHED NSCALE LAST MONTH\n\nIT'S UNCLEAR WHETHER THE GOOGLE TALKS ARE STILL GOING",
+   "ko": "구글이 엔비디아가 투자한 엔스케일(Nscale)에 투자하는 대신 구글 AI 칩을 사도록 하는 방안을 논의했고, 브로드컴도 지난달 엔스케일에 접촉했다는 로이터 보도입니다.",
+   "url": "https://x.com/wallstengine/status/2132599806656958739",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 205902,
+   "likes": 987
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-14 17:41",
+   "text": "$ORCL HAS LINED UP A LOAN OF UP TO $15.7 BILLION FROM ONE OF ITS OWN SUPPLIERS TO PAY FOR DATA CENTER EQUIPMENT\n\nIT HAS A FIXED 5.5% INTEREST RATE & IS SECURED BY THE EQUIPMENT ITSELF\n\nORACLE WILL DISCLOSE THE DEAL IN A FILING TOMORROW",
+   "ko": "오라클이 자사 공급업체 한 곳에서 최대 157억 달러를 고정금리 5.5%로 빌려 데이터센터 장비 대금을 치르기로 했고, 담보는 그 장비 자체라는 내용입니다.",
+   "url": "https://x.com/wallstengine/status/2132606886906302540",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 151336,
+   "likes": 761
+  },
+  {
+   "author": "The Transcript",
+   "handle": "@TheTranscript_",
+   "role": "실적 발표 통화 발언 정리 계정(더 트랜스크립트)",
+   "time_et": "2026-12-14 17:43",
+   "text": "$ORCL Oracle CEO: \"Microsoft told us months ago they would not be renewing their cluster. Before the GPUs were even returned, we resold the cluster at a 12% premium to what Microsoft was paying us. The cluster was returned, securely reprovisioned, and in a new customer's hands in",
+   "ko": "오라클 CEO가 실적 발표 통화에서 '마이크로소프트가 클러스터를 갱신하지 않겠다고 했지만, 반납 전에 이미 마이크로소프트보다 12% 높은 값에 다른 고객에게 다시 팔았다'고 말했다는 내용입니다.",
+   "url": "https://x.com/TheTranscript_/status/2132607512310411271",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 247537,
+   "likes": 1799
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 17:52",
+   "text": "BREAKING: Bitcoin falls below $46,000 and ETH falls below $1,400 as the selloff gains momentum. https://t.co/UaLzrXbaEX",
+   "ko": "비트코인이 4만 6천 달러 아래로, 이더리움이 1,400달러 아래로 떨어지며 가상자산 매도세가 커지고 있다는 속보입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132609609647169808",
+   "media": [
+    "https://pbs.twimg.com/media/HZiKrcxXsAAay8T.jpg",
+    "https://pbs.twimg.com/media/HZiKrcmWoAAWE4z.jpg"
+   ],
+   "media_note": "첨부 이미지 2장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 429365,
+   "likes": 4211
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 18:31",
+   "text": "BREAKING: Chipotle stock, $CMG, fell as much as -7% today amid social media backlash over the company's new \"nonstick\" grills, erasing -$3.5 billion in market value.\n\nHours later, Chipotle announced it would be removing these nonstick grills in response to the reaction. https://t.co/EK8CvKSFZM",
+   "ko": "치폴레 주가가 새 '논스틱' 그릴에 대한 소셜미디어 반발로 장중 7%까지 떨어져 시가총액 35억 달러가 사라졌고, 몇 시간 뒤 회사가 그릴을 없애겠다고 발표했다는 내용입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132619578677006654",
+   "media": [
+    "https://pbs.twimg.com/media/HZiVwDgWoAA2ryJ.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 2770017,
+   "likes": 8201
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-14 19:53",
+   "text": "U.S. Dollar Index $DXY decision time soon 👀 https://t.co/qgSjhMiiwX",
+   "ko": "미국 달러 인덱스(DXY)가 곧 방향을 정할 갈림길에 있다는 차트입니다.",
+   "url": "https://x.com/Barchart/status/2132640225348161543",
+   "media": [
+    "https://pbs.twimg.com/media/HZio8JvWgAAwt1N.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 153845,
+   "likes": 2015
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-14 20:20",
+   "text": "Sentiment towards AI has fallen to the most negative level ever recorded 👀 https://t.co/meMfflrIVP https://t.co/jh2m406C8Z",
+   "ko": "AI에 대한 투자 심리가 기록상 가장 부정적인 수준으로 떨어졌다는 차트입니다.",
+   "url": "https://x.com/Barchart/status/2132646934724727144",
+   "media": [
+    "https://pbs.twimg.com/media/HZiu_d5WoAAlnsg.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 63078,
+   "likes": 734
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-14 21:01",
+   "text": "China missed on everything \n\n*CHINA NOV. RETAIL SALES RISE 0.5% Y/Y; EST. +0.8%\n\n*CHINA NOV. INDUSTRIAL OUTPUT RISES 4.6% Y/Y; EST. +5%\n\n*CHINA JAN.-NOV. FIXED INVESTMENT FALLS 8.9% Y/Y; EST. -8.3%",
+   "ko": "중국 11월 지표가 모두 예상치를 밑돌았다는 내용입니다: 소매판매 +0.5%(예상 +0.8%), 산업생산 +4.6%(예상 +5%), 1~11월 고정자산투자 -8.9%(예상 -8.3%).",
+   "url": "https://x.com/zerohedge/status/2132657224853934173",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 198757,
+   "likes": 948
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-14 22:33",
+   "text": "The AI investment boom shows no signs of slowing:\n\nAmazon, $AMZN, Alphabet, $GOOGL, Meta, $META, Microsoft, $MSFT, and Oracle, $ORCL, are estimated to increase CapEx by +0.9 percentage points of US GDP in 2027, to a record 3.3%.\n\nThis would be more than double the 1.2% peak https://t.co/UwVzXskx84",
+   "ko": "아마존·알파벳·메타·마이크로소프트·오라클의 2027년 설비투자가 미국 GDP 대비 0.9%포인트 늘어 사상 최대 3.3%에 이를 것으로 추정된다는 내용입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132680511080309021",
+   "media": [
+    "https://pbs.twimg.com/media/HZgcl1GXQAA5Rfa.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 190764,
+   "likes": 1466
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-15 00:18",
+   "text": "BREAKING: Nvidia, $NVDA, has given Amazon, $AMZN, up to 364 days to pay for tens of billions of Dollars worth of AI chips, per FT.\n\nIn a separate deal, Nvidia has given Meta, $META, 90 days to pay for its AI chips.\n\nBoth agreements allow Nvidia to recognize revenue in 2026",
+   "ko": "엔비디아가 아마존에 수백억 달러어치 AI 칩 대금을 최대 364일 뒤에 내도록 해 주었고, 메타에는 90일을 주었다는 FT 보도입니다(두 계약 모두 엔비디아가 2026년에 매출로 잡을 수 있음).",
+   "url": "https://x.com/KobeissiLetter/status/2132706969311973501",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 1224505,
+   "likes": 7829
+  },
+  {
+   "author": "Financial Times",
+   "handle": "@FT",
+   "role": "파이낸셜타임스 공식 계정",
+   "time_et": "2026-12-15 00:33",
+   "text": "Nvidia tells Amazon it can delay chip payments for up to a year https://t.co/HN372RAMj1",
+   "ko": "엔비디아가 아마존에 칩 대금을 최대 1년 늦게 내도 된다고 했다는 FT(파이낸셜타임스) 기사 링크입니다.",
+   "url": "https://x.com/FT/status/2132710513389850725",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 71614,
+   "likes": 118
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-15 02:11",
+   "text": "Nvidia's $NVDA collapse has happened faster than Cisco's $CSCO plunge after the Dot Com Bubble burst 👀 https://t.co/ZiDaJow739",
+   "ko": "엔비디아의 주가 폭락 속도가 닷컴 버블 붕괴 뒤 시스코의 하락보다 빠르다는 비교 차트입니다.",
+   "url": "https://x.com/Barchart/status/2132735353601556707",
+   "media": [
+    "https://pbs.twimg.com/media/HZj_XlyWYAACS5c.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 48625,
+   "likes": 641
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스·속보 계정(월스트리트 엔진)",
+   "time_et": "2026-12-15 04:41",
+   "text": "MEMORY CHIP PRICES WILL START FALLING IN 2028, RESEARCH FIRM OMDIA FORECASTS\n\nSEES COMMODITY DRAM PRICES DROPPING 12% IN 2028 & 30% IN 2029, AFTER RISING 322% IN 2026 & 30% IN 2027 https://t.co/Kx6QJqTA8G",
+   "ko": "시장조사업체 옴디아가 메모리 칩 가격이 2028년부터 내려갈 것으로 내다봤다는 내용입니다: 범용 D램 가격이 2026년 322%, 2027년 30% 오른 뒤 2028년 12%, 2029년 30% 떨어질 것으로 봄.",
+   "url": "https://x.com/wallstengine/status/2132773065591505382",
+   "media": [
+    "https://pbs.twimg.com/media/HZkhy1IaAAAb32T.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 77747,
+   "likes": 499
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장 데이터·뉴스 계정(언유주얼 웨일즈)",
+   "time_et": "2026-12-15 06:21",
+   "text": "JUST IN: Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, per Reuters",
+   "ko": "엔비디아가 중국 고객들에게 미국 수출 규제에 맞춘 AI 칩 일부의 출하를 중단한다고 알렸다는 로이터 보도입니다.",
+   "url": "https://x.com/unusual_whales/status/2132798070887002293",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 140400,
+   "likes": 686
+  },
+  {
+   "author": "Nick Timiraos",
+   "handle": "@NickTimiraos",
+   "role": "월스트리트저널 연준 담당 수석 기자",
+   "time_et": "2026-12-15 06:48",
+   "text": "One forecast in last week's FOMC projections stood out: a single participant expected interest rates to be lower at the end of 2027, while everyone else saw them higher. There was a theory circulating on Wall Street that the low dot was a stale leftover from former Atlanta Fed President Raphael Bostic, carried forward because the bank hadn't updated its submission since he left.\n\n(Yes, this is deep in the Fed-nerd weeds.)\n\nI'm told this theory is not accurate. Cheryl Venable, the bank's interim president since March, has been submitting updated projections.\n\nI prefer to write about what is happening than knock down what isn't, but I'll break protocol because I've gotten a surprising number of questions in the guess-the-Fed-dots genre. We now return to our regularly scheduled programming.",
+   "ko": "지난주 연준 점도표에서 위원 한 명만 2027년 말 금리가 더 낮을 것으로 봤고 나머지는 모두 더 높을 것으로 봤다는 점을 짚은 글입니다.",
+   "url": "https://x.com/NickTimiraos/status/2132805027399930324",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 85591,
+   "likes": 387
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-15 08:33",
+   "text": "BREAKING: November PPI Inflation falls to 5.7%, below expectations of 5.9%.\n\nCore PPI Inflation rose 4.9%, below expectations of 5.1%.\n\nThis marks the first year-over-year decline in PPI inflation since August.\n\nOctober PPI inflation was also revised down to 6.3%.",
+   "ko": "11월 생산자물가(PPI)가 5.7%로 예상(5.9%)보다 낮았고, 근원 PPI는 4.9%로 예상(5.1%)보다 낮았으며, 8월 이후 처음 전년 대비 상승률이 내려갔다는 속보입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132831312017035292",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 485050,
+   "likes": 4931
+  },
+  {
+   "author": "Liz Ann Sonders",
+   "handle": "@LizAnnSonders",
+   "role": "찰스슈왑 수석 투자전략가",
+   "time_et": "2026-12-15 08:41",
+   "text": "November PPI components that feed into PCE (Fed’s preferred measure of #inflation) https://t.co/dn9FhNm8cs",
+   "ko": "11월 PPI 항목 가운데 연준이 중시하는 PCE 물가에 들어가는 항목들을 정리한 표입니다.",
+   "url": "https://x.com/LizAnnSonders/status/2132833372833542247",
+   "media": [
+    "https://pbs.twimg.com/media/HZlYpmdXIAAH6qH.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 22076,
+   "likes": 150
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-15 08:58",
+   "text": "BREAKING: Market expectations for another 25 basis rate hike in January rise to a new high 78% chance after November PPI inflation data.\n\nThe Fed is now expected to begin 2027 with another rate hike. https://t.co/cxwYnMQuKv",
+   "ko": "11월 PPI 발표 뒤 1월에 기준금리를 0.25%포인트 더 올릴 것이라는 시장 기대가 사상 최고인 78%로 올라갔다는 속보입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132837783521599900",
+   "media": [
+    "https://pbs.twimg.com/media/HZlclfZWgAApx-6.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 192824,
+   "likes": 1576
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-15 09:14",
+   "text": "The lifecycle of an Nvidia chip.\n\n1. Nvidia ships Amazon tens of billions of GB300 racks\n2. Nvidia records the sale on delivery.\n3. No cash actually moves.\n4. The chips stay in their crates as AWS data centers have room but no power.\n5. Racks are staged into \"intermediary warehouses\" becoming the \"world's most expensive paperweights\"\n6. Chips remain unlit, Nvidia has booked billions in revenue and extrapolates it into the future, Amazon also raises guidance, and next year when the bill comes, it can borrow $80BN against the servers in its latest chip-backed SPV.\n7. Rinse repeat",
+   "ko": "엔비디아 칩이 아마존에 출하돼 매출로 잡히지만 현금은 오가지 않고, 전력이 없어 상자째 창고에 쌓여 있다는 식으로 엔비디아 판매 구조를 비꼰 글입니다.",
+   "url": "https://x.com/zerohedge/status/2132841623063024082",
+   "media": [
+    "https://pbs.twimg.com/media/HZlfodUWAAAYi_n.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 267477,
+   "likes": 2110
+  },
+  {
+   "author": "Mohamed A. El-Erian",
+   "handle": "@elerianm",
+   "role": "알리안츠 수석 경제고문",
+   "time_et": "2026-12-15 09:18",
+   "text": "Speaking of dollar strength, the DXY index is now trading at 106 (Bloomberg chart below).\n#economy #markets #dollar #currency #fx https://t.co/kjJWyHih5P",
+   "ko": "달러 강세 속에 달러 인덱스(DXY)가 106에 거래되고 있다는 블룸버그 차트를 공유한 글입니다.",
+   "url": "https://x.com/elerianm/status/2132842820499030079",
+   "media": [
+    "https://pbs.twimg.com/media/HZlhPb3W4AAKeQD.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 28237,
+   "likes": 236
+  },
+  {
+   "author": "Charlie Bilello",
+   "handle": "@charliebilello",
+   "role": "크리에이티브 플래닝 수석 시장전략가",
+   "time_et": "2026-12-15 09:32",
+   "text": "Goldman Sachs and Morgan Stanley are now down 32% and 29% from their all-time highs.\n\nThe silver lining: in the past 10 years, outside of the 2020 covid crash, we're approaching drawdown levels where the selling has exhausted itself. https://t.co/028FzjV763",
+   "ko": "골드만삭스와 모건스탠리 주가가 사상 최고가에서 각각 32%, 29% 떨어졌고, 지난 10년간(코로나 폭락 제외) 매도가 끝나던 수준에 가까워지고 있다는 차트입니다.",
+   "url": "https://x.com/charliebilello/status/2132846229545537901",
+   "media": [
+    "https://pbs.twimg.com/media/HZljTDHWMAAWqQQ.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 35550,
+   "likes": 347
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-15 10:17",
+   "text": "BREAKING: Nvidia, $NVDA, falls below $120/share for the first time since May 2025.\n\nThe stock has now officially erased over 50% of its value since October 6th. https://t.co/ohDT2A2kaR",
+   "ko": "엔비디아 주가가 2025년 5월 이후 처음 120달러 아래로 떨어졌고, 10월 6일 이후 가치의 50% 넘게 사라졌다는 속보입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132857498126491680",
+   "media": [
+    "https://pbs.twimg.com/media/HZlulxdXYAA9tRS.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 828667,
+   "likes": 6355
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-15 10:34",
+   "text": "This Nvidia selloff is truly an unprecedented event.\n\nNvidia, $NVDA, is now down -51% from its October 6th record high, erasing -$3 trillion in market cap in just 49 trading days.\n\nThis includes:\n\n1. Closing red in 34 of the last 48 completed trading sessions, or 71% of all trading days since its record high, and trading lower again today\n\n2. Closing red in 9 of the last 10 weeks, including its largest weekly decline since October 2008\n\n3. Falling by more than -3% in 19 trading sessions since October 6th\n\n4. Erasing all gains since Jensen Huang returned as CEO, even after publishing its 10-Q with \"no misstatements in past financial statements\"\n\n5. A loss of -$3 trillion in value, marking the largest loss of market cap in stock market history\n\n6. A larger drawdown than Nvidia's entire decline during the 2020 pandemic and its 2025 tariff-driven selloff\n\n7. Erasing more market cap in 49 trading days than the company's entire remaining valuation of $2.90 trillion\n\nNvidia has now lost an average of $61.1 billion in market cap every trading day since October 6th.\n\nAll of this comes as the company continues to report triple-digit year-over-year revenue growth with ~$750 billion in FY2028 projected revenue.\n\nThere has never been more fear baked into the AI trade than now.",
+   "ko": "엔비디아가 10월 6일 최고가 대비 51% 떨어져 49거래일 만에 시가총액 3조 달러가 사라졌고, 최근 48거래일 중 34일 하락 마감했다는 정리 글입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132861817336582168",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 455228,
+   "likes": 3767
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장 데이터·뉴스 계정(언유주얼 웨일즈)",
+   "time_et": "2026-12-15 12:21",
+   "text": "Oracle, $ORCL, is up 10.2% today at $108.70.\n\nOptions flow on ORCL is bullish. Net call premium has climbed to $18.5M since the open, while net put premium has fallen to -$10.6M. https://t.co/EGqeB81FpW",
+   "ko": "오라클 주가가 이날 10.2% 올라 108.70달러이고, 옵션 거래에서 콜옵션 순매수가 1,850만 달러로 늘었다는 내용입니다.",
+   "url": "https://x.com/unusual_whales/status/2132888693031809056",
+   "media": [
+    "https://pbs.twimg.com/media/HZmK9PRbYAAVaYw.png"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 82978,
+   "likes": 137
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-15 12:41",
+   "text": "Nasdaq Deathcrossed. First time since liberation day https://t.co/QVpSzqydr7",
+   "ko": "나스닥 지수에 '데드크로스'(50일 이동평균이 200일 아래로 내려감)가 생겼고, 이는 '해방의 날'(2025년 4월 관세 발표) 이후 처음이라는 차트입니다.",
+   "url": "https://x.com/zerohedge/status/2132893783415304675",
+   "media": [
+    "https://pbs.twimg.com/media/HZmPkO1WwAAd7l7.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 117534,
+   "likes": 931
+  },
+  {
+   "author": "Nick Timiraos",
+   "handle": "@NickTimiraos",
+   "role": "월스트리트저널 연준 담당 수석 기자",
+   "time_et": "2026-12-15 13:17",
+   "text": "New York Fed President John Williams spelled out the Fed's hawkish shift of recent months as clearly as anyone has, saying he now expects more rate increases next year. \n\nTake his speech today and put it side-by-side with his Nov. 23 remarks, and several things stand out:\n\n• AI:",
+   "ko": "존 윌리엄스 뉴욕 연은 총재가 연준의 매파적 전환을 분명히 설명하며 내년에 금리를 더 올릴 것으로 본다고 말했다는 WSJ 기자의 정리입니다.",
+   "url": "https://x.com/NickTimiraos/status/2132902916914598300",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 51258,
+   "likes": 229
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-15 13:48",
+   "text": "BREAKING: The Dow Jones Industrial Average extends losses to nearly -700 points on the day, now down -13% from its record high. https://t.co/MIcLBVHjkx",
+   "ko": "다우지수가 이날 700포인트 가까이 떨어져 사상 최고치 대비 13% 하락했다는 속보입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132910649848082868",
+   "media": [
+    "https://pbs.twimg.com/media/HZme7orW4AA5nVM.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 136482,
+   "likes": 1577
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-15 13:49",
+   "text": "JP Morgan $JPM officially enters bear market after falling more than 20% from its August high 📉 🐻 https://t.co/1zoPUyXxer",
+   "ko": "JP모건 주가가 8월 고점에서 20% 넘게 떨어져 공식적으로 약세장에 들어섰다는 차트입니다.",
+   "url": "https://x.com/Barchart/status/2132910922821779802",
+   "media": [
+    "https://pbs.twimg.com/media/HZmfLn2WcAAgC8S.png"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 26467,
+   "likes": 382
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터·차트 업체(바차트)",
+   "time_et": "2026-12-15 14:33",
+   "text": "BREAKING 🚨: Housing Market\n\nHome Sellers now outnumber Home Buyers by 73%, the largest margin ever recorded 🤯👀 https://t.co/CjWitATyZO",
+   "ko": "미국 주택시장에서 집을 팔려는 사람이 사려는 사람보다 73% 많아 기록상 가장 큰 격차라는 차트입니다.",
+   "url": "https://x.com/Barchart/status/2132921941594124598",
+   "media": [
+    "https://pbs.twimg.com/media/HZmpKF9XUAAHbeq.jpg"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 25723,
+   "likes": 470
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스·속보 매체(제로헤지)",
+   "time_et": "2026-12-15 14:39",
+   "text": "NVIDIA PROVIDED ORACLE’S $15.7B VENDOR FINANCING: SEMAFOR https://t.co/ewuE2CnwAy",
+   "ko": "오라클의 157억 달러 공급업체 대출을 엔비디아가 제공했다는 세마포 보도입니다.",
+   "url": "https://x.com/zerohedge/status/2132923481780036045",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 50222,
+   "likes": 118
+  },
+  {
+   "author": "Reuters",
+   "handle": "@Reuters",
+   "role": "로이터 통신 공식 계정",
+   "time_et": "2026-12-15 14:45",
+   "text": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns https://t.co/q8xv4sbgHv",
+   "ko": "클라우드 성장과 자금 조달 계획이 AI 투자 회수 우려를 누그러뜨리며 오라클 주가가 뛰었다는 로이터 기사입니다.",
+   "url": "https://x.com/Reuters/status/2132924960523903009",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 25420,
+   "likes": 11
+  },
+  {
+   "author": "Reuters",
+   "handle": "@Reuters",
+   "role": "로이터 통신 공식 계정",
+   "time_et": "2026-12-15 15:00",
+   "text": "Lutnick blames Biden as US senators scrutinize his China chip record https://t.co/cyAyJgHz0C",
+   "ko": "러트닉 상무장관이 상원 청문회에서 중국 칩 수출 관련 기록을 추궁받자 바이든 정부 탓을 했다는 로이터 기사입니다.",
+   "url": "https://x.com/Reuters/status/2132928796160389212",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 20656,
+   "likes": 17
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "시장 분석 뉴스레터(더 코베이시 레터)",
+   "time_et": "2026-12-15 15:08",
+   "text": "BREAKING: The Dow Jones Industrial Average officially turns negative on the year.\n\nMarket sentiment is extremely fearful right now.\n\nKeep watching sentiment. https://t.co/ousKJS6R7a",
+   "ko": "다우지수가 올해 들어 상승분을 모두 잃고 연초 대비 하락으로 돌아섰으며, 시장 심리가 '극단적 공포' 상태라는 속보입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2132930722490953756",
+   "media": [
+    "https://pbs.twimg.com/media/HZmw-a0WQAAhcqr.png"
+   ],
+   "media_note": "첨부 이미지 1장(차트·표 또는 사진으로 보임, 이미지 세부 내용은 열어 보지 않음)",
+   "views": 70045,
+   "likes": 701
+  }
+ ],
+ "pick": {
+  "index": 31,
+  "reason": [
+   "엔비디아가 2025년 5월 이후 처음 120달러 아래로 떨어져 10월 고점 대비 가치가 절반 넘게 사라졌다는 글로, 오라클 실적·엔비디아 칩 대금 유예 보도와 함께 이날 AI 밸류체인 흐름의 핵심 장면입니다.",
+   "조회 82만+, 좋아요 6천+의 시장 분석 계정 글이고 주가 차트 1장이 붙어 있어 영상 장면으로 쓰기 좋습니다."
+  ]
+ }
+}
