@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "EzHGzcqEaPA",
+   "title": "엔비디아는 칩을 외상으로, 오라클은 12% 웃돈에 팔았다 | 미국증시 시황",
+   "published": "2026-12-16T12:24:35+00:00",
+   "url": "https://www.youtube.com/watch?v=EzHGzcqEaPA",
+   "short": false,
+   "thumb": "https://i.ytimg.com/vi/EzHGzcqEaPA/mqdefault.jpg"
+  },
+  {
    "id": "-LuNQzdvjug",
    "title": "[ 다음주 증시전망 ] 유가 77달러·숏은 몸 사리고·오라클 실적, 이번 주 미국증시 볼 것 다섯 가지",
    "published": "2026-12-13T15:05:57+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/watch?v=C9G3U0ptTgg",
    "short": false,
    "thumb": "https://i.ytimg.com/vi/C9G3U0ptTgg/mqdefault.jpg"
-  },
-  {
-   "id": "OJ69broS5Io",
-   "title": "오늘 밤 0시 젠슨 황 청문회, 이 세 가지만 보세요 | 엔비디아 미국증시",
-   "published": "2026-12-03T10:06:47+00:00",
-   "url": "https://www.youtube.com/watch?v=OJ69broS5Io",
-   "short": false,
-   "thumb": "https://i.ytimg.com/vi/OJ69broS5Io/mqdefault.jpg"
   }
  ]
 }
