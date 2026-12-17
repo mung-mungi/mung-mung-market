@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "Qq9RdXfbqk4",
+   "title": "비관론자 버리는 왜 보험을 들었나 | 반도체 +6% 미국증시 시황",
+   "published": "2026-12-17T02:37:57+00:00",
+   "url": "https://www.youtube.com/watch?v=Qq9RdXfbqk4",
+   "short": false,
+   "thumb": "https://i.ytimg.com/vi/Qq9RdXfbqk4/mqdefault.jpg"
+  },
+  {
    "id": "EzHGzcqEaPA",
    "title": "엔비디아는 칩을 외상으로, 오라클은 12% 웃돈에 팔았다 | 미국증시 시황",
    "published": "2026-12-16T12:24:35+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/watch?v=vW3WIYXGDSk",
    "short": false,
    "thumb": "https://i.ytimg.com/vi/vW3WIYXGDSk/mqdefault.jpg"
-  },
-  {
-   "id": "C9G3U0ptTgg",
-   "title": "잘 가던 증시, 왜 갑자기 무너졌나 | 오픈AI 매출 쇼크와 반도체 (미국증시 시황)",
-   "published": "2026-12-04T08:22:19+00:00",
-   "url": "https://www.youtube.com/watch?v=C9G3U0ptTgg",
-   "short": false,
-   "thumb": "https://i.ytimg.com/vi/C9G3U0ptTgg/mqdefault.jpg"
   }
  ]
 }
