@@ -1,0 +1,628 @@
+{
+  "req": "12/18(금) 05:30 KST 1차 수집 — 12/16(수) 장 마감 무렵과 12/17(목) 뉴욕장(미 동부 15:40 기준, 장 마감 전): 러트닉 상무장관 상원 증언 속 엔비디아 +12%·나스닥100 +4% 급반등, 반도체지수 +8%, 모더나 +40%, ECB 금리 인상·해맥 총재 매파 발언, 달러 강세, 엔비디아 클라우드 수익공유 제안, 마이크론 뉴욕 투자·장후 실적 예정, 엡스타인 파일법 거부권 무효화 — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-18T05:40:26+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 11:58",
+      "text": "BREAKING: The Nasdaq 100 extends gains to nearly +4% on the day as US Commerce Secretary Lutnick testifies on the Nvidia situation.\n\nNvidia, $NVDA, is now up +11% and on track for its biggest daily gain since Jensen Huang returned.\n\nUS stocks have added nearly +$2 trillion today. https://t.co/l3olKfAKvd",
+      "ko": "엔비디아 상황을 두고 러트닉 상무장관이 증언하는 동안 나스닥100이 4% 가까이 올랐고, 엔비디아는 11% 상승해 미국 증시 시가총액이 하루에 약 2조 달러 늘었다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133607797590011980",
+      "media": [
+        "https://pbs.twimg.com/media/HZwYqzOWsAEceD4.png",
+        "https://pbs.twimg.com/media/HZwYtk6WwAAdWa6.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 279207,
+      "likes": 2542
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 07:00",
+      "text": "BREAKING: Moderna stock, $MRNA, surges over +40% after early trial results indicate that its personalized cancer vaccine, with Merck's Keytruda, could delay cancer recurrence in patients with bladder cancer.\n\nMore than 635,000 people are diagnosed with bladder cancer every year. https://t.co/Woxvafx6fQ",
+      "ko": "모더나가 머크의 키트루다와 함께 쓰는 맞춤형 암 백신이 방광암 재발을 늦출 수 있다는 초기 임상 결과로 주가가 40% 넘게 급등했다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133532734501060609",
+      "media": [
+        "https://pbs.twimg.com/media/HZvUAO5WkAAjHML.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 1243104,
+      "likes": 12520
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 09:38",
+      "text": "BREAKING: Nvidia stock, $NVDA, surges nearly +9% as US Commerce Secretary Lutnick testifies before the Senate Banking Committee.\n\nThe stock has now added +$300 billion in market cap today. https://t.co/nsmnO8zlod",
+      "ko": "러트닉 상무장관의 상원 은행위원회 증언 중 엔비디아 주가가 9% 가까이 올라 하루에 시가총액 3천억 달러가 늘었다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133572603977629964",
+      "media": [
+        "https://pbs.twimg.com/media/HZv4qzxX0AAFJxu.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 234280,
+      "likes": 3148
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 05:36",
+      "text": "BREAKING: Nvidia, $NVDA, extends gains to over +5% in premarket trading ahead of US Commerce Secretary Lutnick’s Senate testimony. https://t.co/CJlg5fX7Rq",
+      "ko": "러트닉 상무장관 상원 증언을 앞두고 엔비디아가 프리마켓(장 시작 전 거래)에서 5% 넘게 올랐다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133511717552374094",
+      "media": [
+        "https://pbs.twimg.com/media/HZvBmX2XoAAczFg.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 251820,
+      "likes": 3156
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 09:55",
+      "text": "There has been a complete tone shift between US Commerce Secretary Lutnick's testimony so far and that of Jensen Huang.\n\nDuring Jensen Huang's testimony, it felt like he was on the defensive the entire time.\n\nToday feels different. Lutnick is putting the blame on Megaspeed, accusing Senators of citing fake news, and aggressively pushing back on their claims.\n\nThe market likes the confidence so far.\n\nNvidia, $NVDA, is now on track for its biggest daily gain since November 23rd and the S&P 500 is up +2% on the day.\n\nFor weeks, markets have been grappling with the uncertainty surrounding Nvidia and the potential for broader implications across the AI industry, with little clarity. Some of that seems to be dissipating. \n\nMarkets want more confidence.",
+      "ko": "젠슨 황 청문회 때와 달리 러트닉 상무장관은 책임을 메가스피드에 돌리고 상원의원들의 지적을 가짜뉴스라고 반박하는 등 분위기가 완전히 달라졌다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133576821383856347",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 362372,
+      "likes": 3373
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 09:47",
+      "text": "BREAKING: US Commerce Secretary Lutnick says it is \"unlikely\" that Nvidia's, $NVDA, chips went directly from Nvidia to Megaspeed.\n\n\"It is likely the chips went from someone who packaged the chips, like Dell or Super Micro, who then sold them to someone overseas.\"\n\nNvidia stock extends gains to nearly +10% on the day.",
+      "ko": "러트닉 상무장관이 엔비디아 칩이 메가스피드로 직접 갔을 가능성은 낮고 델이나 슈퍼마이크로 같은 조립업체를 거쳐 해외로 팔렸을 것이라고 말했고, 엔비디아가 10% 가까이 올랐다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133574707848831224",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 280644,
+      "likes": 2938
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 흐름 뉴스 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-17 11:27",
+      "text": "BREAKING: Lutnick denies his son sold Nvidia, $NVDA, stock after Lutnick was briefed on potential chip smuggling to China, per CBS\n\nHis family's firm, Cantor Fitzgerald, now run by his sons, cut its reported Nvidia stake by 49% while Commerce held off on blacklisting Megaspeed.",
+      "ko": "러트닉 상무장관이 칩 밀수 보고를 받은 뒤 아들이 엔비디아 주식을 팔았다는 의혹을 부인했으며, 가족 회사 캔터 피츠제럴드는 엔비디아 지분을 49% 줄였다는 글입니다(CBS 보도 인용).",
+      "url": "https://x.com/unusual_whales/status/2133599853955719395",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 168964,
+      "likes": 2021
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 속보 계정(월터 블룸버그)",
+      "time_et": "2026-12-17 10:42",
+      "text": "LUTNICK SAYS ABOUT 127,000 CHIPS WERE SOLD TO CHINA UNDER H200 LICENSES",
+      "ko": "러트닉 상무장관이 H200 수출 허가로 약 12만 7천 개의 칩이 중국에 팔렸다고 말했다는 속보입니다.",
+      "url": "https://x.com/DeItaone/status/2133588630241149353",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 110076,
+      "likes": 186
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 13:31",
+      "text": "BREAKING: The odds of Jensen Huang being removed or resigning as CEO of Nvidia, $NVDA, by the end of 2027 fall to a new low 36% chance.\n\nMarkets continue to react positively to US Commerce Secretary Lutnick's testimony today. https://t.co/6xmqvN5Ucf",
+      "ko": "2027년 말까지 젠슨 황이 엔비디아 CEO에서 물러날 확률(예측시장)이 36%로 최저치까지 내려갔다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133631290716881286",
+      "media": [
+        "https://pbs.twimg.com/media/HZwuUTGW8AMGL7n.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 114037,
+      "likes": 879
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 흐름 뉴스 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-17 12:04",
+      "text": "BREAKING: Sen. Elizabeth Warren has requested testimony from Nvidia's, $NVDA, top lawyer, four board members and a senior Commerce Department official, per WSJ.",
+      "ko": "워런 상원의원이 엔비디아 최고 법률책임자, 이사 4명, 상무부 고위 관리의 증언을 요청했다는 글입니다(WSJ 보도 인용).",
+      "url": "https://x.com/unusual_whales/status/2133609165796806855",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 104068,
+      "likes": 379
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-16 19:02",
+      "text": "BREAKING: President Trump announces that Amazon, $AMZN, and Microsoft, $MSFT, will be permitted to sign the “White House Accord on Super Intelligence.”\n\nThe agreement, originally signed in September, includes Anthropic, Google, Meta, Nvidia, OpenAI, and SpaceX. https://t.co/8640WV2mMA",
+      "ko": "트럼프 대통령이 아마존과 마이크로소프트도 '초지능에 관한 백악관 협약'에 서명할 수 있게 됐다고 발표했다는 글입니다(기존 서명사: 앤트로픽·구글·메타·엔비디아·오픈AI·스페이스X).",
+      "url": "https://x.com/KobeissiLetter/status/2133352206648672577",
+      "media": [
+        "https://pbs.twimg.com/media/HZswhj1WQAAhZJ9.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 390391,
+      "likes": 2846
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터·차트 회사(바차트)",
+      "time_et": "2026-12-16 15:49",
+      "text": "Anthropic $ANT is set to join the Nasdaq 100 on Monday, December 21 🚨 This means index tracking funds, such as $QQQ, can start buying! If you think this could serve as a bullish catalyst and want magnified exposure, consider the Tradr 2X Long Anthropic Daily ETF $ANTT from @TradrETFs",
+      "ko": "앤트로픽($ANT)이 12월 21일(월) 나스닥100 지수에 편입될 예정이라 QQQ 같은 지수 추종 펀드의 매수가 시작될 수 있다는 글입니다.",
+      "url": "https://x.com/Barchart/status/2133303484313207264",
+      "media": [
+        "https://pbs.twimg.com/media/HZsEK45W4AAEBkz.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 348315,
+      "likes": 92
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-16 15:23",
+      "text": "Volatility across semiconductor stocks is intensifying:\n\nThe Semiconductor Index, SOX, has seen an average 4.1% daily move, either up or down, over the last 20 trading sessions, near the highest reading since April 2020.\n\nThis is down from 4.8% recorded on November 27th, but has remained above 4.0% for 16 consecutive sessions.\n\nExcluding the 2020 sell-off, this marks its most volatile period since the 2000 Dot-Com Bubble burst.\n\nThis figure peaked at 4.6% during the 2008 Financial Crisis.\n\nBy comparison, during most of January 2026, the average daily move over 20 days was ~1.5% \n\nUS semiconductor stocks are experiencing one of their most volatile periods in history.",
+      "ko": "반도체지수(SOX)의 최근 20거래일 하루 평균 변동폭이 4.1%로 2020년 4월 이후 최고 수준 근처라는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133296878439804928",
+      "media": [
+        "https://pbs.twimg.com/media/HZr-NC-WQAA3nV7.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 255932,
+      "likes": 777
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 10:15",
+      "text": "BREAKING: The S&P 500 extends gains to +2.3% on the day, adding +$1.5 trillion worth of market cap in the first 45 minutes of trading. https://t.co/KhLO8LLhjf",
+      "ko": "S&P500이 개장 45분 만에 2.3% 올라 시가총액 1.5조 달러가 늘었다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133581978780024970",
+      "media": [
+        "https://pbs.twimg.com/media/HZwBak6WQAElFLr.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 137548,
+      "likes": 1588
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 07:51",
+      "text": "The \"end of the world\" trade is very nervous right now.\n\nCalls for a stock market collapse and the bursting of the \"AI bubble\" are everywhere.\n\nHowever, this trade appears to be at an increasing risk of an unwind.\n\nThe market is heavily discounting earnings growth. Micron, $MU, is trading at ~4x Forward P/E. Even if forward earnings estimates are cut by 75%, the stock would still trade at ~16x earnings, cheaper than the S&P 500. \n\nNvidia, $NVDA, is trading at ~7x Forward P/E. Even if the company reports earnings ~50% below current expectations, the stock would still be cheaper than the S&P 500 on a P/E basis. Many AI giants are in a similar position.\n\nWhat if AI companies exceed these extremely low earnings expectations? Or, what happens if these companies simply meet their own guidance, which is now multiples of current expectations in some cases?\n\nAt some point, the disconnect between sentiment and underlying earnings growth becomes unsustainable.\n\nAnd, what happens to this narrative if markets go back to all-time highs? Or, if the Fed pivots amid falling oil prices and housing market weakness? Or, if Nvidia is not \"the next Enron?\" The narratives go on and on.\n\nThe more crowded the \"doom\" trade becomes, the more violent the potential unwind. We've seen this time and time again.\n\nThere is no doubt that the next few weeks will be turbulent. But, the bar is moving lower and lower.\n\nMarkets are a game of expectations versus reality.\n\nAnd, 12 months from now, we will look back and say expectations were incredibly low.",
+      "ko": "주식 폭락과 'AI 거품 붕괴'를 외치는 비관론 매매가 되돌려질 위험이 커지고 있으며, 마이크론의 선행 PER(주가수익비율)이 약 4배에 불과하다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133545512531787780",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 426011,
+      "likes": 3265
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-16 22:02",
+      "text": "A massive rotation into defensive stocks is underway:\n\nMSCI World cyclical sectors have underperformed defensive sectors by -14.1 percentage points so far in Q4 2026, on track for the largest quarterly underperformance since 2001.\n\nThis would also mark the 2nd-largest quarterly underperformance this century.\n\nBy comparison, cyclical sectors underperformed defensive sectors by -10.9 and -12.4 percentage points during the 2020 pandemic and 2022 bear market, respectively.\n\nSo far in Q4, cyclical sectors have dropped -7.4%, while defensive sectors have gained +6.4%.\n\nOver this period, the biggest underperformer has been Information Technology, down -21.2%, while Consumer Staples has been the best performer, up +9.1%.\n\nRotation into defensive stocks is gaining momentum.",
+      "ko": "4분기 들어 MSCI 세계지수의 경기민감 업종이 방어 업종보다 14.1%p 뒤처져 2001년 이후 가장 큰 분기 격차가 될 수 있다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133397276068356340",
+      "media": [
+        "https://pbs.twimg.com/media/HZtZg5_WcAAcJvt.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 165917,
+      "likes": 716
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-16 17:31",
+      "text": "Global investors remain heavily invested:\n\nGlobal managers’ cash allocation fell -0.1 percentage point MoM, to 3.6%, its lowest since August 2026, according to a BofA survey from December 4th to 10th, covering 161 participants overseeing $464 billion in assets.\n\nThis marks the 6th consecutive month with cash allocations below 4.0%.\n\nTo put this into perspective, cash levels below 3.5% have occurred only in 5 months since 1998.\n\nFurthermore, fund managers increased their equity allocations by +10 percentage points, to a net 51% overweight, or ~1 standard deviation above the long-term average.\n\nAt the same time, the investor sentiment gauge rose +0.5 points, to 6.8, posting its first monthly increase in 4 months.\n\nGlobal fund managers are still extremely bullish.",
+      "ko": "BofA 12월 설문에서 글로벌 펀드매니저 현금 비중이 3.6%로 2026년 8월 이후 최저이며 6개월 연속 4% 아래라는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133329265529659886",
+      "media": [
+        "https://pbs.twimg.com/media/HZqhNNBXoAA0zbw.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 140924,
+      "likes": 507
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 08:32",
+      "text": "BREAKING: The European Central Bank raises interest rates by 25 basis points to 2.75%, marking its third rate hike of 2026.\n\nThe ECB now expects inflation to average 3.1% in both 2026 and 2027, with inflation not returning to its 2% target until 2029.\n\nHigher for longer continues in Europe.",
+      "ko": "유럽중앙은행(ECB)이 기준금리를 0.25%p 올려 2.75%로 만들었고 올해 세 번째 인상이며, 물가가 2029년에야 목표 2%로 돌아갈 것으로 본다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133555829475348788",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 219614,
+      "likes": 2296
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널 연준 담당 기자(닉 티미라오스)",
+      "time_et": "2026-12-17 07:39",
+      "text": "Cleveland Fed President Beth Hammack says she's worrying about \"an inflationary mindset\" taking hold: \"I expect the Committee will need to raise rates a few more times in 2027.\" https://t.co/BZBup46o0a",
+      "ko": "해맥 클리블랜드 연은 총재가 '인플레이션 심리'가 굳어질까 걱정하며 2027년에 금리를 몇 차례 더 올려야 할 것이라고 말했다는 글입니다.",
+      "url": "https://x.com/NickTimiraos/status/2133542656269865385",
+      "media": [
+        "https://pbs.twimg.com/media/HZvdu1nXQAA3R4C.png",
+        "https://pbs.twimg.com/media/HZvdu1zW0AAn5bY.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 84283,
+      "likes": 347
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-16 20:05",
+      "text": "BREAKING: US Treasuries held in Fed custody for foreign official institutions are down to $2.52 trillion, the lowest amount since October 2010.\n\nThis measures the value of US Treasury securities held in custody accounts at the Federal Reserve on behalf of foreign central banks, governments, and other official institutions.\n\nSince August, these Treasury holdings have declined by -$131 billion.\n\nThey are now -$617 billion below the March 2021 peak of $3.13 trillion.\n\nThis comes as foreign central banks continue to diversify away from US Treasuries, with some institutions also shifting holdings to alternative custodians.\n\nForeign official demand for US government debt is weakening.",
+      "ko": "연준이 외국 공적기관을 위해 보관 중인 미국 국채가 2.52조 달러로 2010년 10월 이후 가장 적다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133367861531795748",
+      "media": [
+        "https://pbs.twimg.com/media/HZqg6-JXkAA8ktU.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 184036,
+      "likes": 1040
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터·차트 회사(바차트)",
+      "time_et": "2026-12-16 18:24",
+      "text": "U.S. Dollar Index $DXY breakout alert 🚨 Now above the 106 resistance level 👀 https://t.co/Blvme8cHLD",
+      "ko": "달러인덱스(DXY)가 저항선인 106을 넘어 돌파했다는 차트 글입니다.",
+      "url": "https://x.com/Barchart/status/2133342646823166119",
+      "media": [
+        "https://pbs.twimg.com/media/HZsn1ROWMAAyRvy.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 133186,
+      "likes": 1452
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트(제로헤지)",
+      "time_et": "2026-12-17 12:03",
+      "text": "McElligott: Dealers are short about $4.6 billion of S&P gamma, among the most negative readings in Nomura's history going back to 2019, which is why the index has been, as he puts it, \"trading like a drunken sailor\" for more than a month: dealers sell when it falls and buy when https://t.co/Le5Uu1bm7j",
+      "ko": "노무라 맥엘리곳이 딜러들의 S&P 감마 숏(하락 시 팔고 상승 시 사는 포지션)이 약 46억 달러로 2019년 이후 가장 큰 편이라 지수가 크게 흔들린다고 분석했다는 글입니다.",
+      "url": "https://x.com/zerohedge/status/2133609142484959421",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 73149,
+      "likes": 191
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 흐름 뉴스 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-17 12:17",
+      "text": "BTIG's Jonathan Krinsky says the S&P 500 hasn't bottomed yet and could fall to 6,600 before finding a durable low.",
+      "ko": "BTIG 크린스키가 S&P500이 아직 바닥이 아니며 6,600까지 내려간 뒤 바닥을 잡을 수 있다고 말했다는 글입니다.",
+      "url": "https://x.com/unusual_whales/status/2133612436951290335",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 85664,
+      "likes": 190
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트(제로헤지)",
+      "time_et": "2026-12-17 12:20",
+      "text": "Record Shorts, Record Puts, Half The Cost Of Mining: JPMorgan Finds Real Capitulation In Bitcoin https://t.co/7mI5Le6BiO",
+      "ko": "JP모건이 비트코인에서 기록적인 공매도·풋옵션과 채굴 원가의 절반 수준 가격을 근거로 진짜 투매(항복)가 나타났다고 봤다는 기사 글입니다.",
+      "url": "https://x.com/zerohedge/status/2133613242102501638",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 55451,
+      "likes": 127
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터·차트 회사(바차트)",
+      "time_et": "2026-12-16 18:46",
+      "text": "BREAKING 🚨: Housing Market\n\nLennar $LEN, the 2nd largest homebuilder in the United States, plunges to its lowest price since June 2022 📉 🏡 https://t.co/lF5m4Yqo8Y",
+      "ko": "미국 2위 주택건설사 레나 주가가 2022년 6월 이후 최저로 떨어졌다는 글입니다.",
+      "url": "https://x.com/Barchart/status/2133348102664863956",
+      "media": [
+        "https://pbs.twimg.com/media/HZssy0dWcAAFkCN.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 71770,
+      "likes": 1259
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트(제로헤지)",
+      "time_et": "2026-12-17 10:02",
+      "text": "Pending home sales -0.6% MoM, Exp. 0.0%, Last -4.5%\n\nPending home sales -16.4% YoY, Exp. -16.3%, Last -16.9%",
+      "ko": "미국 잠정 주택판매가 전월 대비 -0.6%로 예상(0.0%)보다 나빴고 전년 대비 -16.4%라는 지표 글입니다.",
+      "url": "https://x.com/zerohedge/status/2133578679565332689",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 68258,
+      "likes": 334
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트(제로헤지)",
+      "time_et": "2026-12-17 11:05",
+      "text": "Iran Hits At Least 8 Oil Tankers In 24 Hours, A Single-Day Record Since War Began https://t.co/lXTNes5AHA",
+      "ko": "이란이 24시간 동안 유조선 최소 8척을 공격해 전쟁 시작 이후 하루 최다 기록이라는 기사 글입니다.",
+      "url": "https://x.com/zerohedge/status/2133594364286832652",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 84486,
+      "likes": 721
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 흐름 뉴스 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-17 11:04",
+      "text": "The US House approves legilsation that would bar Chinese-made cars from the American market.",
+      "ko": "미국 하원이 중국산 자동차의 미국 시장 판매를 막는 법안을 통과시켰다는 글입니다.",
+      "url": "https://x.com/unusual_whales/status/2133594129997484164",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 94062,
+      "likes": 188
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "실시간 시장 속보 계정(월터 블룸버그)",
+      "time_et": "2026-12-17 12:21",
+      "text": "$MSFT  - MICROSOFT WITHHELD COPILOT FIGURE AFTER SEAT GROWTH SLOWED SHARPLY - THE INFORMATION",
+      "ko": "마이크로소프트가 코파일럿 유료 좌석 증가세가 크게 둔화되자 관련 수치를 공개하지 않았다는 디인포메이션 보도 속보입니다.",
+      "url": "https://x.com/DeItaone/status/2133613573914214426",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 98668,
+      "likes": 269
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 10:55",
+      "text": "BREAKING: In a 415-5 vote, the US House of Representatives has voted to override President Trump's veto of the Epstein Files Transparency Act II.\n\nThe Senate, which initially passed the bill by unanimous consent on December 2nd, is now set to vote on overriding Trump's veto.",
+      "ko": "미국 하원이 415대 5로 엡스타인 파일 공개법 2에 대한 트럼프 대통령의 거부권을 뒤집었다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133591907980997110",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 684470,
+      "likes": 14593
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 13:56",
+      "text": "BREAKING: The US Senate officially votes to override President Trump's veto of the Epstein Files Transparency Act II.\n\nWith both the US House and Senate voting to override the veto, the bill will now become law and President Trump cannot veto it again.\n\nThis marks the first",
+      "ko": "상원도 거부권 무효화에 찬성해 엡스타인 파일 공개법 2가 법률이 되며 트럼프 대통령이 다시 거부할 수 없게 됐다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133637422634131534",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 361281,
+      "likes": 8208
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 08:21",
+      "text": "BREAKING: President Trump says he will veto the Epstein Files Transparency Act II “again and again” and calls it an “unconstitutional bill.” https://t.co/OoPZXuNM2x",
+      "ko": "트럼프 대통령이 엡스타인 파일 공개법 2를 '위헌'이라며 '몇 번이고' 거부하겠다고 말했다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133553128813605286",
+      "media": [
+        "https://pbs.twimg.com/media/HZvnQx3W0AAB7mr.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 703125,
+      "likes": 3561
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 흐름 뉴스 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-17 14:10",
+      "text": "BREAKING: The Epstein Files Transparency Act II is now law.\n\nSurvivors, state AGs and members of Congress can now sue the DOJ to force release of the full, unredacted files.",
+      "ko": "엡스타인 파일 공개법 2가 법률이 되어 피해자·주 검찰총장·의원들이 법무부를 상대로 파일 전체 공개를 요구하는 소송을 낼 수 있게 됐다는 글입니다.",
+      "url": "https://x.com/unusual_whales/status/2133640943282934021",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 326516,
+      "likes": 15197
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 뉴스 계정(월스트리트 엔진)",
+      "time_et": "2026-12-17 13:50",
+      "text": "$NVDA is proposing multiyear revenue-sharing deals with cloud providers for its Vera Rubin 200 chips, while retaining ownership of the servers overseas.\n\nUnder the proposed terms:\n- Nvidia keeps the first ~$5 per GPU hour\n- Cloud providers keep revenue btwn $5 and $8/hr\n- Revenue https://t.co/QVdE3Ac51Q",
+      "ko": "엔비디아가 베라 루빈 200 칩에 대해 서버 소유권은 유지하면서 클라우드 업체와 GPU 시간당 매출을 나누는 다년 계약을 제안하고 있다는 글입니다(첫 약 5달러는 엔비디아 몫).",
+      "url": "https://x.com/wallstengine/status/2133636012090028214",
+      "media": [
+        "https://pbs.twimg.com/media/HZwyLbVaYAE2pfT.png",
+        "https://pbs.twimg.com/media/HZwyLbTa4AANpWE.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 48528,
+      "likes": 553
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "CFA·CMT 시장 분석가(마이크 자카디)",
+      "time_et": "2026-12-17 15:21",
+      "text": "$NVDA +12%\n\nDouble the returns of $TSM $SKHY when scanning the global mega-cap space\n$AMD an 11% pop @finviz_com https://t.co/JN5JdTI8Nd",
+      "ko": "엔비디아가 12% 올라 글로벌 초대형주 중 TSMC·SK하이닉스 상승률의 두 배이고 AMD도 11% 올랐다는 차트 글입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2133658763676537188",
+      "media": [
+        "https://pbs.twimg.com/media/HZxHVtBWQAA-x4U.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 1616,
+      "likes": 11
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "CFA·CMT 시장 분석가(마이크 자카디)",
+      "time_et": "2026-12-17 15:14",
+      "text": "$SOX +8% .. aims for the best settle since Nov 13 https://t.co/DsOIiYPKO2",
+      "ko": "반도체지수(SOX)가 8% 올라 11월 13일 이후 가장 높은 종가를 노린다는 차트 글입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2133657168893096121",
+      "media": [
+        "https://pbs.twimg.com/media/HZxF440WIAAkdm_.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 1601,
+      "likes": 5
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신",
+      "time_et": "2026-12-17 14:50",
+      "text": "Micron deepens US chipmaking push with $25 billion New York investment https://t.co/rnsMbyOFmJ",
+      "ko": "마이크론이 뉴욕주에 250억 달러를 추가 투자해 미국 내 반도체 생산을 늘린다는 로이터 기사 글입니다.",
+      "url": "https://x.com/Reuters/status/2133650965194494211",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 24729,
+      "likes": 16
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "실적 발표 요약 계정(더 트랜스크립트)",
+      "time_et": "2026-12-17 13:44",
+      "text": "Micron reporting after hours\n\n$MU https://t.co/uOXTetQvJz",
+      "ko": "마이크론이 오늘(12/17) 장 마감 후 실적을 발표한다는 글입니다.",
+      "url": "https://x.com/TheTranscript_/status/2133634471517736986",
+      "media": [
+        "https://pbs.twimg.com/tweet_video_thumb/HZwxPQ4WsAAhSOx.jpg"
+      ],
+      "media_note": "영상·GIF 포함 1개(미리보기 이미지 주소)",
+      "views": 4279,
+      "likes": 48
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 뉴스 계정(월스트리트 엔진)",
+      "time_et": "2026-12-17 14:41",
+      "text": "HERE ARE $META'S PRIORITIES FOR 2027:\n\n1. Launch Muse for Enterprise, an AI assistant for large companies, in the first half of 2027.\n\n2. Train an AI model \"in the same class as today's leaders.\"\n\n3. Bring Muse and Meta AI to WhatsApp, followed by third-party business AI agents. https://t.co/e7C8XLQNqc",
+      "ko": "메타의 2027년 우선순위로 기업용 AI 비서 '뮤즈 포 엔터프라이즈' 출시, 선두급 AI 모델 훈련, 왓츠앱에 AI 탑재가 꼽혔다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133648758344925234",
+      "media": [
+        "https://pbs.twimg.com/media/HZw-L2JawAAEHep.png",
+        "https://pbs.twimg.com/media/HZw-L2IbYAAXvOL.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 17825,
+      "likes": 196
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 뉴스 계정(월스트리트 엔진)",
+      "time_et": "2026-12-17 12:32",
+      "text": "OpenAI is hiring for an investor relations role to build and lead its retail investor program ahead of an expected 2027 IPO, CNBC reports.\n\nThe role pays $293,000–$325,000 annually, plus equity. https://t.co/uxo1gO4s17",
+      "ko": "오픈AI가 2027년 상장을 앞두고 개인 투자자 담당 IR(투자자 관계) 책임자를 뽑고 있다는 CNBC 보도 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133616278174925258",
+      "media": [
+        "https://pbs.twimg.com/media/HZwgsE7aIAApx-d.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 21439,
+      "likes": 120
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 뉴스 계정(월스트리트 엔진)",
+      "time_et": "2026-12-17 10:59",
+      "text": "FERC 🇺🇸 has approved Energy Transfer’s 17.8-mile Green Chile natural gas pipeline, which will supply Oracle’s $ORCL $165 billion Project Jupiter data center in New Mexico, built for OpenAI.\n\nThe pipeline can carry up to 400 million cubic feet of natural gas per day. https://t.co/ogThzWTDEM",
+      "ko": "미 연방에너지규제위원회(FERC)가 오라클의 1,650억 달러 '프로젝트 주피터' 데이터센터(오픈AI용)에 천연가스를 공급할 파이프라인을 승인했다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133592942871027869",
+      "media": [
+        "https://pbs.twimg.com/media/HZwLdFIawAA8DUT.png",
+        "https://pbs.twimg.com/media/HZwLdFOb0AIj13y.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 46383,
+      "likes": 438
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터·차트 회사(바차트)",
+      "time_et": "2026-12-16 15:24",
+      "text": "JUST IN 🚨: Nvidia $NVDA has fallen to its 3rd most oversold level in history on the monthly chart 👀 The only 2 times it was more oversold were during the bursting of the Dot Com Bubble and the Global Financial Crisis 👻 https://t.co/myD0FHeuvW",
+      "ko": "엔비디아가 월봉 기준 역사상 세 번째로 과매도 상태까지 떨어졌으며 더 심했던 때는 닷컴 버블 붕괴와 금융위기뿐이라는 차트 글입니다(12/16 장 마감 무렵 글).",
+      "url": "https://x.com/Barchart/status/2133297130513068252",
+      "media": [
+        "https://pbs.twimg.com/media/HZr-b3nXAAA-fKt.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 52571,
+      "likes": 747
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "CFA·CMT 시장 분석가(마이크 자카디)",
+      "time_et": "2026-12-17 13:55",
+      "text": "$TLT LoD, $SPY near HoD, $VIX closer to 20 than 21\n\nAll 11 S&P 500 sector ETFs are green\n\n$NVDA +11.5% https://t.co/HJVqTtSfK5",
+      "ko": "장기국채 ETF(TLT)는 장중 최저, SPY는 장중 최고 근처, VIX는 20 근처이며 S&P500 11개 업종 ETF가 모두 올랐다는 글입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2133637186813575276",
+      "media": [
+        "https://pbs.twimg.com/media/HZwztxjXEAI1TdJ.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 2783,
+      "likes": 8
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "러트닉 상무장관 증언 중 엔비디아가 +11%, 나스닥100이 +4% 가까이 오르며 하루에 미국 증시 시가총액이 약 2조 달러 늘어난 12/17 장의 핵심 장면입니다.",
+      "조회 279천+, 좋아요 2542의 시장 분석 계정 글이고 이미지 2장이 붙어 있어 영상 장면으로 쓰기 좋습니다."
+    ]
+  }
+}
