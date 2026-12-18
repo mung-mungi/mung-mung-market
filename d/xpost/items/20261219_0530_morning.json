@@ -1,0 +1,745 @@
+{
+  "req": "12/19(토) 05:30 KST 1차 수집 — 12/17(목) 장후 실적(마이크론 +366% 매출·자사주 $360억 확대·2027 HBM 매진·NAND 둔화, 나이키 매출 부진·채용 동결) 및 12/18(금) 뉴욕장(미 동부 15:30 기준, 장 마감 전): S&P 500 7,300 돌파·나스닥100 +7%·엔비디아 $140 돌파·반도체 2일 +14%, 앤트로픽 시총 $1.9조 사상 최고가, 구글 제미나이 헬륨·오픈AI GPT-Live-1.2·아마존 휴머노이드, 연준 1월 금리 인상 확률 85%·BOJ 금리 인상·중국 10년물 사상 최저 1.48%·트럼프 사임 확률 33.4% — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-19T05:35:51+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 11:47",
+      "text": "BREAKING: The S&P 500 rises above 7,300 for the first time since December 4th, now up +1.4% today.\n\nThe Nasdaq 100 extends gains to +7% from its low seen 48 hours ago. https://t.co/kyU5vqGS13 https://t.co/2MzBqqVUZn",
+      "ko": "S&P 500이 12월 4일 이후 처음으로 7,300선을 돌파해 당일 1.4% 상승했고, 나스닥100은 48시간 전 저점 대비 7% 반등했다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133967275057418604",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1dhGMWYAEthp7.png",
+        "https://pbs.twimg.com/media/HZ1dk5zXwAA3E8G.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 134554,
+      "likes": 1989
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 15:17",
+      "text": "BREAKING: Nvidia stock, $NVDA, extends gains to trade above $140/share, now up +20% from Tuesday’s low.\n\nThat’s +$670 billion in market cap since Tuesday’s low. https://t.co/fPhgSG6S4x",
+      "ko": "엔비디아(NVDA) 주가가 140달러를 넘기며 화요일 저점 대비 20% 급반등했고, 저점 이후 시가총액이 6,700억 달러 늘었다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134020160017309732",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2QBl8XwAAdri-.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 50991,
+      "likes": 547
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 16:14",
+      "text": "BREAKING: Micron, $MU, increases its share buyback authorization by +$36 billion, crushing expectations of +$15 billion.\n\nIn other words, Micron just increased buybacks by more than 2.5 times the total quarterly revenue they were doing last year at this time.\n\nAnother sign the AI buildout is in full swing.",
+      "ko": "마이크론(MU)이 자사주 매입 한도를 시장 예상(150억 달러)을 크게 웃도는 360억 달러 추가 확대하며 AI 투자 열기를 재확인했다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133672094290571607",
+      "media": [],
+      "media_note": "없음",
+      "views": 380746,
+      "likes": 4510
+    },
+    {
+      "author": "App Economy Insights",
+      "handle": "@EconomyApp",
+      "role": "기업 실적 인포그래픽 계정(EconomyApp)",
+      "time_et": "2026-12-18 01:30",
+      "text": "$MU Micron Q1 FY27 (Nov. quarter).\n\n• Revenue +366% Y/Y to $63.6B ($1.5B beat).\n☁️ Cloud Memory +296% Y/Y.\n⚙️ Core Data Center +778% Y/Y.\n📱 Mobile & Client +217% Y/Y.\n🛞 Auto & Embedded +384% Y/Y.\n• Non-GAAP EPS $39.93 ($1.49 beat). https://t.co/IEsmarCg21",
+      "ko": "마이크론(MU) 2027회계연도 1분기 매출이 전년 대비 366% 급증한 636억 달러로 예상치를 15억 달러 웃돌았고, 코어 데이터센터 매출이 778% 늘었다는 실적 요약 차트입니다.",
+      "url": "https://x.com/EconomyApp/status/2133812118076178863",
+      "media": [
+        "https://pbs.twimg.com/media/HZzRVoEWIAApn8q.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 40533,
+      "likes": 566
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시·실적 속보 계정(StockMKTNewz)",
+      "time_et": "2026-12-18 09:59",
+      "text": "Micron's $MU Q1 Income Statement visualized https://t.co/bq19OQmzsY",
+      "ko": "마이크론(MU) 2027회계연도 1분기 손익계산서를 시각화한 차트입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2133940312381043064",
+      "media": [
+        "https://pbs.twimg.com/media/HZzRVoEWIAApn8q.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 23068,
+      "likes": 118
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시·실적 속보 계정(StockMKTNewz)",
+      "time_et": "2026-12-17 16:34",
+      "text": "MICRON $MU BOUGHT BACK ABOUT $19 BILLION OF ITS OWN STOCK OVER THE LAST WEEK\n\nIts buyback restriction ended Dec 9, and Micron says it has repurchased about $19B since then, per its earnings remarks https://t.co/Hcfol3oU4A",
+      "ko": "마이크론(MU)이 12월 9일 자사주 매입 제한 해제 이후 최근 일주일 사이에만 약 190억 달러 규모의 자사주를 사들였다는 글입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2133677201828581604",
+      "media": [
+        "https://pbs.twimg.com/media/HZxYGzsXAAABZoj.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 68273,
+      "likes": 889
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시·실적 속보 계정(StockMKTNewz)",
+      "time_et": "2026-12-17 16:37",
+      "text": "MICRON $MU SAYS ITS HBM MEMORY IS ALREADY SOLD OUT FOR ALL OF 2027\n\nHBM is the high-bandwidth memory that sits next to AI chips like Nvidia's GPUs. Micron says pricing and volumes for 2027 are already finalized, per its earnings remarks.\n\nHere's what else it said:\n\n- It expects the HBM market to triple in 2027 to approaching $200B\n- HBM4 is ramping, and HBM4 shipments should pass HBM3E in early 2027\n- Its next version, HBM4E, is already sampling with customers\n- Demand from its strategic customers is above available supply in 2027 and 2028\n- HBM will keep slowing overall DRAM supply growth in 2027 and 2028",
+      "ko": "마이크론(MU)이 AI 칩에 들어가는 고대역폭메모리(HBM)의 2027년 물량이 이미 전량 매진됐다고 밝혔다는 글입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2133677986368901127",
+      "media": [
+        "https://pbs.twimg.com/media/HZxY0Y4WcAALnrR.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 38472,
+      "likes": 369
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-17 16:18",
+      "text": "MICRON $MU EXPECTS THE GLOBAL MARKET FOR HBM, THE STACKED CHIPS USED WITH AI PROCESSORS, TO TRIPLE FROM A YEAR EARLIER IN 2027 & REACH CLOSE TO $200B",
+      "ko": "마이크론(MU)이 글로벌 HBM 시장 규모가 2027년에 전년 대비 3배 성장해 2,000억 달러에 육박할 것으로 전망했다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133673127095996834",
+      "media": [],
+      "media_note": "없음",
+      "views": 31957,
+      "likes": 311
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-17 17:36",
+      "text": "MICRON $MU SAYS MEMORY PRICES IN THE MARKET ARE NOW ABOVE THE PRICE CEILINGS IN ITS LONG-TERM CUSTOMER DEALS\n\nNEW DEALS CARRY EVEN HIGHER FLOORS & CEILINGS, & CUSTOMERS ARE ASKING FOR MORE DRAM & HBM\n\n\"WE DO NOT SEE WHEN SUPPLY CATCHES UP WITH DEMAND.\"",
+      "ko": "마이크론(MU)이 현재 시장 메모리 가격이 장기 공급 계약의 상한선을 웃돌고 있으며, 신규 계약은 더 높은 하한·상한가로 체결되고 있다고 밝혔다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133692786293789064",
+      "media": [],
+      "media_note": "없음",
+      "views": 109556,
+      "likes": 1014
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-17 16:21",
+      "text": "MICRON $MU HAS ABOUT $172B OF CONTRACTED FUTURE REVENUE STILL TO BE BOOKED; UP FROM ABOUT $150B LAST QTR.",
+      "ko": "마이크론(MU)의 향후 매출로 인식될 장기 계약 수주잔고가 직전 분기 1,500억 달러에서 약 1,720억 달러로 늘었다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133673854430302414",
+      "media": [],
+      "media_note": "없음",
+      "views": 29886,
+      "likes": 275
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-17 16:35",
+      "text": "Micron $MU CEO: \"In calendar 2026, we expect total DRAM and NAND industry revenue to be approximately $1 TRILLION, which is projected to be more than 50% of the semiconductor industry.\"",
+      "ko": "마이크론(MU) CEO가 2026년 글로벌 DRAM·NAND 메모리 산업 총매출이 약 1조 달러로 전체 반도체 산업의 50%를 넘을 것으로 전망했다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133677528049234393",
+      "media": [],
+      "media_note": "없음",
+      "views": 40621,
+      "likes": 311
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-17 17:29",
+      "text": "Micron CEO says export controls, licensing restrictions & weak consumer demand in China are hitting NAND harder than DRAM.\n\nNote: NAND accounts for nearly 100% of $SNDK’s revenue and 26% of $MU’s revenue. https://t.co/bIO6xbZWUi",
+      "ko": "마이크론 CEO가 수출 통제와 라이선스 제한, 중국 소비 둔화가 DRAM보다 NAND에 더 큰 타격을 주고 있다고 밝혔다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133690971611435469",
+      "media": [
+        "https://pbs.twimg.com/media/HZxkXf7bkAEkGaO.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 128149,
+      "likes": 691
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 10:10",
+      "text": "Sandisk $SNDK -10%\n\nFollowing $MU’s earnings call, where it said export controls, data center regulations & financing and weak consumer demand are hitting NAND demand harder than DRAM.\n\nMicron no longer expects NAND supply shortages to worsen in 2027-28 vs. 2026. https://t.co/OGJzV9HXRx https://t.co/TszHSrjwSa",
+      "ko": "마이크론 어닝콜에서 NAND 수요 둔화 및 2027~2028년 공급 부족 완화 전망이 나오면서 샌디스크(SNDK) 주가가 10% 하락했다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133942980813975690",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1Jy2oa0AAI4xN.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 48156,
+      "likes": 218
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 차트·시장 데이터 플랫폼(Barchart)",
+      "time_et": "2026-12-18 14:24",
+      "text": "Semiconductor Stocks rallied more than 14% over Wednesday and Thursday, the largest 2-day gain in 24 years 📈 📈 https://t.co/tFnkXivOiw",
+      "ko": "반도체주가 수요일과 목요일 이틀 동안 14% 넘게 급등해 24년 만에 최대 2거래일 상승률을 기록했다는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134006901226483872",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2D99dWUAAwzHU.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 17635,
+      "likes": 155
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 11:12",
+      "text": "BREAKING: Anthropic, $ANT, surges to a fresh record high, now up +73% from its IPO price and +97% from its November 25th low.\n\nThe company is now worth a record $1.9 trillion. https://t.co/k2r2MPRiaM",
+      "ko": "앤트로픽(ANT)이 공모가 대비 73%, 11월 25일 저점 대비 97% 올라 사상 최고가를 경신하며 시가총액 1조 9,000억 달러를 돌파했다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133958521683399000",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1X9xCXQAAYm1o.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 326687,
+      "likes": 3546
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 수급·시장 속보 계정(Unusual Whales)",
+      "time_et": "2026-12-18 10:17",
+      "text": "Anthropic, $ANT, CEO Dario Amodei says the company could have released Mythos to everyone and \"crushed\" its competitors:\n\n\"That thing would have been minting money... We chose not to.\"",
+      "ko": "앤트로픽(ANT) 다리오 아모데이 CEO가 미소스(Mythos) 모델을 전면 공개해 경쟁사를 압도하고 큰돈을 벌 수도 있었지만 그렇게 하지 않기로 결정했다고 밝혔다는 글입니다.",
+      "url": "https://x.com/unusual_whales/status/2133944625912221711",
+      "media": [],
+      "media_note": "없음",
+      "views": 381068,
+      "likes": 1468
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 수급·시장 속보 계정(Unusual Whales)",
+      "time_et": "2026-12-18 09:17",
+      "text": "Anthropic says its Claude AI agents produced tens of thousands of possible biology discoveries in 2 months, per Fortune.\n\nIt's offering scientists up to $100 million to test them in the lab.",
+      "ko": "앤트로픽이 클로드 AI 에이전트로 두 달 만에 수만 건의 생물학 연구 후보를 도출했으며, 과학자들의 실험 검증에 최대 1억 달러를 지원한다는 글입니다.",
+      "url": "https://x.com/unusual_whales/status/2133929526535336417",
+      "media": [],
+      "media_note": "없음",
+      "views": 153679,
+      "likes": 1207
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 13:25",
+      "text": "Nvidia could make about TWICE as much money renting out its AI chips for 5 years as it would selling them outright, under base-case assumptions.\n\nTake a 1GW data center with about 256,000 Vera Rubin GPUs. Here's how it plays out.\n\nIF $NVDA SELLS THE GPUS\n- Selling price: $27.7B\n- Hardware cost: $7.8B\n- Gross profit: $20B (72% margin)\n- After-tax profit: $16.8B\n\nIF NVIDIA RENTS THEM OUT\n- 5-year discounted FCF: about $32.7B\n\nUnder the proposed revenue-sharing model, Nvidia would keep ownership of the servers, collect the first $5 per GPU-hour, give cloud providers the next $3 and split anything above $8 equally.\n\nAt a rental rate of $16 per GPU-hour, Nvidia collects $9. At 80% utilization, that's about $63,000 a year per GPU, or $16.2B in year one.\n\nAssuming rental prices fall 10% a year, free cash flow after operating costs and taxes:\n\n- Year 1: $12.5B\n- Year 2: $11.4B\n- Year 3: $10.4B\n- Year 4: $9.5B\n- Year 5: $8.7B\n\nThat's $52.5B over five years. Subtract the $7.8B hardware cost and discount at 10%, and it's worth about $32.7B today, nearly double the $16.8B from a sale. Renting passes selling in year three.\n\nThe big swing factor is the rental price:\n- $11 per GPU-hour: $22.3B (1.3x)\n- $16: $32.7B (about 2x)\n- $26: $54.2B (3.2x)\n\nNvidia also gets paid first. Even if the rental price halves from $16 to $8 an hour, Nvidia's share only drops from $9 to $5. The cloud provider's share drops from $7 to $3.\n\nNote: These are estimates, not Nvidia figures. The selling price assumes about 3,557 racks at roughly $7.8M each, based on industry estimates. Hardware cost assumes a 72% gross margin, in line with Nvidia's guidance. Also assumed: a 16% tax rate, operating costs at 10% of rental revenue, and no resale value for the hardware after five years.",
+      "ko": "엔비디아가 AI 칩을 일시불로 파는 것보다 5년간 임대(렌탈)할 경우 기본 가정 기준 약 2배의 수익을 올릴 수 있다는 분석 차트입니다.",
+      "url": "https://x.com/wallstengine/status/2133992022289912180",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1wCkVa8AAsvyJ.png",
+        "https://pbs.twimg.com/media/HZ1wCkUaMAAJ62E.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 57811,
+      "likes": 499
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 08:34",
+      "text": "Nvidia is asking neoclouds to vet their customers’ customers, per CNBC. \n\n1. Report known or suspected U.S. export control violations to $NVDA\n2. Must Verify who ultimately accesses their computing power\n3. Must Keep records of these checks & provide them to Nvidia on request https://t.co/UXAsEbIBrm",
+      "ko": "엔비디아가 네오클라우드 업체들에 최종 고객의 고객까지 검증하고 미국 수출 통제 위반 의심 사례를 보고하도록 요구하고 있다는 CNBC 보도 정리입니다.",
+      "url": "https://x.com/wallstengine/status/2133918940208493032",
+      "media": [
+        "https://pbs.twimg.com/media/HZ0y-R4aIAAn-ty.png",
+        "https://pbs.twimg.com/media/HZ0y-XsbcAAWbYM.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 37410,
+      "likes": 271
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융 속보 와이어 계정(Walter Bloomberg)",
+      "time_et": "2026-12-18 13:07",
+      "text": "$NVDA  - U.S. EXPANDS AI CHIP BLACKLIST, TARGETING MEGASPEED\n\nThe Trump administration has blacklisted Megaspeed's Indonesian affiliate and dozens of other firms, Bloomberg reports.\n\nThe restrictions target companies across China, Singapore, Malaysia, Brazil and other countries, limiting access to advanced U.S. AI chips.\n\nMegaspeed was already blacklisted last month amid investigations into suspected Nvidia chip smuggling to China.\n\nThe move increases scrutiny of Nvidia's global supply chain and export compliance.",
+      "ko": "미국 트럼프 행정부가 엔비디아 칩 밀수 의혹과 관련해 메가스피드(Megaspeed) 인도네시아 법인을 포함한 수십 개 업체를 수출 통제 블랙리스트에 추가했다는 글입니다.",
+      "url": "https://x.com/DeItaone/status/2133987544903684192",
+      "media": [],
+      "media_note": "없음",
+      "views": 87892,
+      "likes": 178
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "글로벌 통신사(로이터)",
+      "time_et": "2026-12-18 09:50",
+      "text": "EXCLUSIVE: US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say https://t.co/UARXcLHj1C",
+      "ko": "미국 법무부가 엔비디아 칩 밀수 수사와 관련해 러트닉 상무장관 측근에 대한 조사를 추진했다는 로이터 단독 보도입니다.",
+      "url": "https://x.com/Reuters/status/2133937876324819210",
+      "media": [],
+      "media_note": "없음",
+      "views": 37959,
+      "likes": 107
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 11:24",
+      "text": "$GOOGL LAUNCHED GEMINI HELIUM, PRICED 25% BELOW COMPARABLE MODELS FROM OPENAI & ANTHROPIC\n\nGoogle’s internal tests vs. Hydroge\n• 20-30% lower costs on some coding tasks\n• Up to 2x faster coding steps\n• Developers canceled or undid edits 40% less often\n\nHelium replaces Gemini Hydrogen just a month after its debut and is designed for high-volume coding and complex office tasks, CNBC reports.\n\nIt scored 55 on the Artificial Analysis Intelligence Index vs. Hydrogen’s 50, while requiring over 40% fewer output tokens to match its predecessor’s peak performance.\n\nInside Antigravity, Google’s AI coding platform, a larger model plans the project while multiple Helium agents work in parallel to fix bugs and review code.\n\nGoogle is rolling out Helium to developers and paying users across Gemini, Search and Workspace, along with some free Gemini users.",
+      "ko": "구글(GOOGL)이 오픈AI·앤트로픽 동급 모델보다 25% 저렴하고 코딩 비용을 20~30% 낮추는 제미나이 헬륨(Gemini Helium)을 출시했다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133961606082290015",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1aZhRaMAAWW94.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 35705,
+      "likes": 384
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 리서치 기관(SemiAnalysis)",
+      "time_et": "2026-12-18 14:00",
+      "text": "Google AI Ultra’s usage limit is worth $10,416 a month of Gemini Helium at API prices, 52x the $200 price.\n\nThat is level with ChatGPT Pro 200 on GPT-6.3 Astra ($10,474) and close to Claude Ultra on Opus 5.5 ($11,726). But Helium is far cheaper per token, so the same $200 buys about 72 billion tokens a month, vs. 29 billion of Opus 5.5 and 13 billion of GPT-6.3 Astra.\n\nThe cheaper plans: $521 a month on the $20 AI Pro plan and $2,608 on the $100 AI Ultra plan, both 26x. (1/2)🧵",
+      "ko": "구글 AI 울트라(월 200달러)의 제미나이 헬륨 사용 한도가 API 가격 기준 월 1만 416달러(구독료의 52배)에 달한다는 세미애널리시스 분석 차트입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2134000809830412641",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1-bYzW8AAxnd3.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 23708,
+      "likes": 266
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 11:13",
+      "text": "ChatGPT can now see what you see.\n\nOpenAI launched GPT-Live-1.2, letting users video chat with ChatGPT through their phone camera or by sharing their screen. It's now the default voice model for paid users.\n\nThe move puts it head-to-head with Google's Gemini Live. https://t.co/K8vX3TIZww",
+      "ko": "오픈AI가 스마트폰 카메라나 화면 공유로 실시간 영상 대화가 가능한 GPT-Live-1.2를 출시했다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133958913246827002",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133958267709857792/img/nNirSwLf8cZDQcOl.jpg"
+      ],
+      "media_note": "동영상 썸네일 1개",
+      "views": 25608,
+      "likes": 170
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 09:44",
+      "text": "AMAZON IS DEVELOPING A $50,000 HUMANOID ROBOT FOR HOUSEHOLD CHORES\n\nThe robot is called Sprout and is being developed by Fauna Robotics, a startup $AMZN acquired earlier this year.\n\nIt stands just 3.5 feet tall, weighs 50 pounds and has a soft body designed to make people feel more comfortable having a robot around the house.\n\nThe goal is for Sprout to eventually help with everyday tasks like tidying up, putting away groceries and even handling more complicated jobs like plumbing.\n\nFauna has already shipped hundreds of robots to customers including Nvidia, Disney, Georgia Tech and Princeton University, with plans to scale into the thousands.\n\nDuring a recent demo, Sprout climbed stairs, picked up toys, fetched a water bottle and danced. It also fell over several times and warned that its motors were overheating.\n\nThe robot still needs help from a human operator and currently costs $50,000. Fauna plans to bring that price down before making it available to consumers, which is still likely years away.\n\nSource: Bloomberg",
+      "ko": "아마존(AMZN)이 인수한 스타트업 파우나 로보틱스를 통해 가사용 5만 달러 휴머노이드 로봇 '스프라우트(Sprout)'를 개발 중이라는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133936454657016289",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133936279503155201/img/3o6S-9gIftclWplV.jpg"
+      ],
+      "media_note": "동영상 썸네일 1개",
+      "views": 136532,
+      "likes": 969
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 12:53",
+      "text": "Amazon has signed an agreement with Zipline to expand 30-minute drone delivery across the U.S. starting in 2027.\n\nZipline will operate primarily from smaller Amazon Now sites.\n\n$AMZN’s own Prime Air drones already operate in 13 states from larger fulfillment centers. https://t.co/9reMEalvGC",
+      "ko": "아마존이 2027년부터 미국 전역에서 30분 드론 배송을 확대하기 위해 드론 배송 업체 지플라인(Zipline)과 계약을 체결했다는 글입니다.",
+      "url": "https://x.com/wallstengine/status/2133984030081380563",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1k36ea8AAK1qd.png",
+        "https://pbs.twimg.com/media/HZ1k36abYAATzm5.png"
+      ],
+      "media_note": "이미지(차트·사진) 2개",
+      "views": 21513,
+      "likes": 182
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-18 09:51",
+      "text": "Tesla $TSLA shares are now up 13% for the week. https://t.co/Jw6ARms2kY",
+      "ko": "테슬라(TSLA) 주가가 이번 주 들어 13% 상승했다는 주가 차트입니다.",
+      "url": "https://x.com/wallstengine/status/2133938222455759022",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1FYIRbcAAG8bQ.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 20320,
+      "likes": 168
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-17 16:24",
+      "text": "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales.\n\nNike says sales declined in all of its major geographic markets.\n\nThe stock is now down -81% from its record high. https://t.co/Bz4oHvcSTI",
+      "ko": "나이키(NKE)가 북미 매출 8% 감소, 중화권 매출 29% 감소 등 전 지역 매출 부진을 발표하며 주가가 하락해 사상 최고가 대비 81% 떨어졌다는 글입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133674846479589546",
+      "media": [
+        "https://pbs.twimg.com/media/HZxV9vQXEAApbPi.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 649243,
+      "likes": 4103
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·실적 정리 계정(Wall St Engine)",
+      "time_et": "2026-12-17 16:15",
+      "text": "NIKE $NKE Q2’27 EARNINGS HIGHLIGHTS\n\n🔹 Revenue: $11.02B (Est. $11.09B) 🔴; -11% YoY\n🔹 EPS: $0.37 (Est. $0.38) 🔴\n🔹 Gross Margin: 40.8% (Est. 41.3%) 🔴; +20 bps YoY\n🔹 Net Income: $543M; -31% YoY\n\nFY27 Guide:\n🔹 Revenue: High-single-digit decline\n🔹 Adjusted diluted EPS: $1.15-$1.35\n🔹 Adjusted operating margin: ~6%\n🔹 Effective tax rate: Mid-20% range\n🔹 Shareholder returns through dividends: ~$2.4B\n\nRevenue by Channel:\n🔹 Wholesale: $6.59B; -12% YoY\n🔹 NIKE Direct: $4.22B; -9% YoY\n🔹 NIKE Digital: -13% YoY\n🔹 NIKE Stores: -4% YoY\n\nRevenue by Brand:\n🔹 NIKE Brand: $10.82B; -11% YoY\n🔹 Converse: $218M (Est. $242M) 🔴; -27% YoY\n\nRevenue by Geography:\n🔹 North America: $5.21B (Est. $5.13B) 🟢; -8% YoY\n🔹 EMEA: $2.98B (Est. $2.97B) 🟢; -12% YoY\n🔹 Greater China: $1.01B (Est. $1.08B) 🔴; -29% YoY\n🔹 APLA: $1.61B (Est. $1.65B) 🔴; -3% YoY\n\nOther Q2 Metrics:\n🔹 Inventories: $7.47B; -3% YoY\n🔹 Demand Creation: $1.15B; -10% YoY\n🔹 Tax Rate: 31.5%\n\nKey Updates:\n🔹 NIKE Direct: down 9% on a reported and currency-neutral basis; Digital decreased 13% and NIKE-owned stores 4%\n🔹 Gross margin expanded 20 bps, primarily due to lower product costs, lower tariffs in North America and supply chain initiatives; higher discounts partially offset gains\n🔹 Pace: approximately $2.5B annualized run-rate savings expected by fiscal 2031; approximately $1.3B in pre-tax implementation charges\n🔹 Returned approximately $617M to shareholders through dividends\n\nComments:\n🔸 “Consistent with the path we outlined at Investor Day, it will take time for that progress to show up in our overall results. We know we have significant work ahead to execute our strategy across our portfolio, strengthen marketplace health, earn consumer demand and build a better NIKE.”\n\n🔸 “While these actions will continue to pressure our near-term financial performance, we remain focused on disciplined execution, improving productivity and managing costs and investments to support sustainable, profitable growth over time.”",
+      "ko": "나이키(NKE) 2027회계연도 2분기 매출이 110억 2,000만 달러(-11% YoY), 주당순이익(EPS)이 0.37달러로 시장 예상치를 모두 밑돌았다는 실적 요약입니다.",
+      "url": "https://x.com/wallstengine/status/2133672499556540527",
+      "media": [
+        "https://pbs.twimg.com/media/HZxT1IFWMAACcwd.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 93914,
+      "likes": 305
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 13:29",
+      "text": "BREAKING: Nike, $NKE, is freezing hiring and cutting back on employee travel as the company struggles with declining sales, per Bloomberg.\n\nThis comes less than 24 hours after the company reported an -8% decline in North America revenue, a -29% decline in Greater China revenue, and sales declines across all of its major geographic markets.\n\nNike's CFO said the company expects to lose $4 billion in revenue over the next 12 months, while its competitors are \"gaining $5 billion in business.\"\n\nNike stock is now down -83% from its record high.",
+      "ko": "나이키(NKE)가 실적 부진 발표 하루 만에 채용을 동결하고 임직원 출장을 축소하기로 했다는 블룸버그 보도 정리입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133993071616438339",
+      "media": [],
+      "media_note": "없음",
+      "views": 282227,
+      "likes": 2156
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 차트·시장 데이터 플랫폼(Barchart)",
+      "time_et": "2026-12-18 15:03",
+      "text": "The odds of a January rate hike have now jumped to 85% 👀 https://t.co/wGMBLV93Gk",
+      "ko": "내년 1월 연준 기준금리 인상 확률이 85%까지 치솟았다는 예측시장 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134016661883629747",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2M2HFXEAAAWga.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 13507,
+      "likes": 121
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융 속보 와이어 계정(Walter Bloomberg)",
+      "time_et": "2026-12-18 09:30",
+      "text": "JANUARY FED HIKE ODDS HIT 81% AS AI BOOM FUELS INFLATION\n\nNew York Fed President John Williams signals further rate hikes, warning that massive AI investment is creating demand faster than productive capacity.\n\nPrediction market odds for January:\n🔸 25bps hike — 81%\n🔸 Hold rates — 18%\n🔸 Larger hike — 2%\n\nWilliams expects AI spending to remain strong through 2027 and warns that longer-term productivity gains could push the neutral interest rate higher.\n\nThe AI boom could keep interest rates higher for longer.",
+      "ko": "존 윌리엄스 뉴욕 연은 총재가 대규모 AI 투자가 생산능력보다 빠르게 수요를 자극해 인플레이션을 높이고 있다고 경고하며 1월 금리 인상 확률이 81%로 뛰었다는 글입니다.",
+      "url": "https://x.com/DeItaone/status/2133932915264295069",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1ArMCWAAEu4fZ.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 101867,
+      "likes": 215
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널(WSJ) 연준 전문 기자",
+      "time_et": "2026-12-18 08:45",
+      "text": "On CNBC, NY Fed President John Williams says he had expected to be able to serve 10 years as the bank's CEO. \"Those policies have been in place for a long time.\" \n\nThe Fed board is mulling an unusual procedural question over whether his prior service at the SF Fed should force him to retire a year sooner than expected, when he turns 65 next June: https://t.co/CZBfHg3mA4",
+      "ko": "존 윌리엄스 뉴욕 연은 총재가 CNBC 인터뷰에서 연은 총재 임기를 10년 채울 것으로 예상했다고 밝힌 내용과 연준 이사회의 관련 규정을 전한 글입니다.",
+      "url": "https://x.com/NickTimiraos/status/2133921509202690236",
+      "media": [],
+      "media_note": "없음",
+      "views": 43509,
+      "likes": 119
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융 속보 와이어 계정(Walter Bloomberg)",
+      "time_et": "2026-12-18 11:06",
+      "text": "GOLDMAN'S KAPLAN WARNS AI BOOM IS FUELING INFLATION BEFORE PRODUCTIVITY GAINS ARRIVE\n\nGoldman Sachs Vice Chairman and former Dallas Fed President Robert Kaplan says the Fed must prioritize inflation, as AI's promised productivity gains could take years to materialize.\n\nAI infrastructure spending, higher defense expenditures and energy supply shocks are adding near-term inflationary pressure.\n\nKaplan supported the Fed's latest 25-basis-point rate hike, but warned that higher rates could worsen housing shortages by restricting construction and rental supply, potentially pushing rents higher.\n\nHe also expects AI adoption to allow major companies to grow revenues with flat or declining headcount, limiting employment growth at large firms.\n\nKaplan sees AI's economic transformation as still in its earliest stages, with meaningful disinflationary benefits years away.",
+      "ko": "골드만삭스 부회장 로버트 카플란(전 댈러스 연은 총재)이 AI 붐이 생산성 향상보다 먼저 인플레이션을 자극하고 있다고 경고했다는 글입니다.",
+      "url": "https://x.com/DeItaone/status/2133957207481811147",
+      "media": [],
+      "media_note": "없음",
+      "views": 82484,
+      "likes": 112
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융 속보 와이어 계정(Walter Bloomberg)",
+      "time_et": "2026-12-18 08:20",
+      "text": "HASSETT ON CNBC: SUSPECT FED MIGHT BE OVERPLAYING THEIR HAND",
+      "ko": "케빈 해싯 백악관 국가경제위원장이 CNBC 인터뷰에서 연준이 지나치게 강경하게 대응하고 있을 수 있다고 발언했다는 속보입니다.",
+      "url": "https://x.com/DeItaone/status/2133915317265145959",
+      "media": [],
+      "media_note": "없음",
+      "views": 103814,
+      "likes": 277
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "글로벌 통신사(로이터)",
+      "time_et": "2026-12-18 07:40",
+      "text": "The Bank of Japan hiked rates and pointed to further moves in 2027, but there hasn't been much relief for the yen. Jane Foley of Rabobank says as long as the Fed keeps moving first, the yen will be under pressure https://t.co/Ibw6qFF4jN",
+      "ko": "일본은행(BOJ)이 금리를 인상하고 2027년 추가 인상 가능성을 시사했지만 엔화 약세 완화 효과는 제한적이었다는 로이터 영상 보도입니다.",
+      "url": "https://x.com/Reuters/status/2133905115799052575",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133896845067993088/img/Ha8B3e0TdKIAsRn-.jpg"
+      ],
+      "media_note": "동영상 썸네일 1개",
+      "views": 36236,
+      "likes": 154
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 12:36",
+      "text": "BREAKING: China’s 10Y Government Bond Yield is down to 1.48%, its lowest on record.\n\nThis figure has declined -40 basis points since the start of 2026.\n\nOver the same period, Japan’s 10Y Government Bond Yield has risen +30 basis points, to 2.68%, while the US 10Y Treasury Yield has surged +62 basis points, to 4.97%.\n\nThis brings the gap between US and Chinese government borrowing costs to 349 basis points, near its widest on record.\n\nThe economic divide between the US and China is massive.",
+      "ko": "중국 10년물 국채 금리가 연초 대비 40bp 하락한 1.48%로 사상 최저치를 경신했다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133979606419972300",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1AAfTWUAAEOUm.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 112732,
+      "likes": 604
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 09:46",
+      "text": "BREAKING: US new building permits dropped -106,000 units in November, to an annualized rate of 1.19 million units, the lowest since April 2020.\n\nExcluding April 2020, this is the lowest level since April 2016.\n\nThis also brings the 2-month decline to -207,000 units, the largest 2-month drop since the 2020 pandemic.\n\nFurthermore, US new housing starts fell -91,000 units in November, to 1.19 million units, the 2nd-lowest since May 2020.\n\nUS new housing completions dropped -157,000 units, to 1.11 million units, the lowest since December 2018.\n\nMeanwhile, the US Pending Home Sales Index plunged -18.8% YoY in November, to 62.7, its lowest reading since records began in 2001.\n\nUS housing market conditions continue to weaken.",
+      "ko": "미국 11월 신규 주택 건축허가 건수가 10만 6,000건 줄어 연율 119만 건을 기록하며 2020년 4월 이후 최저치로 떨어졌다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133936825379020867",
+      "media": [
+        "https://pbs.twimg.com/media/HZ0-lUkWkAEdo3v.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 134143,
+      "likes": 884
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 14:31",
+      "text": "Bearish bets on regional banks are skyrocketing:\n\nThe 5-day average of put option volume on the US Regional Banking ETF, $KRE, is up to $247 million, its highest since the March 2023 Banking Crisis.\n\nThis figure has more than doubled over the last several weeks.\n\nThis also exceeds the 5-day average put volume recorded during the 2020 Pandemic by ~$60 million.\n\nBy comparison, this metric has averaged ~$42 million over the last 10 years.\n\nMeanwhile, $KRE is down -21% from its mid-August peak, trading near its lowest level since November 2026 and entering bear-market territory.\n\nThe regional banking sector is under severe pressure.",
+      "ko": "미국 지역은행 ETF(KRE)의 5일 평균 풋옵션 거래대금이 2억 4,700만 달러로 급증해 지역은행 하락 베팅이 크게 늘었다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134008547381846502",
+      "media": [
+        "https://pbs.twimg.com/media/HZ13d2EWwAA9PXT.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 70492,
+      "likes": 242
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융 속보 와이어 계정(Walter Bloomberg)",
+      "time_et": "2026-12-18 07:46",
+      "text": "BofA FLASHES CONTRARIAN BUY SIGNAL AS 91% OF GLOBAL STOCK MARKETS TURN OVERSOLD\n\nBank of America's Global Breadth Rule has triggered a contrarian buy signal, with 91% of global equity indexes trading below their 50-day and 200-day moving averages.\n\nSince 2001, the signal has appeared 24 times, with a 75% historical success rate and typical gains of 4–5% over four weeks following successful signals.\n\nHowever, strategist Michael Hartnett warns a sustained S&P 500 recovery above 7,377 remains unlikely amid hawkish Fed policy and earnings risks.\n\nMeanwhile, equity funds attracted $72.5 billion in one week, including $50.8 billion into U.S. stocks and $12.8 billion into technology.\n\nBofA's Bull & Bear Indicator fell to 5.6, remaining neutral.",
+      "ko": "전 세계 증시의 91%가 과매도 구간에 진입하면서 뱅크오브아메리카(BofA)의 글로벌 시장 폭 지표가 역발상 매수 신호를 냈다는 글입니다.",
+      "url": "https://x.com/DeItaone/status/2133906636854935557",
+      "media": [],
+      "media_note": "없음",
+      "views": 128368,
+      "likes": 330
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 11:36",
+      "text": "The market is finding its confidence again.\n\nYesterday's Senate testimony by Commerce Secretary Lutnick was a major hurdle for markets.\n\nHowever, we believe the best possible outcome was achieved from a market perspective.\n\nThe blame was placed on Megaspeed and markets are beginning to look beyond the security concerns that have bogged down sentiment for the last five weeks.\n\nToday's rally is also broad-based, not driven by technology or semiconductor stocks. This is healthy.\n\nDon't forget: price is the ultimate driver of sentiment. \n\nWe continue to expect more turbulence ahead with large swings in both directions, but our thesis is unchanged:\n\nThe AI Revolution is in full swing.",
+      "ko": "러트닉 상무장관의 상원 증언으로 책임이 메가스피드에 집중되면서 시장이 5주간의 안보 우려를 딛고 광범위한 반등으로 자신감을 회복하고 있다는 분석입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2133964528694030813",
+      "media": [],
+      "media_note": "없음",
+      "views": 213846,
+      "likes": 1301
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융 속보 와이어 계정(Walter Bloomberg)",
+      "time_et": "2026-12-18 13:41",
+      "text": "TRUMP RESIGNATION ODDS SURGE TO 33.4%\n\nPrediction markets now price a 33.4% chance of President Trump resigning before the end of his term.\n\nThe surge comes amid reports that the Senate voted 98–1 to override Trump's veto of the Epstein Files bill, alongside mounting congressional scrutiny of the administration's ties to Nvidia.",
+      "ko": "상원이 엡스타인 파일법 대통령 거부권을 98 대 1로 무효화한 가운데 예측시장에서 트럼프 대통령 임기 중 사임 확률이 33.4%로 급등했다는 차트입니다.",
+      "url": "https://x.com/DeItaone/status/2133996165074973150",
+      "media": [
+        "https://pbs.twimg.com/media/HZ16MHCWsAARMjd.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 263651,
+      "likes": 1736
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장 데이터·차트 분석가(CFA, CMT)",
+      "time_et": "2026-12-18 13:48",
+      "text": "The forward 12-month P/E ratio for the S&P 500 is 16.9. \n\nThis P/E ratio is below the 5-year average (19.7) and below the 10-year average (19.1) @factset https://t.co/Qy9D9gSzPB",
+      "ko": "S&P 500의 12개월 선행 주가수익비율(P/E)이 16.9배로 5년 평균(19.7배)과 10년 평균(19.1배)을 밑돌고 있다는 팩트셋 차트입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2133997927672565879",
+      "media": [
+        "https://pbs.twimg.com/media/HZ17zo7XgAAaFXv.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 3792,
+      "likes": 42
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장 데이터·차트 분석가(CFA, CMT)",
+      "time_et": "2026-12-18 11:04",
+      "text": "S&P 500 +5.6% last 3 days\n\nBest since April 2025 https://t.co/fUOHNlh2LV",
+      "ko": "S&P 500이 최근 3거래일간 5.6% 상승해 2025년 4월 이후 최고의 3거래일 수익률을 기록 중이라는 차트입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2133956646749569343",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1WQvCWQAATU-I.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 3580,
+      "likes": 55
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 수급·시장 속보 계정(Unusual Whales)",
+      "time_et": "2026-12-18 14:29",
+      "text": "Huawei aims to double its AI chip shipments to more than 2 million in 2027 as it tries to take China market share from Nvidia, $NVDA, per Reuters.\n\nHuawei shipped over 1 million Ascend chips this year, but a memory shortage could derail the goal.",
+      "ko": "화웨이가 엔비디아의 중국 점유율을 뺏기 위해 2027년 AI 칩 출하량을 200만 개 이상으로 2배 늘릴 계획이라는 로이터 보도 정리입니다.",
+      "url": "https://x.com/unusual_whales/status/2134008259770249372",
+      "media": [],
+      "media_note": "없음",
+      "views": 58669,
+      "likes": 74
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "시장 리서치 기관(Bespoke Investment Group)",
+      "time_et": "2026-12-18 11:39",
+      "text": "If the S&P finishes up 1%+, it would be just the 8th time since 1953 that the index finished up 1%+ to end a week on Wednesday, Thursday, and Friday.  Red dots are prior occurrences, with the % change over the next year included: https://t.co/3lK5cDdeS4",
+      "ko": "S&P 500이 오늘 1% 이상 상승 마감하면 1953년 이후 수·목·금 연속 1% 이상 상승으로 한 주를 마친 역대 8번째 사례가 된다는 차트입니다.",
+      "url": "https://x.com/bespokeinvest/status/2133965495900746101",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1eDqhW8AAsp_W.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 7599,
+      "likes": 48
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "시장 리서치 기관(Bespoke Investment Group)",
+      "time_et": "2026-12-18 11:11",
+      "text": "If the QQQs closed here, it would be a higher high, just like the semis had yesterday, after making a higher low on Tuesday (up 7.4% since). $QQQ https://t.co/VbIw5qydSG",
+      "ko": "나스닥100 ETF(QQQ)가 화요일 저점 이후 7.4% 반등하며 전날 반도체주에 이어 고점을 높이는 흐름을 보이고 있다는 차트입니다.",
+      "url": "https://x.com/bespokeinvest/status/2133958220276212151",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1Xk7fX0AAyQMz.png"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 6289,
+      "likes": 55
+    },
+    {
+      "author": "Liz Ann Sonders",
+      "handle": "@LizAnnSonders",
+      "role": "찰스슈왑 수석 투자전략가",
+      "time_et": "2026-12-18 10:38",
+      "text": "Final December print for @UMich Consumer Sentiment 56.4 vs. 55.7 prelim. & 51.5 prior; current conditions 52.9 vs. 50.8 prelim. & 49.4 prior; expectations 58.7 vs. 58.8 prelim. & 52.9 prior … 1y and 5-10y inflation expectations remained unchanged at 3.5% and 3.2%, respectively https://t.co/26tvED8bPk",
+      "ko": "미국 12월 미시간대 소비자심리지수 확정치가 56.4로 잠정치(55.7)와 전월(51.5)을 모두 웃돌았다는 차트입니다.",
+      "url": "https://x.com/LizAnnSonders/status/2133949992331329624",
+      "media": [
+        "https://pbs.twimg.com/media/HZ1QNWOXYAEzzlv.jpg"
+      ],
+      "media_note": "이미지(차트·사진) 1개",
+      "views": 9802,
+      "likes": 33
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "기업 어닝콜 발언 정리 계정(The Transcript)",
+      "time_et": "2026-12-18 10:37",
+      "text": "$SNOW CFO says Snowflake is deliberately accepting lower AI margins today because displacing established competitors later would be significantly more expensive.\n\n\"If we wait until AI gives us the same contribution margin as our traditional sort of core workloads, then we're waiting maybe a year or 2 years, in which case, those workloads are sitting then with someone else. And to go displace an incumbent is much more expensive than winning that revenue today\"",
+      "ko": "스노우플레이크(SNOW) CFO가 나중에 기존 경쟁사를 대체하는 비용이 훨씬 크기 때문에 현재 AI 마진 하락을 의도적으로 감수하고 있다고 밝혔다는 어닝콜 요약입니다.",
+      "url": "https://x.com/TheTranscript_/status/2133949831437574438",
+      "media": [],
+      "media_note": "없음",
+      "views": 6959,
+      "likes": 31
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "글로벌 금융·지정학 속보 계정(First Squawk)",
+      "time_et": "2026-12-18 13:50",
+      "text": "BITCOIN INVESTORS ARE FACING MORE THAN $400 BILLION IN UNREALIZED LOSSES, NEARLY DOUBLE THE PEAK RECORDED IN 2022, AS QUANTUM SECURITY CONCERNS, ETF OUTFLOWS AND YEAR-END SELLING DEEPEN THE CRYPTOCURRENCY'S DOWNTURN.",
+      "ko": "양자 컴퓨팅 보안 우려와 ETF 자금 유출, 연말 매도세로 비트코인 투자자들의 미실현 손실이 4,000억 달러를 넘어 2022년 고점의 거의 두 배에 달했다는 속보입니다.",
+      "url": "https://x.com/FirstSquawk/status/2133998268380250291",
+      "media": [],
+      "media_note": "없음",
+      "views": 18057,
+      "likes": 38
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "글로벌 금융·지정학 속보 계정(First Squawk)",
+      "time_et": "2026-12-18 13:45",
+      "text": "THE EU HAS URGED IRAN TO HALT ATTACKS ON COMMERCIAL SHIPPING, REPORTING THAT AT LEAST EIGHT VESSELS WERE STRUCK IN A SINGLE DAY.",
+      "ko": "유럽연합(EU)이 하루 만에 최소 8척의 선박이 피격됐다며 이란에 상선 공격 중단을 촉구했다는 속보입니다.",
+      "url": "https://x.com/FirstSquawk/status/2133997089726292223",
+      "media": [],
+      "media_note": "없음",
+      "views": 22665,
+      "likes": 53
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "S&P 500이 12월 4일 이후 처음으로 7,300선을 회복하고 나스닥100이 48시간 전 저점 대비 +7% 급반등한 12/18 뉴욕장 반등 흐름을 한눈에 보여주는 핵심 게시물입니다.",
+      "조회 13만 4천+, 좋아요 1,989의 주요 시장 분석 계정 글이며 차트 이미지 2장이 첨부돼 시황 영상 메인 장면으로 쓰기 좋습니다."
+    ]
+  }
+}
