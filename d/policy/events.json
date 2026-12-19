@@ -10901,5 +10901,21 @@
   "tier": "small",
   "thread": "연준 금리",
   "has_detail": false
+ },
+ {
+  "id": "e681",
+  "date": "2026-12-18",
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "title": "후티 \"사우디 공습에 타이즈서 어린이 2명 숨져\" — 공습 주체는 확인 안 돼",
+  "summary": "예멘 후티 반군이 18일 남서부 타이즈주에서 공습으로 어린이 2명이 숨졌다고 밝혔습니다(AP). 후티는 사우디를 지목했지만 AP는 이를 확인하지 못했습니다. 전날에는 타이즈 인근에서 후티 포격으로 어린이 1명이 숨지고 16명이 다쳤다는 보도가 나왔습니다(알자지라). 후티와 사우디가 공격을 주고받는 흐름이 이어져, 사우디 석유 시설과 홍해 항로 위험이 쉽게 가라앉지 않는다는 것이 우리 판단입니다.",
+  "nasdaq_pct": 1.92,
+  "mkt_note": "",
+  "status": "발생",
+  "source_url": "https://www.ctvnews.ca/world/mideast-conflict/article/iran-backed-houthi-rebels-say-an-airstrike-in-yemen-killed-2-children-and-other-mideast-news/",
+  "media": "AP·알자지라",
+  "tier": "small",
+  "thread": "후티-사우디 전선",
+  "has_detail": false
  }
 ]
