@@ -1,0 +1,626 @@
+{
+  "req": "12/21(월) 05:30 KST 1차 수집 — 12/18(금) 뉴욕장 마감(미 동부 15:30 이후)부터 주말(12/20 일 15:35 ET)까지: S&P 500 +1.5%(+$1조)·시장폭 매수 신호(BofA·80/80·ZBT·성장주 2008년 이후 첫 저평가), 앤트로픽($ANT) 시총 2조 달러 돌파·엔비디아/메타/MS/팔란티어/오픈AI·PJM 데이터센터 전력·기술투자 비중 37%, 나이키 13년 최저·룰루레몬 2018년 최저·NRG 해킹, 하이일드 스프레드 4.21%·NAHB 24·미결제 주택판매 사상 최저·제조업 PMI 52.2·C&I 대출 $3.03조·글로벌 금리 인상·트럼프(대만칩/젠슨황/이란)·이번 주 PCE/GDP 일정 — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-21T05:39:36+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 16:12",
+      "text": "BREAKING: Anthropic’s, $ANT, market cap officially surpasses $2 trillion, now up +112% from its November 25th low.\n\nAnthropic is now just $20 billion away from surpassing SpaceX as the 6th largest public company in the world. https://t.co/1LIVGhLwXZ",
+      "ko": "앤트로픽($ANT) 시가총액이 공식적으로 2조 달러를 돌파해 11월 25일 저점 대비 112% 급등했으며, 스페이스X를 제치고 세계 6위 상장사 등극까지 200억 달러만 남겨뒀다는 소식입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134034045109784760",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2cp1PXUAAusx2.jpg"
+      ],
+      "media_note": "앤트로픽($ANT) 시가총액 2조 달러 돌파 차트 1장",
+      "views": 467509,
+      "likes": 3912
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 16:01",
+      "text": "BREAKING: The S&amp;P 500 officially closes the day up +1.5%, adding +$1 trillion worth of market cap. https://t.co/SExpKLSyB6",
+      "ko": "S&P 500이 금요일(12/18) +1.5% 상승 마감하며 하루 만에 시가총액 1조 달러 이상을 불렸다는 마감 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134031414014136726",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2aMFTWoAAedpv.jpg"
+      ],
+      "media_note": "S&P 500 장중 상승 흐름 차트 1장",
+      "views": 146403,
+      "likes": 1942
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-18 16:58",
+      "text": "Anthropic, $ANT, surged 11.8% today to a new record high of $155.99.\n\nThe stock is now up 85% from its $83 IPO price, and it has more than doubled from its Nov. 25 low of $73.85. https://t.co/42LXlT2FZo",
+      "ko": "앤트로픽($ANT)이 금요일 하루 11.8% 급등하며 사상 최고가 155.99달러를 기록해 공모가(83달러) 대비 85% 상승했다는 소식입니다.",
+      "url": "https://x.com/unusual_whales/status/2134045540807840110",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2cN9FWoAIzqk_.jpg"
+      ],
+      "media_note": "앤트로픽 주가 급등 차트 1장",
+      "views": 170134,
+      "likes": 332
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시·시장 속보·차트 분석 미디어(제로헤지)",
+      "time_et": "2026-12-18 16:18",
+      "text": "NVDA vs ANT fully-diluted market cap https://t.co/t3bqqpszbZ",
+      "ko": "엔비디아($NVDA)와 앤트로픽($ANT)의 완전희석 시가총액 추이를 나란히 비교한 차트입니다.",
+      "url": "https://x.com/zerohedge/status/2134035598659006469",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2d7qhWgAAjakq.jpg"
+      ],
+      "media_note": "NVDA vs ANT 완전희석 시가총액 비교 차트 1장",
+      "views": 88064,
+      "likes": 311
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시·시장 속보·차트 분석 미디어(제로헤지)",
+      "time_et": "2026-12-18 15:40",
+      "text": "Morgan Stanley looked at the breakdown between training and inference: it found that Anthropic puts 76% of its compute into training and R&amp;D, creeping up to 80% by 2028. Meta goes from 64% this year to 76-78% in the next two. Google sits at just 40%, rising to 45% https://t.co/znpsxyXU3U https://t.co/St3V8Kgxmi",
+      "ko": "모건스탠리 분석에 따르면 앤트로픽은 연산 자원의 76%(2028년 80%)를 학습·R&D에 투입하는 반면, 메타는 64%→76~78%, 구글은 40%→45% 수준이라는 데이터입니다.",
+      "url": "https://x.com/zerohedge/status/2134025983107694991",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2VRPAW4AAWZUo.jpg"
+      ],
+      "media_note": "모건스탠리 AI 기업별 학습 vs 추론 연산 비중 차트 1장",
+      "views": 146904,
+      "likes": 280
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시·시장 속보·차트 분석 미디어(제로헤지)",
+      "time_et": "2026-12-18 15:44",
+      "text": "And here's who pays: at what revenue per watt do GOOGL, META and ANT monetize inference. https://t.co/djFFaVq4nT https://t.co/7vJGRcWEg3",
+      "ko": "구글(GOOGL)·메타(META)·앤트로픽(ANT)이 추론(inference)에서 와트(watt)당 얼마의 매출을 올리는지 비교한 분석 차트입니다.",
+      "url": "https://x.com/zerohedge/status/2134026951543459873",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2VzDvWwAAtAtA.jpg"
+      ],
+      "media_note": "GOOGL·META·ANT 와트당 추론 매출 비교 차트 1장",
+      "views": 120326,
+      "likes": 523
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시·시장 속보·차트 분석 미디어(제로헤지)",
+      "time_et": "2026-12-20 15:10",
+      "text": "Sacks Mocks \"God Emperor Dario\" As Nvidia, Musk Join Revolt Against Anthropic https://t.co/djLCF6Fdoj",
+      "ko": "데이비드 삭스가 다리오 아모데이 CEO를 조롱하는 가운데 엔비디아와 일론 머스크까지 앤트로픽에 맞서는 반발 전선에 가세했다는 보도입니다.",
+      "url": "https://x.com/zerohedge/status/2134743183342850374",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 32616,
+      "likes": 172
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "비스포크(시장 분석·리서치 회사)",
+      "time_et": "2026-12-19 11:01",
+      "text": "How crazy is Nvidia’s 50% decline in 50 trading days? \nAbout as nuts as Intel in Aug 2000,  then the #2 company in the world, falling over 50% in under 30 trading days. https://t.co/6Cza0HArXU",
+      "ko": "엔비디아의 50거래일 만의 50% 하락 폭을 2000년 8월 당시 시총 2위였던 인텔의 30거래일 미만 50% 급락과 비교한 차트입니다.",
+      "url": "https://x.com/bespokeinvest/status/2134318166163529998",
+      "media": [
+        "https://pbs.twimg.com/media/HZ6fAZIWoAEzP9T.png"
+      ],
+      "media_note": "엔비디아 vs 2000년 인텔 하락 폭 비교 차트 1장",
+      "views": 11212,
+      "likes": 115
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시·시장 속보·차트 분석 미디어(제로헤지)",
+      "time_et": "2026-12-18 16:25",
+      "text": "GPU rental forward curves, EOW update for prices over the past month (using Polymarket data) https://t.co/RWA5ZBHs3s",
+      "ko": "폴리마켓 데이터를 기반으로 최근 한 달간 GPU 임대 가격 선도 곡선(forward curves) 주말 업데이트를 공유한 게시물입니다.",
+      "url": "https://x.com/zerohedge/status/2134037239898444194",
+      "media": [
+        "https://pbs.twimg.com/tweet_video_thumb/HZ2euQaW8AA1XNZ.jpg"
+      ],
+      "media_note": "GPU 임대 선도 곡선 영상 썸네일 1장",
+      "views": 76135,
+      "likes": 152
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·AI·실적 요약 계정",
+      "time_et": "2026-12-18 16:27",
+      "text": "$META just released Muse Glimmer 1.5, a 30B open-weight AI model that can handle 1 million tokens offline on a supported Mac or PC with just 32GB of memory.\n\nMeta says the new model delivers coding and agentic performance that previously required models with hundreds of billions of parameters.\n\nDespite keeping the same architecture and model size, Meta fully retrained Glimmer 1.5, delivering significant improvements over its predecessor.\n\n• DeepSWE (coding): 4.4% → 74.1%\n• AutomationBench (business tasks): 6.8 → 65.0\n• Artificial Analysis Intelligence Index: 6 → 34\n\nGlimmer 1.5 ranked first in 15 of 17 benchmarks in Meta’s comparison with competing open models, outperforming Alibaba’s Qwen4-35B-A3B on all eight coding and agent benchmarks.\n\nIt also scored higher than Qwen4 on the Artificial Analysis Intelligence Index while generating roughly half as many tokens across the test suite.\n\nThe model can analyze text, images and videos, work through large codebases and perform multi-step tasks without sending your data to the cloud.\n\nWith 4-bit compression, it can handle over 1 million tokens of context in 32GB of memory, with an average accuracy loss of just 1.3% to 2%.\n\nMeta reported peak generation speeds of:\n\n• NVIDIA RTX 5090: 272 tokens/sec\n• Apple M5 Max: 56 tokens/sec\n\nThe model is available under the Apache 2.0 license, allowing developers and businesses to download, modify and commercially deploy it.",
+      "ko": "메타($META)가 32GB 메모리 PC·맥에서 오프라인으로 100만 토큰을 처리할 수 있는 30B 오픈웨이트 AI 모델 'Muse Glimmer 1.5'를 아파치 2.0 라이선스로 공개했다는 소식입니다.",
+      "url": "https://x.com/wallstengine/status/2134037953722937352",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2e52iaAAADqz3.jpg"
+      ],
+      "media_note": "메타 Muse Glimmer 1.5 벤치마크·사양 이미지 1장",
+      "views": 41362,
+      "likes": 289
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 속보·AI·실적 요약 계정",
+      "time_et": "2026-12-20 12:22",
+      "text": "Microsoft CEO Satya Nadella says each new AI model could force firms to spend more on cybersecurity just to stay as secure, a “permanent tax on the world.”\n\nOne prompt can launch nation-state-level attacks.\n\nAsks, “As AI advances, are we breaking more things than we’re building?” https://t.co/VLLmZ0Q4lm https://t.co/eLSrQXlN5v",
+      "ko": "사티아 나델라 MS CEO가 새 AI 모델이 나올 때마다 기업들이 보안 유지를 위해 사이버보안 지출을 늘려야 하는 '영구적 세금'이 될 수 있다고 경고했습니다.",
+      "url": "https://x.com/wallstengine/status/2134701085109768409",
+      "media": [
+        "https://pbs.twimg.com/media/HZ_6T0uaEAAdDQP.png",
+        "https://pbs.twimg.com/media/HZ_6UsiacAA2NoF.png"
+      ],
+      "media_note": "사티아 나델라 기고문 관련 이미지 2장",
+      "views": 26791,
+      "likes": 175
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시·기업 속보 계정",
+      "time_et": "2026-12-20 10:07",
+      "text": "Palantir $PLTR CEO Alex Karp just said this at a end of year meeting with all employees\n\n\"What's happening at Palantir is that the length of the contract is shortening, because we're basically telling customers: We're the only thing that works, you know it, pay us a lot of money and re-up when you see it.\"",
+      "ko": "알렉스 카프 팔란티어($PLTR) CEO가 연말 전 직원 회의에서 \"우리만 제대로 작동하니 큰돈을 내고 효과를 본 뒤 재계약하라\"며 계약 기간이 짧아지고 있다고 말했습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2134667069190726038",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134667005173104641/img/XqS4xiuSyWmTH8ln.jpg"
+      ],
+      "media_note": "알렉스 카프 발언 영상 썸네일 1장",
+      "views": 49764,
+      "likes": 383
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시·시장 속보·차트 분석 미디어(제로헤지)",
+      "time_et": "2026-12-18 16:30",
+      "text": "*OPENAI RESEARCH CHIEF REASSUMING OVERSIGHT SAFETY TEAMS: WSJ",
+      "ko": "월스트리트저널(WSJ) 보도에 따르면 오픈AI 리서치 총괄이 안전(safety) 팀 감독 권한을 다시 맡게 됐다는 속보입니다.",
+      "url": "https://x.com/zerohedge/status/2134038533069471903",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 100627,
+      "likes": 130
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시·시장 속보·차트 분석 미디어(제로헤지)",
+      "time_et": "2026-12-18 17:08",
+      "text": "Stellantis to Raise US Prices With AI Driving Chip Costs Higher: BBG",
+      "ko": "블룸버그 보도에 따르면 AI 수요로 인한 반도체 가격 상승 때문에 스텔란티스가 미국 내 차량 판매 가격을 인상할 계획이라는 속보입니다.",
+      "url": "https://x.com/zerohedge/status/2134048260914303234",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 104086,
+      "likes": 292
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-20 14:01",
+      "text": "PJM, the largest US grid operator, says it may have to cut power to data centers next summer to avoid rolling blackouts across the Washington, DC, area on the hottest days.\n\nNorthern Virginia is the world's biggest data center hub.",
+      "ko": "미국 최대 전력망 운영사 PJM이 내년 여름 폭염 시 워싱턴 DC 일대 순환 정전을 막기 위해 세계 최대 데이터센터 허브인 북버지니아 데이터센터 전력 공급을 제한할 수 있다고 밝혔습니다.",
+      "url": "https://x.com/unusual_whales/status/2134725773546193025",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 103162,
+      "likes": 854
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시·기업 속보 계정",
+      "time_et": "2026-12-18 17:30",
+      "text": "AI DATA CENTERS COULD HELP BRING DOWN ELECTRICITY COSTS\n\nFor @nvidia’s $NVDA Vladimir Troy, lower electricity bills are a key measure of success:\n\n- New investment in power generation and grid infrastructure can benefit both data centers and local communities\n- Flexible industrial electricity demand can help stabilize the grid without sacrificing reliability\n- Lower costs for ratepayers are a key measure of whether this approach delivers on its promise",
+      "ko": "엔비디아($NVDA)의 블라디미르 트로이가 신규 발전·전력망 투자와 유연한 전력 수요 관리를 통해 AI 데이터센터가 오히려 지역 전기요금을 낮출 수 있다고 강조했습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2134053598527123909",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133950159180410880/img/pcVwkVhLqoraXN7I.jpg"
+      ],
+      "media_note": "엔비디아 관계자 인터뷰 영상 썸네일 1장",
+      "views": 37300,
+      "likes": 121
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-19 23:30",
+      "text": "The technology sector is driving record US business investment:\n\nTechnology now accounts for 37% of total US nonresidential fixed investment, more than any other type of business spending.\n\nThis includes spending on information processing equipment and software intellectual property.\n\nThis is followed by R&D intellectual property at 20%, while physical structures, including factories, offices and other business facilities, account for 18%.\n\nAt the same time, industrial equipment represents 9%, transportation equipment 7%, and other equipment 7%.\n\nTo put this into perspective, at the height of the 2000 Dot-Com Bubble, technology accounted for ~30% of total US nonresidential fixed investment.\n\nAI investment is reshaping the US economy.",
+      "ko": "기술 업종이 미국 전체 비주거 고정투자의 37%를 차지해 2000년 닷컴버블 정점(약 30%)을 웃돌며 AI 투자가 미국 경제를 재편하고 있다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134506725898059950",
+      "media": [
+        "https://pbs.twimg.com/media/HXK0x9PbQAAGq5N.jpg"
+      ],
+      "media_note": "미국 비주거 고정투자 중 기술 업종 비중(37%) 차트 1장",
+      "views": 155745,
+      "likes": 743
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-19 10:58",
+      "text": "US computer exports to Asia are surging:\n\nUS exports of digital processing units to Malaysia are up to $3.7 billion in the first 10 months of 2026, making it the largest destination globally.\n\nThis accounts for 16% of total US digital processing unit exports worldwide. https://t.co/1zLa0pbBVz",
+      "ko": "2026년 1~10월 미국의 말레이시아향 디지털 처리장치 수출이 37억 달러로 전 세계 최대(전체 수출의 16%)를 기록하며 아시아향 컴퓨터 수출이 급증하고 있다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134317331983540726",
+      "media": [
+        "https://pbs.twimg.com/media/HZ6QxBzWMAEubx7.jpg"
+      ],
+      "media_note": "미국의 말레이시아향 디지털 처리장치 수출 급증 차트 1장",
+      "views": 147880,
+      "likes": 684
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 15:34",
+      "text": "Investors now credit AI with a third of their returns:\n\nIn an HSBC survey of 9,993 wealthy investors, 90% said AI tools influenced their portfolio returns over the last 12 months.\n\nOn average, they attribute 33% of their returns to AI.\n\nAmong investors with $2 million+ in assets, that figure rises to 39%.\n\nMeanwhile, 73% of investors now use AI for finance and investing, rising to 82% among high-net-worth investors.\n\nIn other words, the wealthiest investors now credit AI with nearly 40% of their returns.\n\nAI is transforming financial markets.",
+      "ko": "HSBC가 고액자산가 9,993명을 조사한 결과 90%가 AI 도구가 포트폴리오 수익에 영향을 줬다고 답했고, 평균 수익의 33%(자산 200만 달러 이상은 39%)를 AI 덕분으로 꼽았습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134024501260333249",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2T86aWEAEwqYt.jpg"
+      ],
+      "media_note": "HSBC 고액자산가 AI 투자 활용 설문 차트 1장",
+      "views": 143681,
+      "likes": 370
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-20 01:18",
+      "text": "Bank of America Global Breadth Rule just flashed a contrarian buy signal for the first time since October 2022 📈 🤑 🥳 https://t.co/XkFNf0PDs3",
+      "ko": "뱅크오브아메리카(BofA) 글로벌 시장폭 지표(Global Breadth Rule)가 2022년 10월 이후 처음으로 역발상 매수 신호를 냈다는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134533929034014913",
+      "media": [
+        "https://pbs.twimg.com/media/HZ9jTAtWYAA5A3L.jpg"
+      ],
+      "media_note": "BofA 글로벌 브레드스 룰 역발상 매수 신호 차트 1장",
+      "views": 82337,
+      "likes": 782
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-18 19:14",
+      "text": "November 5 (-4.4%) and November 20 (-3.7%): two of the worst days in the US stock market since 1989.\n\nNovember 23 (+4.7%) and December 17 (+3.2%): two of the best.\n\nThe past six weeks have been a microcosm of life as an investor: risk and reward are inseparable. https://t.co/365W0tgX9n",
+      "ko": "11월 5일(-4.4%)·20일(-3.7%)의 1989년 이후 최악급 하락과 11월 23일(+4.7%)·12월 17일(+3.2%)의 급등이 6주 안에 공존한 극단적 변동성을 정리한 차트입니다.",
+      "url": "https://x.com/charliebilello/status/2134079973451276393",
+      "media": [
+        "https://pbs.twimg.com/media/HZ3EveVXMAAQSkc.png"
+      ],
+      "media_note": "최근 6주 미국 증시 극단적 일간 등락률 비교 표·차트 1장",
+      "views": 42949,
+      "likes": 288
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가",
+      "time_et": "2026-12-20 08:47",
+      "text": "Two huge breadth days in a row has us on Zweig Breadth Thrust watch again. https://t.co/GpbA2RQs9i",
+      "ko": "목·금 이틀 연속 강한 시장폭(breadth) 상승이 나타나며 다시 '츠바이크 브레드스 스러스트(ZBT)' 강세 신호 발동 여부에 주목해야 한다는 분석입니다.",
+      "url": "https://x.com/RyanDetrick/status/2134646942256734264",
+      "media": [
+        "https://pbs.twimg.com/media/HZ_KEwkW8AAsFSm.jpg",
+        "https://pbs.twimg.com/media/HZ_KFFYXEAASZGh.jpg"
+      ],
+      "media_note": "츠바이크 브레드스 스러스트 관련 차트 2장",
+      "views": 12209,
+      "likes": 254
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가",
+      "time_et": "2026-12-20 09:34",
+      "text": "Thursday and Friday saw 80/80 days. 80% of stocks and volume higher for $SPY\n\nNovember 2023 last time this happened. 2016 last time saw 3 in a row. \n\nStrong performance out six months after previous signals. https://t.co/sUb5a12mQZ",
+      "ko": "목요일과 금요일 이틀 연속 SPY 구성 종목과 거래량의 80% 이상이 상승한 '80/80 데이'가 2023년 11월 이후 처음 발생했으며, 과거 신호 후 6개월 수익률이 강했다는 분석입니다.",
+      "url": "https://x.com/RyanDetrick/status/2134658760534622390",
+      "media": [
+        "https://pbs.twimg.com/media/HZ_U0kLWsAAeII_.jpg",
+        "https://pbs.twimg.com/media/HZ_U0-8XQAAjcPH.jpg"
+      ],
+      "media_note": "SPY 80/80 데이 과거 수익률·차트 2장",
+      "views": 15441,
+      "likes": 189
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가",
+      "time_et": "2026-12-20 12:03",
+      "text": "Earlier this week, growth was cheaper than value for the first time since 2008. https://t.co/DnXcrOh2dD",
+      "ko": "이번 주 초반 미국 증시에서 성장주 밸류에이션이 2008년 이후 처음으로 가치주보다 저렴해졌다는 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2134696300952113253",
+      "media": [
+        "https://pbs.twimg.com/media/HZ_21MQX0AADEUj.jpg"
+      ],
+      "media_note": "성장주 vs 가치주 밸류에이션 비교 차트 1장",
+      "views": 12826,
+      "likes": 253
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가",
+      "time_et": "2026-12-18 21:43",
+      "text": "Communications was added as the 11th sector in 2018. \n\nSince then, 23 others timea have we seen all 11 sectors up in back-to-back days. \n\nIt just happened to end this week. \n\nQuite strong future performance after this signal. https://t.co/tpC2ncO7E7",
+      "ko": "2018년 커뮤니케이션 업종 신설 이후 11개 전 업종이 이틀 연속 동반 상승한 것은 이번 주말 마감이 24번째 사례로, 이후 주가 흐름이 대체로 강했다는 데이터입니다.",
+      "url": "https://x.com/RyanDetrick/status/2134117316753260956",
+      "media": [
+        "https://pbs.twimg.com/media/HZ3oXuuW4AA9PRD.jpg",
+        "https://pbs.twimg.com/media/HZ3oYTlXMAAu-KP.jpg"
+      ],
+      "media_note": "11개 전 업종 이틀 연속 상승 후 수익률 표·차트 2장",
+      "views": 18388,
+      "likes": 117
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제 고문(모하메드 엘에리언)",
+      "time_et": "2026-12-19 14:12",
+      "text": "An explosive, AI-led late-week equity rally lifted markets, accompanied by several notable economic and policy developments ... all ahead of a low-liquidity week with a full slate of data releases.\nFor details, see my weekly look at the global economy and markets (please use either link below).\nhttps://t.co/yErjXqIgDa\nhttps://t.co/zo7Ac0Fk8j\n#economy #markets",
+      "ko": "모하메드 엘에리언이 AI 주도의 주 후반 폭발적 증시 반등과 주요 경제·정책 변화를 짚으며, 유동성이 낮은 크리스마스 연휴 주간에 지표가 몰려 있다고 정리했습니다.",
+      "url": "https://x.com/elerianm/status/2134366269470126244",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 36775,
+      "likes": 180
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "금융 분석가·CFA·CMT",
+      "time_et": "2026-12-18 17:31",
+      "text": "S&amp;P 500 sector valuations... tech back up to a 15.8x P/E... still the 3rd-lowest among the 11\n\nFinancials just 14.0x @factset https://t.co/WwLKbijoaV",
+      "ko": "팩트셋 기준 S&P 500 업종별 PER에서 기술주가 반등 후에도 15.8배로 11개 업종 중 3번째로 낮고, 금융주는 14.0배에 불과하다는 밸류에이션 차트입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2134053847509184687",
+      "media": [
+        "https://pbs.twimg.com/media/HZ2uqmhWoAAwRLO.jpg"
+      ],
+      "media_note": "팩트셋 S&P 500 업종별 PER 비교 차트 1장",
+      "views": 5072,
+      "likes": 37
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-18 20:03",
+      "text": "BREAKING 🚨: Nike\n\n$NKE plunges to its lowest price in more than 13 years 📉 📉 https://t.co/jVy2MXqoB3",
+      "ko": "실적 부진 여파로 나이키($NKE) 주가가 13년여 만에 최저치로 급락했다는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134092132252037424",
+      "media": [
+        "https://pbs.twimg.com/media/HZ3RfDtW0AAazHg.jpg"
+      ],
+      "media_note": "나이키($NKE) 장기 주가 하락 차트 1장",
+      "views": 78911,
+      "likes": 1094
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-18 21:23",
+      "text": "Lululemon $LULU falls to lowest weekly closing price since April 2018 📉 📉 https://t.co/Tmm9wEPhaE",
+      "ko": "룰루레몬($LULU)이 2018년 4월 이후 가장 낮은 주간 종가로 마감했다는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134112460848111962",
+      "media": [
+        "https://pbs.twimg.com/media/HZ3j-WLWIAAke7D.png"
+      ],
+      "media_note": "룰루레몬($LULU) 주간 주가 차트 1장",
+      "views": 43549,
+      "likes": 360
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-20 08:18",
+      "text": "BREAKING: One of America's largest energy companies, NRG Energy, $NRG, has been hit by a cybersecurity breach exposing personal information belonging to current and prospective customers, per Fox News.\n\nThe company, which serves ~8 million residential customers across the US and Canada, says hackers obtained customer names, addresses, and dates of birth.\n\nThe total number of customers impacted has not been disclosed.",
+      "ko": "미국 대형 에너지 기업 NRG 에너지($NRG)가 사이버 해킹 공격을 받아 약 800만 가구 대상 고객의 이름·주소·생년월일 등 개인정보가 유출됐다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134639679475536053",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 225682,
+      "likes": 1775
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-20 10:06",
+      "text": "Key Events This Week:\n\n1. December Consumer Confidence data - Tuesday\n\n2. API Weekly Crude Oil Inventory data - Tuesday\n\n3. November PCE Inflation data - Wednesday\n\n4. US Q3 2026 GDP data - Wednesday\n\n5. November New Home Sales data - Wednesday\n\n6. US Markets Closed, Merry Christmas! - Friday\n\nA short, but eventful week is ahead of us.",
+      "ko": "이번 주(12/21~25) 주요 일정: 화요일 12월 소비자신뢰지수·API 원유재고, 수요일 11월 PCE 물가·3분기 GDP·11월 신규주택판매, 금요일 크리스마스 휴장입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134666634950287679",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 149002,
+      "likes": 1045
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-19 11:58",
+      "text": "US credit market stress continues to rise:\n\nUS single-B high-yield corporate bond spreads are up to 4.21% over Treasuries, the widest gap since April 2025.\n\nThis represents the additional yield investors demand to hold single-B-rated junk corporate bonds over Treasuries.\n\nThis spread has widened +151 basis points since September.\n\nThe single-B US high-yield index yield has surged +170 basis points over this period, to 8.96%, its highest since November 2023.\n\nBy comparison, its 2022 bear market top was 9.84%.\n\nMeanwhile, the effective yield on all US high-yield corporate bonds is up to 8.56%, its highest since November 2023.\n\nCorporate borrowing conditions are deteriorating.",
+      "ko": "미국 싱글B 등급 하이일드 회사채 스프레드가 국채 대비 4.21%로 2025년 4월 이후 최대치로 벌어지고 수익률은 8.96%까지 치솟아 신용시장 스트레스가 커지고 있다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134332431297650772",
+      "media": [
+        "https://pbs.twimg.com/media/HZ6Qy0iW8AAD7mr.jpg"
+      ],
+      "media_note": "미국 싱글B 하이일드 회사채 스프레드 추이 차트 1장",
+      "views": 194012,
+      "likes": 1674
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 18:37",
+      "text": "BREAKING: China's wholesale gold demand surged +71% YoY in November, to 144 tonnes, the highest November reading since 2021.\n\nThis also marks the 3rd consecutive monthly increase, and is slightly above its 10-year average.\n\nYear-to-date, China’s gold demand is up to 1,071 tonnes. https://t.co/zre1P3q58U",
+      "ko": "중국의 11월 도매 금 수요가 전년 대비 71% 급증한 144톤으로 2021년 이후 11월 최고치를 기록했고, 연초 누적 수요는 1,071톤에 달했다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134070641183654300",
+      "media": [
+        "https://pbs.twimg.com/media/HZ13aeZX0AEK8AA.jpg"
+      ],
+      "media_note": "중국 월별 도매 금 수요 추이 차트 1장",
+      "views": 177369,
+      "likes": 1222
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-18 20:06",
+      "text": "US homebuilder sentiment is approaching crisis levels:\n\nThe NAHB Housing Market Index fell -1 point in December, to 24, its lowest since December 2011.\n\nThis marks its 4th consecutive monthly decline, totaling -11 points, the largest 4-month decrease since May 2025.\n\nThe index is now down -66 points, or -73%, from its November 2022 peak.\n\nDecember’s decline was led by current sales conditions, which fell -2 points, to 26, their lowest in 14 years.\n\nFurthermore, 42% of builders cut prices in December, while average discounts increased to 7%, the highest since December 2022.\n\nThe US housing market has stalled.",
+      "ko": "12월 미국 주택건설업체 체감지수(NAHB)가 24로 2011년 12월 이후 최저치로 떨어졌고 건설사 42%가 가격을 인하해 주택시장이 위기 수준에 근접했다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134093053988155542",
+      "media": [
+        "https://pbs.twimg.com/media/HZ0-xq0XgAAQeQK.png"
+      ],
+      "media_note": "NAHB 주택시장지수 장기 추이 차트 1장",
+      "views": 168330,
+      "likes": 1052
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-20 13:01",
+      "text": "US pending home sales just fell to another all-time low, per NAR.\n\nIt's the third straight monthly record low, in data back to 2001, as mortgage rates hover near 7%.",
+      "ko": "전미부동산중개인협회(NAR) 기준 미국 미결제 주택판매가 모기지 금리 7% 근접 속에 3개월 연속 사상 최저치(2001년 집계 이래)를 경신했다는 소식입니다.",
+      "url": "https://x.com/unusual_whales/status/2134710673917555176",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 133573,
+      "likes": 1145
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-19 09:25",
+      "text": "BREAKING: The S&P Global US Manufacturing PMI index fell -1.6 points in December, to 52.2, its lowest since February.\n\nThis marks its 2nd consecutive monthly decline, totaling -3.7 points, the largest 2-month decline since June 2023.\n\nThe decline was driven by lower factory production and a slowdown in new orders growth to its weakest since February.\n\nMeanwhile, the Services PMI index dropped -2.1 points, to 51.7, its lowest since June.\n\nThis brought the Composite PMI index down -2.4 points, to 51.3, its lowest since March.\n\nThese readings point to GDP growth at an annualized rate of just +1.0% in December and +1.9% in Q4 2026, according to S&P Global.\n\nUS manufacturing is under pressure.",
+      "ko": "12월 S&P 글로벌 미국 제조업 PMI가 52.2(-1.6p), 서비스업 PMI가 51.7(-2.1p), 종합 PMI가 51.3(-2.4p)으로 동반 하락해 4분기 GDP 성장률 둔화(연율 1.9%)를 시사했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134294153320161499",
+      "media": [
+        "https://pbs.twimg.com/media/HZwB1v3XEAASlSx.jpg"
+      ],
+      "media_note": "미국 S&P 글로벌 제조업·종합 PMI 추이 차트 1장",
+      "views": 160161,
+      "likes": 857
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-20 11:53",
+      "text": "BREAKING: Commercial and industrial loans at all US commercial banks surged +$316 billion YoY in the week ended December 2nd, to $3.03 trillion, their highest since May 2020.\n\nThis also marks the 2nd-largest YoY increase since February 2023.\n\nYear-to-date, commercial and industrial loans have soared +$317 billion.\n\nThese loans are now just -$45 billion below the May 2020 all-time high of $3.07 trillion. \n\nThis surge has primarily been driven by AI infrastructure demand, boosting financing needs across data centers, construction, heavy equipment, transportation, and energy.\n\nCorporate borrowing is in full swing amid the AI rush.",
+      "ko": "미국 상업은행의 기업·산업(C&I) 대출이 전년 대비 3,160억 달러 급증한 3조 300억 달러로 2020년 5월 이후 최고치를 기록했으며, AI 인프라·데이터센터 자금 수요가 주도했다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134693666547491074",
+      "media": [
+        "https://pbs.twimg.com/media/HZ6Q1Q2WQAAZuVT.jpg"
+      ],
+      "media_note": "미국 상업은행 C&I 대출 전년 대비 증가 추이 차트 1장",
+      "views": 127306,
+      "likes": 703
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-20 13:53",
+      "text": "US small businesses are struggling.\n\nThe percentage of small businesses reporting poor sales as their single most important problem rose 1 point in September, to 11%, the highest reading since 2021.\n\nThis marks its 3rd consecutive monthly increase, making it the 3rd most-cited issue.\n\nThis figure has trended higher over the last 4 years.\n\nFurthermore, 26% of small business owners cited low quality and availability of labor, up from 23% in August and close to the highest reading on record.\n\nAt the same time, 20% cited inflation, up 4 percentage points from the prior month.\n\nWeak sales, labor shortages, and inflation are pressuring small businesses.",
+      "ko": "미국 소기업 중 매출 부진을 최대 애로로 꼽은 비율이 11%(2021년 이후 최고)로 3개월 연속 상승했고, 인력난(26%)과 인플레이션(20%) 부담이 겹치고 있다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2134723928266281265",
+      "media": [
+        "https://pbs.twimg.com/media/HZ6RCZVWsAAzu9y.jpg"
+      ],
+      "media_note": "미국 소기업 매출 부진 응답 비율 추이 차트 1장",
+      "views": 82863,
+      "likes": 352
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-19 10:23",
+      "text": "Global Central Bank Update:\n-Taiwan hiked rates for the first time since 2024, 12.5 bps increase to 2.125% (highest level in 18 years).\n-Chile hiked rates for the first time since 2022, 25 bps increase to 4.7%.\n-Philippines hiked rates for the fifth time this year, 25 bps increase to 5.75%.\n-Indonesia hiked rates for the fifth time this year, 25 bps increase to 6.25%.\n-Colombia hikes rates for the fifth time this year, 25 bps increase to 12.5%.",
+      "ko": "글로벌 중앙은행 금리 인상 릴레이: 대만 2024년 이후 첫 인상(2.125%, 18년 최고), 칠레 2022년 이후 첫 인상(4.7%), 필리핀·인도네시아·콜롬비아는 올해 5번째 인상이라는 정리입니다.",
+      "url": "https://x.com/charliebilello/status/2134308549983384047",
+      "media": [
+        "https://pbs.twimg.com/media/HZ6WC0vXYAA7uFu.png"
+      ],
+      "media_note": "글로벌 주요국 중앙은행 금리 변동 요약 표 1장",
+      "views": 43118,
+      "likes": 232
+    },
+    {
+      "author": "Jim Bianco",
+      "handle": "@biancoresearch",
+      "role": "비앙코 리서치 대표(짐 비앙코)",
+      "time_et": "2026-12-19 10:00",
+      "text": "1/7\n\nInflation Is a Choice, and We Have Chosen It\n\nWe’ve been arguing that inflation is a choice because we’ve deglobalized. The U.S. is unlikely to go back. The ban on Chinese cars is the latest in this deglobalization. \n\nThis kind of legislation drives up the price of goods.\n🧵 https://t.co/aucvLNJpZK",
+      "ko": "짐 비앙코가 중국산 자동차 금지 등 탈세계화 입법이 상품 가격을 끌어올린다며 '인플레이션은 우리가 스스로 택한 결과'라고 분석한 스레드 첫 글입니다.",
+      "url": "https://x.com/biancoresearch/status/2134302738163060876",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 51568,
+      "likes": 361
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "글로벌 금융·지정학 속보 계정",
+      "time_et": "2026-12-18 16:38",
+      "text": "TRUMP SAID TAIWAN-MADE CHIPS ARE PRODUCED IN CHINA, ADDED THAT HE COMMUNICATES WITH NVIDIA CEO JENSEN HUANG THROUGH REPRESENTATIVES AND PREDICTED A MAJOR DEVELOPMENT IN CUBA WITHIN TWO YEARS.",
+      "ko": "트럼프 대통령이 대만산 반도체가 중국에서 생산된다고 발언하고, 젠슨 황 엔비디아 CEO와는 대리인을 통해 소통하고 있다고 말한 속보입니다.",
+      "url": "https://x.com/FirstSquawk/status/2134040751436911051",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 35923,
+      "likes": 113
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "글로벌 금융·지정학 속보 계정",
+      "time_et": "2026-12-18 16:39",
+      "text": "TRUMP SAID THE US SEEKS TO END THE IRAN CONFLICT, CLAIMING IRAN COULD LOSE ITS OIL EXPORTS WITHIN TWO WEEKS, WHILE DISCUSSING US TROOP PRESENCE IN SOUTH KOREA AND A POSSIBLE MEETING WITH NORTH KOREAN LEADER KIM JONG UN NEXT YEAR.",
+      "ko": "트럼프 대통령이 이란 분쟁 종식을 원하며 2주 안에 이란의 원유 수출이 끊길 수 있다고 발언하는 한편, 주한미군과 내년 김정은 회동 가능성도 언급했다는 속보입니다.",
+      "url": "https://x.com/FirstSquawk/status/2134040791299572170",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 37503,
+      "likes": 157
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "앤트로픽($ANT) 시가총액이 공식적으로 2조 달러를 돌파해 11월 25일 저점 대비 112% 급등하고 스페이스X 추격에 나섰다는 소식으로, 12/18 금요일 AI 주도 랠리와 주말 AI 밸류체인 흐름을 상징하는 핵심 장면입니다.",
+      "조회 46만 7천+, 좋아요 3,912의 주요 시장 분석 계정(@KobeissiLetter) 게시물이며 시총 2조 달러 돌파 차트 1장이 첨부돼 시황 영상 메인 자료로 쓰기 좋습니다."
+    ]
+  }
+}
