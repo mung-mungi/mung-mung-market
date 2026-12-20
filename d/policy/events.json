@@ -11048,6 +11048,22 @@
   "has_detail": false
  },
  {
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "nasdaq_pct": null,
+  "mkt_note": "주말 — 장 없음",
+  "tier": "small",
+  "has_detail": false,
+  "id": "e692",
+  "date": "2026-12-19",
+  "status": "발생",
+  "thread": "이스라엘 정치",
+  "title": "네타냐후 지지자들, 텔아비브 고속도로 6시간 점거 — 경찰 43명 다치고 45명 체포",
+  "summary": "아이젠코트 새 정부에 반대하는 네타냐후 지지 시위대가 19일 밤 텔아비브 아얄론 고속도로를 약 6시간 막고 경찰차에 불을 질렀습니다. 경찰은 45명을 체포했고 경찰관 43명이 다쳐 13명이 병원에 실려 갔다고 밝혔습니다. 네타냐후 전 총리는 경찰 폭력이 \"전례 없다\"며 골란 치안장관을 탓하면서도 비폭력 반대를 당부했습니다. 22일 트럼프 회담을 앞둔 아이젠코트 정부가 안에서도 거센 반발을 받고 있다는 뜻입니다.",
+  "source_url": "https://www.timesofisrael.com/liveblog-december-20-2026/",
+  "media": "타임스오브이스라엘"
+ },
+ {
   "id": "e691",
   "date": "2026-12-20",
   "month": "2026-12",
@@ -11062,6 +11078,22 @@
   "tier": "small",
   "thread": "후티-사우디 전선",
   "has_detail": false
+ },
+ {
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "nasdaq_pct": null,
+  "mkt_note": "주말 — 장 없음",
+  "tier": "small",
+  "has_detail": false,
+  "id": "e693",
+  "date": "2026-12-20",
+  "status": "진행중",
+  "thread": "이란 내부 암살",
+  "title": "테헤란 서쪽서 차량 폭발, 이란 기술 전문가 숨져 — 이란 매체 \"표적 암살\"",
+  "summary": "이란 국영 매체에 따르면 20일 오전 8시 30분께(현지 시각) 테헤란 서쪽 사파다슈트에서 픽업트럭이 폭발해 지식기반 기업에서 일하던 전문가와 운전기사가 숨졌습니다. 타스님은 \"보안 관련 동기\"라고 했고, 파르스는 \"표적 암살\"이라고 보도했습니다. 누가 했는지와 숨진 사람의 신원은 아직 밝혀지지 않았고 당국이 조사 중입니다. 22일 트럼프·아이젠코트 회담을 앞두고 이란이 보복을 언급하면 긴장이 다시 오를 수 있다는 것이 우리 판단입니다.",
+  "source_url": "https://www.timesofisrael.com/liveblog_entry/iranian-technological-specialist-driver-killed-in-blast-near-tehran-local-news-agency-assassination",
+  "media": "타임스오브이스라엘(타스님·파르스 인용)"
  },
  {
   "id": "e660",
