@@ -1,0 +1,600 @@
+{
+  "req": "12/22(화) 05:30 KST 1차 수집 — 12/20(일) 15:35 ET ~ 12/21(월) 15:35 ET 뉴욕장·장후 실적·AI 밸류체인·거시/금리/지정학: 앤트로픽($ANT) 나스닥100 편입 당일 -10%·버리 공매도 언급·Claude Opus/Sonnet 5.6 출시, 오픈AI Voyager·GPT-Ada(AMD MI355X·엔비디아 GB300 소프트웨어 해자 우회 벤치마크), 젠슨 황 엔비디아 연말 서한, 네비우스($NBIS) 하향·$SMH 유입·코스피/삼성전자+10%, S&P 500 4거래일 +6.5%·연기금 $630억 매수 전망, 유가 -23%에도 10년물 4.98%·10Y-2Y 역전 임박·차량대출 연체율 5.66%·미 이라크 공습·대중 반도체 법안·PCE 프리뷰·12/21~22 실적($PAYX 등) — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-22T05:39:40+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-21 09:48",
+      "text": "BREAKING: Anthropic stock, $ANT, extends losses to nearly -10% on the day after surging +27.5% last week.\n\nAnthropic officially joined the Nasdaq 100 today. https://t.co/sFJVdgnPI5",
+      "ko": "앤트로픽($ANT)이 나스닥 100 공식 편입 당일인 월요일 장중 낙폭을 -10% 가까이 키웠으며, 지난주 +27.5% 급등 이후 차익실현 매물이 출회됐다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135024733125251568",
+      "media": [
+        "https://pbs.twimg.com/media/HaEhdIsXMAA1CZd.png"
+      ],
+      "media_note": "앤트로픽($ANT) 장중 주가 하락 차트 1장",
+      "views": 389965,
+      "likes": 4647
+    },
+    {
+      "author": "OpenAI",
+      "handle": "@OpenAI",
+      "role": "오픈AI 공식 계정",
+      "time_et": "2026-12-21 09:08",
+      "text": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://t.co/iAyjKBPaJU",
+      "ko": "오픈AI가 기업·연구자에게 차세대 프론티어 모델을 조기 제공하는 'OpenAI Voyager' 프로그램을 출범하고, 칩 설계·커널 최적화·SW 엔지니어링 등에 특화된 첫 모델 'GPT-Ada'를 공개했습니다.",
+      "url": "https://x.com/OpenAI/status/2135014448427565210",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg"
+      ],
+      "media_note": "OpenAI Voyager 및 GPT-Ada 소개 영상 썸네일 1장",
+      "views": 6319233,
+      "likes": 42555
+    },
+    {
+      "author": "Claude",
+      "handle": "@claudeai",
+      "role": "앤트로픽 클로드 공식 계정",
+      "time_et": "2026-12-21 14:36",
+      "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m",
+      "ko": "앤트로픽 클로드가 코딩·분석·디자인 성능과 고위험 분야 안전장치를 강화한 신모델 'Claude Opus 5.6'과 'Claude Sonnet 5.6' 출시를 공식 발표했습니다.",
+      "url": "https://x.com/claudeai/status/2135097185549070631",
+      "media": [
+        "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg"
+      ],
+      "media_note": "Claude Opus 5.6·Sonnet 5.6 출시 홍보 영상 썸네일 1장",
+      "views": 1984075,
+      "likes": 38403
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 리서치 기관(세미애널리시스)",
+      "time_et": "2026-12-21 11:17",
+      "text": "🚨🚨BREAKING NEWS 🚨🚨 OpenAI’s GPT-Ada just made AMD MI355X beat the best public NVIDIA GB300 NVL72 implementation by up to 2.09x in tokens/$!\n\nUnfortunately for AMD, GPT-Ada also knows how to optimize NVIDIA GPUs.\n\nAt 500 tok/s/user, GPT-Ada delivers 4.64x the throughput per GPU of the best public GB300 implementation, beating even the best public Vera Rubin NVL72 stack by 2.14x in tokens/$.\n\nOpenAI estimates that a $100M hardware bill could shrink to as little as $28M serving the same traffic, depending on the target generation speed.\n\nWe benchmarked and validated @OpenAI’s Kimi K3.1 Pro results on SemiAnalysis AgentX 1.0. (1/5)🧵 \nhttps://t.co/EUYUVcSqDu",
+      "ko": "오픈AI의 GPT-Ada가 AMD MI355X의 달러당 토큰 효율을 공개된 최상위 엔비디아 GB300 NVL72 대비 최대 2.09배 높였고, 엔비디아 GPU도 최적화해 GB300 처리량을 4.64배 끌어올려 $1억 하드웨어 비용을 $2,800만까지 줄일 수 있다는 벤치마크 속보입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135047112945459497",
+      "media": [
+        "https://pbs.twimg.com/media/HaE2CP7X0AAKdrh.jpg"
+      ],
+      "media_note": "GPT-Ada 적용 시 AMD MI355X·NVIDIA GB300·Vera Rubin 추론 성능 비교 차트 1장",
+      "views": 105855,
+      "likes": 1056
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 리서치 기관(세미애널리시스)",
+      "time_et": "2026-12-21 14:02",
+      "text": "BREAKING NEWS🚨🚨: OPENAI HAS BYPASSED MOST OF NVIDIA’S “SOFTWARE MOAT” WITH GPT-ADA using its own agentically written software stack, getting GB300 to achieve better results than Rubin running on NVIDIA’s “software moat.”\n\nThis calls into question the value of NVIDIA’s “software moat” if next-gen models can use /goal to rewrite better software stacks and copy and paste features from NVIDIA’s ecosystem into other chip ecosystems.",
+      "ko": "오픈AI가 GPT-Ada의 에이전트 기반 자체 소프트웨어 스택으로 엔비디아의 '소프트웨어 해자(CUDA)' 상당 부분을 우회해 GB300에서 루빈(Rubin) 기본 스택을 능가하는 성능을 냈다는 분석입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135088438672073184",
+      "media": [
+        "https://pbs.twimg.com/media/HaFbnt_WoAAfWi9.jpg"
+      ],
+      "media_note": "GPT-Ada 소프트웨어 스택 vs 엔비디아 기존 스택 성능 비교 차트 1장",
+      "views": 34458,
+      "likes": 454
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 리서치 기관(세미애널리시스)",
+      "time_et": "2026-12-21 14:40",
+      "text": "Congrats to the Anthropic team on launching Claude Opus 5.6! It scores 33.7% on GDPx, level with GPT-Ada at 33.6%, and sits atop the leaderboard. Claude Sonnet 5.6 scores 22.1%.\n\nOpus 5.5 was SOTA at the start of November with 11.9%. Since then, both OAI and ANT have dramatically pushed the frontier, but no other lab has managed to surpass Opus 5.5. (1/5)🧵\nhttps://t.co/gGAdIcj8vm",
+      "ko": "앤트로픽의 Claude Opus 5.6이 GDPx 벤치마크 33.7%로 GPT-Ada(33.6%)와 함께 리더보드 최상단에 올랐으며, Sonnet 5.6은 22.1%를 기록해 11월 초 Opus 5.5(11.9%) 대비 두 달 만에 프론티어가 급진전했다는 평가입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135097998149394837",
+      "media": [
+        "https://pbs.twimg.com/media/HaFkUJUX0AAiUpi.jpg"
+      ],
+      "media_note": "GDPx 벤치마크 모델별 리더보드 차트 1장",
+      "views": 49189,
+      "likes": 497
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 주식·실적 속보 계정(스톡마켓뉴스)",
+      "time_et": "2026-12-21 13:13",
+      "text": "HERE IS THE FULL LETTER NVIDIA $NVDA CEO JENSEN HUANG JUST SENT TO ALL NVIDIA EMPLOYEES\n\n\"Dear NVIDIANs,\n\nAs we wrap up the year, I want to wish all of you a restful and well-deserved holiday with the people you love.\n\nThe last several weeks have been incredibly difficult for you and humbling for me. I let you down. I deeply regret my personal failings and the pain they brought you. I've learned hard lessons. Being back at the company is a privilege I do not take for granted. I will work tirelessly to earn back your trust and be a better leader for all of you. Together, we will make our company even stronger.\n\nI am so proud of what you accomplished this year.\n\nRTX Spark reinvented the PC. Vera, our standalone CPU, is industry-leading. We shipped the first co-packaged silicon photonics. And Vera Rubin, our most ambitious generation of AI factories, is in full production.\n\nYou are building America's open frontier AI ecosystem for the world, with models like Nemotron for agents, Cosmos for physical AI, GR00T for robotics, Alpamayo for autonomous vehicles, Earth-2 for climate and Proteina-Complexa for biology.\n\nAI helps people do what was once impossible. That's why we must keep AI open. Keeping AI open means empowering individuals, startups, small businesses and established companies to innovate and compete. It means bringing everyone along: students and teachers, caregivers and builders, artists and inventors, farmers and entrepreneurs. AI is for all of us.\n\nOpen must also stand for safety. We build safeguards and transparency into our models, and we open-sourced OpenShell, our agent safety technology. We will work with policymakers to keep AI both open and safe.\n\nYour work is everywhere. Thousands of startups and iconic century-old companies are reinventing themselves on NVIDIA platforms. We launched CUDA-X tools that accelerate agents across every field of science and engineering. Our computing powers new discoveries, from radiology to quantum computing. Our self-driving technology is on the road with Mercedes-Benz, and our robotics technology is at work in Caterpillar machines and Siemens factories.\n\nIn the new year, DSX POD and Kyber Galaxy will take us to new frontiers, from AI factories on Earth to computing in space.\n\nAcross America, your work is creating jobs for electricians, plumbers and steelworkers, and helping us become a nation of builders again.\n\nI've always known, and now feel more deeply than ever, that what we've built together is extraordinary. In 33 years, we've grown from a scrappy startup into essential infrastructure. Gamers, scientists, creators, developers, suppliers, customers and shareholders count on us, and now so do the U.S. government and trusted partners around the world. That responsibility calls for the highest standard from every one of us, and most of all from me. We are strengthening how we protect our technology, with new board oversight and new compliance, security and intelligence leadership. There's more to do, and I couldn't be prouder to do it with you.\n\nI'm all in.\n\nHappy holidays, everyone. Enjoy the time to rest and recharge. Thank you for everything you do.\n\nJensen\"",
+      "ko": "엔비디아($NVDA) CEO 젠슨 황이 전 직원에게 보낸 연말 서한 전문으로, 최근 몇 주간의 어려움에 대해 직원들에게 사과하며 컴플라이언스와 경영에 전념하겠다는 메시지를 담았습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2135076186338341301",
+      "media": [
+        "https://pbs.twimg.com/media/HaFQeWoW4AA_kTh.jpg"
+      ],
+      "media_note": "젠슨 황 엔비디아 전 직원 연말 서한 원문 캡처 1장",
+      "views": 88205,
+      "likes": 1122
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-21 13:42",
+      "text": "BREAKING: Michael Burry says he's getting closer to shorting Anthropic, $ANT.\n\n\"The AI bubble has popped, and this will become apparent in 2027,\" he",
+      "ko": "마이클 버리가 앤트로픽($ANT) 공매도에 가까워지고 있으며 'AI 버블은 이미 터졌고 2027년에 명백해질 것'이라고 발언했다는 속보입니다.",
+      "url": "https://x.com/unusual_whales/status/2135083514856914947",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 141781,
+      "likes": 1052
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가(라이언 데트릭)",
+      "time_et": "2026-12-21 11:10",
+      "text": "Nasdaq-100 changes today and $ANT is being added. \n\nTurns out, getting added is worse than being removed. \n\n$ANT $CRWV https://t.co/WrQzfRAdSJ",
+      "ko": "오늘 나스닥 100 리밸런싱으로 앤트로픽($ANT)이 편입됐으나, 역사적으로 지수 편입 종목의 이후 수익률이 오히려 제외 종목보다 부진했다는 통계 분석입니다.",
+      "url": "https://x.com/RyanDetrick/status/2135045184601698317",
+      "media": [
+        "https://pbs.twimg.com/media/HaE0Q2GW0AAn1pN.jpg",
+        "https://pbs.twimg.com/media/HaE0RQgWEAAb7e2.jpg",
+        "https://pbs.twimg.com/media/HaE0RwSW8AAhu_Q.jpg"
+      ],
+      "media_note": "나스닥 100 편입·제외 종목 역사적 수익률 비교 차트 3장",
+      "views": 9816,
+      "likes": 45
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·애널리스트 속보 계정(월스트리트 엔진)",
+      "time_et": "2026-12-21 06:58",
+      "text": "Cantor Fitzgerald DOWNGRADED $NBIS to Neutral from Overweight, expecting data center delays to push Q4 revenue below the low end of company guidance and potentially jeopardize its $12B-$13B revenue target for 2027.\n\nAnalyst Brett Knoblauch said Nebius exceeded Cantor’s Q3 revenue https://t.co/bAOnjF3kRa",
+      "ko": "캔터 피츠제럴드가 네비우스($NBIS) 투자의견을 비중확대(Overweight)에서 중립(Neutral)으로 하향하며, 데이터센터 지연으로 4분기 매출이 가이던스 하단을 밑돌고 2027년 $120억~$130억 목표도 위협받을 수 있다고 지적했습니다.",
+      "url": "https://x.com/wallstengine/status/2134981856521273492",
+      "media": [
+        "https://pbs.twimg.com/media/HaD6rSObEAA3HUC.png"
+      ],
+      "media_note": "네비우스($NBIS) 투자의견 하향 요약 이미지 1장",
+      "views": 90856,
+      "likes": 231
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-21 11:26",
+      "text": "BREAKING: The semiconductor ETF, $SMH, attracted +$600 million worth of inflows last week.\n\nThis follows +$1.7 billion worth of inflows in the previous week, marking a sharp reversal from -$3.9 billion in outflows in the week ending December 4th.\n\nYear-to-date, $SMH has posted https://t.co/bFgukzHZZF",
+      "ko": "반도체 ETF($SMH)에 지난주 +6억 달러가 순유입돼 전주 +17억 달러에 이어 2주 연속 자금 유입을 기록하며, 12월 4일 주간 -39억 달러 유출에서 뚜렷한 반전을 보였다는 소식입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135049241596703171",
+      "media": [
+        "https://pbs.twimg.com/media/HaEiGyXWYAABxhy.png"
+      ],
+      "media_note": "반도체 ETF($SMH) 주간 자금 유출입 추이 차트 1장",
+      "views": 110465,
+      "likes": 376
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-21 11:37",
+      "text": "OpenAI and Anthropic, $ANT, have floated selling companies access to unreleased AI models, with some talks involving nine-figure deals, per Axios.\n\nSome firms see the offers as coercive.",
+      "ko": "오픈AI와 앤트로픽($ANT)이 미공개 AI 모델 접근권을 기업에 판매하는 방안을 타진 중이며 일부 협상은 억 달러대 규모에 달한다는 Axios 보도입니다.",
+      "url": "https://x.com/unusual_whales/status/2135051922210013211",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 119448,
+      "likes": 387
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "글로벌 금융·지정학 속보 계정(월터 블룸버그)",
+      "time_et": "2026-12-21 15:16",
+      "text": "DEEPSEEK MODEL CAN BREAK INTO SOME WEB APPS IN LESS THAN FIVE MINUTES - THE INFORMATION, CITING EVALUATION FROM THOUGHTFUL",
+      "ko": "딥시크(DeepSeek) 모델이 일부 웹 애플리케이션을 5분 이내에 침투할 수 있다는 보안 평가 결과가 나왔다는 The Information 속보입니다.",
+      "url": "https://x.com/DeItaone/status/2135107157435813909",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 51349,
+      "likes": 115
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·애널리스트 속보 계정(월스트리트 엔진)",
+      "time_et": "2026-12-21 15:23",
+      "text": "$META just launched Muse Network, allowing your Muse to talk to your friends’ Muse and work together on tasks like coordinating schedules and making plans. https://t.co/5E6iYXVXZ1",
+      "ko": "메타($META)가 개인 AI 'Muse'끼리 친구의 Muse와 직접 소통해 일정 조율과 계획을 협업하는 'Muse Network'를 출시했다는 소식입니다.",
+      "url": "https://x.com/wallstengine/status/2135109044436349037",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135107188829925376/img/btgcR2xWZ9n2UaNv.jpg"
+      ],
+      "media_note": "메타 Muse Network 시연 영상 썸네일 1장",
+      "views": 9225,
+      "likes": 72
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "비스포크 인베스트먼트 그룹(시장·차트 리서치)",
+      "time_et": "2026-12-21 07:30",
+      "text": "Cisco $CSCO trended lower from early June through the 11/20 low.  It has been shot out of a cannon since with a 44% gain, and it closed at new all-time highs on Friday.  Usually stocks do the opposite - take the stairs up and the elevator down. https://t.co/I59qNz6Wm6",
+      "ko": "시스코($CSCO)가 6월 초부터 11월 20일 저점까지 하락세를 보이다 이후 44% 급등해 금요일 사상 최고가로 마감했다는 차트 분석입니다.",
+      "url": "https://x.com/bespokeinvest/status/2134989965150851156",
+      "media": [
+        "https://pbs.twimg.com/media/HaEB-U-XgAEV-ab.png"
+      ],
+      "media_note": "시스코($CSCO) 주가 44% 반등 및 신고가 차트 1장",
+      "views": 7548,
+      "likes": 24
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트·기술적 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-21 14:40",
+      "text": "$PLTR now up +45% in one month since Peter Thiel dropped $122,000,000 on shares 🌶️ https://t.co/ajyBL77VUg",
+      "ko": "팔란티어($PLTR)가 피터 틸의 1억 2,200만 달러 규모 매입 이후 한 달 만에 +45% 상승했다는 차트입니다.",
+      "url": "https://x.com/TrendSpider/status/2135098116496085044",
+      "media": [
+        "https://pbs.twimg.com/media/HaFjaaWWsAAks7-.jpg"
+      ],
+      "media_note": "팔란티어($PLTR) 최근 1개월 +45% 급등 차트 1장",
+      "views": 21006,
+      "likes": 162
+    },
+    {
+      "author": "Jim Cramer",
+      "handle": "@jimcramer",
+      "role": "CNBC '매드 머니' 진행자(짐 크레이머)",
+      "time_et": "2026-12-21 05:36",
+      "text": "New Gemini Helium enterprise product drives absurd buying in Google...",
+      "ko": "구글의 신규 기업용 제품 'Gemini Helium' 출시가 구글 주가에 강한 매수세를 불러일으키고 있다는 짐 크레이머의 장전 논평입니다.",
+      "url": "https://x.com/jimcramer/status/2134961153335800016",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 116684,
+      "likes": 637
+    },
+    {
+      "author": "Jim Cramer",
+      "handle": "@jimcramer",
+      "role": "CNBC '매드 머니' 진행자(짐 크레이머)",
+      "time_et": "2026-12-21 06:55",
+      "text": "Kospi highest close since December ten; Samsung up ten percent, Hynix 2%",
+      "ko": "한국 코스피가 12월 10일 이후 최고 종가를 기록했고 삼성전자가 10%, SK하이닉스가 2% 상승했다는 짐 크레이머의 아시아 반도체 장세 언급입니다.",
+      "url": "https://x.com/jimcramer/status/2134981147658490084",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 70926,
+      "likes": 181
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-21 10:30",
+      "text": "The US equity market experienced a historic rebound last week:\n\nThe S&amp;P 500 rose +5.9% between Wednesday and Friday last week, its strongest 3-day rolling performance since April 2025.\n\nExcluding April 2025, this marks its largest 3-day gain since November 2020.\n\nFurthermore, all https://t.co/L3DOox0DSo",
+      "ko": "지난주 수~금 3거래일간 S&P 500이 +5.9% 급등해 2025년 4월 이후 가장 강한 3일 랠리(그 이전은 2020년 11월 이후 최대)를 기록했다는 분석입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135035062060269679",
+      "media": [
+        "https://pbs.twimg.com/media/HaEgT2aXEAA9Q-B.jpg"
+      ],
+      "media_note": "S&P 500 3거래일 롤링 수익률 역사적 비교 차트 1장",
+      "views": 111056,
+      "likes": 420
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-21 00:33",
+      "text": "Pension Funds are forecasted to buy a staggering $63 billion worth of U.S. stocks this month, the 2nd largest monthly estimate in history, only behind March 2020 📈 🤑 🥳 https://t.co/QOfGk6XwcY",
+      "ko": "미국 연기금이 이달 말까지 무려 630억 달러 규모의 미국 주식을 매수할 것으로 전망되며, 이는 2020년 3월 이후 사상 두 번째로 큰 월간 추정치라는 데이터입니다.",
+      "url": "https://x.com/Barchart/status/2134884945952710704",
+      "media": [
+        "https://pbs.twimg.com/media/HaCii5XW0AAh5f1.jpg"
+      ],
+      "media_note": "미국 연기금 월간 주식 리밸런싱 매수 추정치 차트 1장",
+      "views": 76369,
+      "likes": 634
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-21 12:36",
+      "text": "BREAKING: Global equity funds attracted +$12.5 billion in inflows in the week ending December 16th, according to LSEG data.\n\nEuropean equity funds led demand, attracting +$13.6 billion, followed by Asian funds at +$3.6 billion, while US funds saw -$8.1 billion in outflows. https://t.co/JIdAP8VKZU",
+      "ko": "LSEG 집계 기준 12월 16일 주간 글로벌 주식 펀드에 +125억 달러가 순유입됐으며 유럽(+136억 달러)·아시아(+36억 달러)가 주도한 반면 미국 펀드는 -81억 달러 유출을 기록했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135066898500907082",
+      "media": [
+        "https://pbs.twimg.com/media/HaEgtdEWoAADkLH.png"
+      ],
+      "media_note": "지역별 글로벌 주식 펀드 주간 자금 유출입 차트 1장",
+      "views": 91709,
+      "likes": 221
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가(라이언 데트릭)",
+      "time_et": "2026-12-21 11:45",
+      "text": "S&amp;P 500 up 1% three days in a row. Four is the record. Could it happen today? https://t.co/TfOKNlMaWd",
+      "ko": "S&P 500이 3거래일 연속 1% 이상 상승했으며 역대 최장 기록은 4거래일 연속인데 오늘 새 기록을 쓸 수 있을지 주목된다는 통계 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2135054046666899903",
+      "media": [
+        "https://pbs.twimg.com/media/HaE8Vi1XUAATdi0.jpg"
+      ],
+      "media_note": "S&P 500 3거래일 연속 1%+ 상승 사례별 이후 수익률 표 1장",
+      "views": 6590,
+      "likes": 80
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장·ETF·거시 차트 애널리스트(마이크 자카르디)",
+      "time_et": "2026-12-21 09:46",
+      "text": "S&amp;P 500 +6.5% last 4 sessions... best rally since April 2025 https://t.co/iYOUndjouT",
+      "ko": "S&P 500이 최근 4거래일 동안 +6.5% 올라 2025년 4월 이후 최고의 단기 랠리를 펼치고 있다는 차트입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2135024005698535703",
+      "media": [
+        "https://pbs.twimg.com/media/HaEhBPWXIAE7qSK.png"
+      ],
+      "media_note": "S&P 500 최근 4거래일 +6.5% 반등 차트 1장",
+      "views": 3730,
+      "likes": 39
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장·ETF·거시 차트 애널리스트(마이크 자카르디)",
+      "time_et": "2026-12-21 14:46",
+      "text": "Morgan Stanley's Mike Wilson: ‘The path is now clear for a robust rally into 2027,’ @seekingalpha https://t.co/ffOt8eSjDd",
+      "ko": "모건스탠리 마이크 윌슨이 '2027년으로 향하는 견조한 랠리의 길이 열렸다'고 전망했다는 소식입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2135099487030747531",
+      "media": [
+        "https://pbs.twimg.com/media/HaFlq2uW4AA8tZw.png"
+      ],
+      "media_note": "모건스탠리 마이크 윌슨 전망 기사 카드 이미지 1장",
+      "views": 3166,
+      "likes": 36
+    },
+    {
+      "author": "Liz Ann Sonders",
+      "handle": "@LizAnnSonders",
+      "role": "찰스 슈왑 수석 투자 전략가(리즈 앤 손더스)",
+      "time_et": "2026-12-21 07:21",
+      "text": "Profitable R2 small caps continue to trounce non-profitable ones (with spread ~18%) https://t.co/wLso0Z6xlL",
+      "ko": "러셀 2000 소형주 내에서 흑자 기업이 적자 기업을 약 18%p 격차로 계속 압도하고 있다는 찰스 슈왑 차트 분석입니다.",
+      "url": "https://x.com/LizAnnSonders/status/2134987652910965206",
+      "media": [
+        "https://pbs.twimg.com/media/HaD_9JMXQAAHjVM.jpg",
+        "https://pbs.twimg.com/media/HaD_9JTWkAA0-5f.jpg"
+      ],
+      "media_note": "러셀 2000 흑자 vs 적자 소형주 성과 격차 차트 2장",
+      "views": 15555,
+      "likes": 58
+    },
+    {
+      "author": "Liz Ann Sonders",
+      "handle": "@LizAnnSonders",
+      "role": "찰스 슈왑 수석 투자 전략가(리즈 앤 손더스)",
+      "time_et": "2026-12-21 07:18",
+      "text": "Rolling correlations: 10y yield and oil vs. S&amp;P 500 (latter racing up toward positive correlation) https://t.co/IaSqgkugHw",
+      "ko": "미국 10년물 국채금리·유가와 S&P 500 간의 롤링 상관관계 추이로, 유가와 증시의 상관관계가 빠르게 양(+)의 영역으로 올라오고 있다는 분석입니다.",
+      "url": "https://x.com/LizAnnSonders/status/2134986854315483554",
+      "media": [
+        "https://pbs.twimg.com/media/HaD_Oq6XkAATFSl.jpg",
+        "https://pbs.twimg.com/media/HaD_Oq6WMAANvFR.jpg"
+      ],
+      "media_note": "10년물 금리·유가 대 S&P 500 롤링 상관관계 차트 2장",
+      "views": 14149,
+      "likes": 30
+    },
+    {
+      "author": "Jim Bianco",
+      "handle": "@biancoresearch",
+      "role": "비안코 리서치(짐 비안코, 채권·거시 리서치)",
+      "time_et": "2026-12-21 08:26",
+      "text": "The price of crude oil has gone from $116 down to $89, a 23% decline… The 10-year yield went from 4.99… to 4.98 today. One basis point move.\n\nFrom this week's Rational Dissent with @AlexMalitas and @gblaha44. Full episode below 👇 https://t.co/oHfZbIiZ93",
+      "ko": "국제 유가가 배럴당 116달러에서 89달러로 23% 급락했는데도 미국 10년물 국채금리는 4.99%에서 4.98%로 단 1bp밖에 움직이지 않았다는 짐 비안코의 채권시장 분석입니다.",
+      "url": "https://x.com/biancoresearch/status/2135003916110889113",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135003809365520385/img/oYs4Qm4yUdOp9GOo.jpg"
+      ],
+      "media_note": "유가 하락 vs 10년물 국채금리 경직성 해설 영상 썸네일 1장",
+      "views": 23936,
+      "likes": 126
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-21 01:25",
+      "text": "The 10-Year minus 2-Year Treasury Yield Curve is approaching its first new inversion (from positive to negative) since 2022 🚨 The last 10 U.S. recessions have each been foreshadowed by a yield curve inversion 👀 https://t.co/P8yiNTqJpw",
+      "ko": "미국 국채 10년물-2년물 금리차가 2022년 이후 처음으로 다시 양(+)에서 음(-)으로의 역전(인버전) 직전에 근접했다는 경고 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134898040200737141",
+      "media": [
+        "https://pbs.twimg.com/media/HaCudFgXYAAZLZw.jpg"
+      ],
+      "media_note": "미국 국채 10년-2년 장단기 금리차 추이 차트 1장",
+      "views": 46577,
+      "likes": 495
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-20 22:34",
+      "text": "U.S. Car Loan Delinquencies (90+ Days) have surged to an all-time high of 5.66%, surpassing the Global Financial Crisis peak 🚨 https://t.co/FqoP11XpfP",
+      "ko": "미국 자동차 대출 90일 이상 연체율이 5.66%로 사상 최고치를 경신하며 2008년 글로벌 금융위기 고점을 넘어섰다는 거시 경고 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134854997204512969",
+      "media": [
+        "https://pbs.twimg.com/media/HaCHTqMW8AAowuT.png"
+      ],
+      "media_note": "미국 자동차 대출 90일+ 연체율 사상 최고치(5.66%) 차트 1장",
+      "views": 222454,
+      "likes": 2327
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-21 01:56",
+      "text": "Euro has fallen to its most oversold level relative to the U.S. Dollar in more than 11 years 📉 📉 https://t.co/i7OKVNFVkE",
+      "ko": "유로화가 미국 달러 대비 11년여 만에 가장 극심한 과매도 구간으로 떨어졌다는 환율 차트입니다.",
+      "url": "https://x.com/Barchart/status/2134905757262815681",
+      "media": [
+        "https://pbs.twimg.com/media/HaC1eRNW4AAm7eF.png"
+      ],
+      "media_note": "유로/달러(EUR/USD) 11년 만의 과매도 기술적 차트 1장",
+      "views": 58082,
+      "likes": 800
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가(라이언 데트릭)",
+      "time_et": "2026-12-21 10:04",
+      "text": "US Dollar at a big trendline and CTAs are quite long. https://t.co/VcAQuFfQCP",
+      "ko": "미국 달러 지수가 주요 추세선에 도달한 가운데 CTA(추세추종 펀드)의 달러 매수 포지션이 상당히 쏠려 있다는 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2135028692732559622",
+      "media": [
+        "https://pbs.twimg.com/media/HaElR25XIAA8P85.jpg"
+      ],
+      "media_note": "미국 달러 추세선 및 CTA 포지셔닝 차트 1장",
+      "views": 13919,
+      "likes": 86
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-21 14:11",
+      "text": "BREAKING: Global seaborne crude oil and condensate imports surged to a record 47.5 million barrels per day in November, according to Kpler.\n\nAccording to Vortexa, these imports rose to a record 45.5 million barrels per day last month.\n\nThis marks a sharp recovery from ~37 million https://t.co/gOwVyBCdrS",
+      "ko": "케플러(Kpler) 집계 기준 11월 전 세계 해상 원유·콘덴세이트 수입량이 하루 4,750만 배럴로 사상 최고치를 경신했다는 에너지 수급 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135090816037347459",
+      "media": [
+        "https://pbs.twimg.com/media/HaEizkSXkAAPiGl.jpg"
+      ],
+      "media_note": "글로벌 해상 원유·콘덴세이트 일일 수입량 사상 최고치 차트 1장",
+      "views": 80183,
+      "likes": 292
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-21 12:51",
+      "text": "BREAKING: The US has conducted an assassination strike in Iraq that targeted Iranian \"elements,\" per Axios.\n\nInitial reports in Iraqi media suggest that at least three people were killed in the strikes.\n\nUS oil prices are now above $81/barrel.",
+      "ko": "미국이 이라크에서 이란 관련 인물을 겨냥한 표적 공습을 감행해 최소 3명이 사망했다는 Axios 보도와 함께 미 유가가 배럴당 81달러를 상회했다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135070687085605266",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 215618,
+      "likes": 2056
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-21 10:37",
+      "text": "Trump has said Iran is losing badly, and \"desperate for a deal.\"",
+      "ko": "트럼프 대통령이 이란이 크게 패하고 있으며 '협상을 절실히 원하고 있다'고 발언했다는 지정학 속보입니다.",
+      "url": "https://x.com/unusual_whales/status/2135036822489375078",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 125629,
+      "likes": 263
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시경제·금융 속보 매체(제로헤지)",
+      "time_et": "2026-12-21 15:05",
+      "text": "\"China Will Surely Retaliate\": Congress One Vote Away From Handing Trump The Chip Bill That Could Blow Up The Truce https://t.co/wbZmZbhZ0y",
+      "ko": "미국 의회가 미·중 무역 휴전을 깨뜨릴 수 있는 대중국 반도체 규제 법안 통과까지 단 1표를 남겨두고 있으며 중국의 보복이 우려된다는 보도입니다.",
+      "url": "https://x.com/zerohedge/status/2135104315119251768",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 31478,
+      "likes": 71
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "거시경제·금융 속보 매체(제로헤지)",
+      "time_et": "2026-12-21 15:04",
+      "text": "Who is most at risk from AI in the hedge fund space (source Goldman). https://t.co/XQ4WtYBjuN https://t.co/T86dWQylkZ",
+      "ko": "골드만삭스 분석 기준으로 헤지펀드 업계에서 AI 변화에 가장 큰 리스크에 노출된 영역을 정리한 차트입니다.",
+      "url": "https://x.com/zerohedge/status/2135104089268863189",
+      "media": [
+        "https://pbs.twimg.com/media/HaFpy-iXAAAz4S6.jpg"
+      ],
+      "media_note": "골드만삭스 헤지펀드 AI 리스크 노출도 차트 1장",
+      "views": 34994,
+      "likes": 67
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-21 10:17",
+      "text": "Costco, $COST, is using nearly $490 million in tariff refunds to cut prices on items like ribeye steaks, coffee, toilet paper and baby wipes.\n\nThe refunds came after the Supreme Court struck down Trump's emergency tariffs. The $1.50 hot dog combo stays put.",
+      "ko": "코스트코($COST)가 연방대법원의 비상관세 위헌 판결 이후 받은 약 4억 9,000만 달러 규모의 관세 환급금을 스테이크·커피·생필품 가격 인하에 투입한다는 소식입니다.",
+      "url": "https://x.com/unusual_whales/status/2135031789945073767",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 161377,
+      "likes": 1558
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장·ETF·거시 차트 애널리스트(마이크 자카르디)",
+      "time_et": "2026-12-21 10:01",
+      "text": "Headline PCE m/m a goose egg expected\nCore +0.22% or so \n\n70% of CPI sectors with 3%+ inflation through last month... https://t.co/9OqsU3gaSh",
+      "ko": "이번 주 발표될 헤드라인 PCE는 전월 대비 0%, 근원(Core) PCE는 +0.22% 수준이 예상되는 가운데 지난달 기준 CPI 품목의 70%가 여전히 3% 이상 물가상승률을 보이고 있다는 차트입니다.",
+      "url": "https://x.com/MikeZaccardi/status/2135027764726006175",
+      "media": [
+        "https://pbs.twimg.com/media/HaEkcCgXoAI9F_M.png"
+      ],
+      "media_note": "PCE 예상치 및 CPI 3%+ 인플레이션 품목 비중 차트 1장",
+      "views": 6049,
+      "likes": 36
+    },
+    {
+      "author": "Earnings Whispers",
+      "handle": "@eWhispers",
+      "role": "실적 발표 일정·어닝 캘린더 전문 계정(어닝스 위스퍼스)",
+      "time_et": "2026-12-21 10:36",
+      "text": "#earnings after the close today and before the open tomorrow, December 22, 2026\n\nhttps://t.co/hLn2sKQPuw\n\n$PAYX $RFIL https://t.co/1nhOVi6umO https://t.co/kYeHpDPHxB",
+      "ko": "12월 21일 장 마감 후 및 12월 22일 장 시작 전 주요 실적 발표 예정 종목($PAYX, $RFIL) 캘린더입니다.",
+      "url": "https://x.com/eWhispers/status/2135036679744528840",
+      "media": [
+        "https://pbs.twimg.com/media/HaEsYQ6XsAAubIh.png"
+      ],
+      "media_note": "12/21 장후·12/22 장전 실적 발표 일정표 이미지 1장",
+      "views": 25081,
+      "likes": 24
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 주식·실적 속보 계정(스톡마켓뉴스)",
+      "time_et": "2026-12-21 13:57",
+      "text": "SpaceX $SPCX just sent out this press release:\n\n\"SpaceX Shares Now in the Hands of 9.2 Million American Children\n\nDecember 21, 2026\n\nIn the first distribution under our commitment to donate a SpaceX share to every American child eligible, SpaceX has now distributed one share of its Class A common stock into every Trump Account claimed as of December 17, 2026, funding 9.2 million accounts. SpaceX CEO Elon Musk has matched the gift and personally contributed one additional SpaceX share into each of those accounts. Millions of American children now own a piece of the company building the future of space exploration, connectivity and Super Intelligence.\n\nSince we first announced our intent to contribute, millions of additional families have claimed their children's Trump Accounts. SpaceX will make additional contributions as more accounts are claimed. All children born on or before December 31, 2026 are eligible to receive two shares of SpaceX stock, and families have up to December 2028 to claim their children's accounts.\n\nThis contribution builds on the personal gift from SpaceX President and COO Gwynne Shotwell, and her husband Robert, who this month distributed SpaceX shares to accounts of approximately 2 million children ages 11 to 17.\n\nSpaceX is building the infrastructure of the future and working to make life multiplanetary. We believe every child deserves a stake in the American economy and a share in the future SpaceX is building, from Starship carrying humanity to Mars and Starlink connecting the world, to Grok advancing scientific discoveries.\n\nOwnership is a defining part of the American Dream, that is why SpaceX is committed to supporting the Invest America project. And we encourage every American family whose children are eligible to claim their Trump Accounts.\"",
+      "ko": "스페이스X($SPCX)가 12월 17일 기준 신청된 920만 개의 미국 아동 '트럼프 계좌'에 클래스A 보통주 1주씩을 배분했고 일론 머스크가 개인적으로 1주씩 매칭 기부했다는 공식 보도자료입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2135087353970794747",
+      "media": [
+        "https://pbs.twimg.com/media/HaFalsuXsAATyCz.jpg"
+      ],
+      "media_note": "스페이스X 920만 아동 주식 배분 공식 보도자료 캡처 1장",
+      "views": 24621,
+      "likes": 134
+    }
+  ],
+  "pick": {
+    "index": 3,
+    "reason": [
+      "오픈AI의 신모델 GPT-Ada가 에이전트 기반 커널 최적화로 AMD MI355X의 달러당 토큰 효율을 엔비디아 GB300 NVL72 대비 최대 2.09배 높이고, 엔비디아 GPU에서도 4.64배 처리량을 끌어내 $1억 하드웨어 비용을 $2,800만까지 줄일 수 있다는 세미애널리시스 검증 속보로, AI 반도체 밸류체인 판도를 뒤흔드는 핵심 이슈입니다.",
+      "조회 10.5만+, 좋아요 1,056을 기록한 반도체 전문 리서치 계정(@SemiAnalysis_)의 원문과 MI355X·GB300·Vera Rubin 비교 벤치마크 차트 1장이 함께 첨부돼 시황 영상 메인 장면으로 활용하기 좋습니다."
+    ]
+  }
+}
