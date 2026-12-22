@@ -1,0 +1,654 @@
+{
+  "req": "12/23(수) 05:30 KST 1차 수집 — 12/21(월) 15:35 ET ~ 12/22(화) 15:35 ET 뉴욕장·장후 실적·AI 밸류체인·거시/금리/지정학: 중동 긴장(이라크·호르무즈 유조선 피격) 유가 +5%($84.34 마감)·나스닥 선물 급락, S&P 글로벌 엔비디아($NVDA) AA- 하향·반도체 급락·케이던스(-13%)/시놉시스(-11%) EDA 충격·미 의회 대중 칩 수출통제·인텔($INTC) 중국 CSP 칩 수주·젠슨 황 No Priors 발언, 오픈AI GPT-6.2 Cyber·금융용 GPT-6.3 Astra·앤트로픽($ANT) 6연승 마감·CIA AI 공조, 10년물 5% 돌파·소비자신뢰 92.2 쇼크·고용 냉각·M2 +6.2%·CTA $600억 매수 전망·$KBH 장후 실적·스페이스X 스타십 전체 회수·모더나 +733% — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-23T05:41:04+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 08:27",
+      "text": "BREAKING: US oil prices surge +5% toward $85/barrel and Nasdaq 100 futures fall -1.7% amid reports that the US has assassinated Iranian \"elements\" in Iraq and that four oil tankers have come under fire from Iran's IRGC in the Strait of Hormuz today. https://t.co/9mbSdMbniK",
+      "ko": "미국이 이라크 내 이란 관련 인물을 암살하고 호르무즈 해협에서 유조선 4척이 이란 혁명수비대(IRGC)의 공격을 받았다는 보도에 미국 유가가 +5% 급등해 $85에 육박하고 나스닥100 선물이 -1.7% 급락했다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135366608218415508",
+      "media": [
+        "https://pbs.twimg.com/media/HaJYGPtXIAEOlYk.jpg",
+        "https://pbs.twimg.com/media/HaJYGt_WgAASLpN.jpg"
+      ],
+      "media_note": "미국 유가 급등 및 나스닥100 선물 하락 장중 차트 2장",
+      "views": 420149,
+      "likes": 3947
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 12:17",
+      "text": "BREAKING: S&P Global has downgraded Nvidia, $NVDA, from AA to AA- with a negative outlook, citing \"potential export-control violations\" and \"executive oversight.\"\n\nS&P cites \"material weaknesses\" in internal controls, deficiencies in executive oversight, and ongoing investigations.\n\nWhile S&P maintains that Nvidia's business and financial fundamentals remain strong, it warns of another potential downgrade if export control violations are established or previous disclosures regarding Nvidia's exposure to China prove misleading.\n\nNvidia's management and governance assessment has also been revised from \"neutral\" to \"moderately negative.\"",
+      "ko": "S&P 글로벌이 '잠재적 수출통제 위반', '내부통제 중대 취약점', '경영진 감독 미흡'을 이유로 엔비디아($NVDA) 신용등급을 AA에서 AA-(전망 부정적)로 한 단계 하향했다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135424453416726780",
+      "media": [],
+      "media_note": "없음",
+      "views": 241037,
+      "likes": 1765
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시 속보 계정(StockMKTNewz)",
+      "time_et": "2026-12-22 12:09",
+      "text": "S&P Global just cut Nvidia's $NVDA credit rating by 1 notch down to AA- from AA\n\nNvidia's credit rating is still considered High Investment Grade by S&P Global https://t.co/LxsGfEeti4",
+      "ko": "S&P 글로벌이 엔비디아($NVDA) 신용등급을 AA에서 AA-로 1노치 하향했으나 여전히 우량 투자등급(High Investment Grade) 범주라는 요약입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2135422497474392323",
+      "media": [
+        "https://pbs.twimg.com/media/HaKLUK4WkAAgBoZ.jpg"
+      ],
+      "media_note": "엔비디아($NVDA) 신용등급 하향 관련 이미지 1장",
+      "views": 23536,
+      "likes": 63
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "미국 증시·매크로 속보 계정(Wall St Engine)",
+      "time_et": "2026-12-22 07:31",
+      "text": "CHIP & AI STOCKS ARE TRADING LOWER THIS MORNING:\n\nNASDAQ -1.2%  \nS&P 500 -0.4%  \n\n$LRCX -6.6%  \n$AMD -5.7%  \n$DELL -5.5%  \n$NVDA -5.3%  \n$ASML -4.8%  \n$TSM -4.5%  \n$MU -4.5%  \n$INTC -4.0%  \n$CRWV -4.0%  \n$AVGO -3.9% https://t.co/5VwLOXYYJa",
+      "ko": "오전장 반도체·AI 종목이 일제히 급락하며 나스닥 -1.2% 하락 속에 $LRCX -6.6%, $AMD -5.7%, $DELL -5.5%, $NVDA -5.3%, $ASML -4.8%, $TSM -4.5%, $MU -4.5%, $INTC -4.0%, $AVGO -3.9%를 기록했다는 집계입니다.",
+      "url": "https://x.com/wallstengine/status/2135352405709738345",
+      "media": [
+        "https://pbs.twimg.com/media/HaJLlYja0AAykGH.jpg"
+      ],
+      "media_note": "반도체·AI 주요 종목 하락률 요약 이미지 1장",
+      "views": 32398,
+      "likes": 168
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "미국 증시·매크로 속보 계정(Wall St Engine)",
+      "time_et": "2026-12-22 15:32",
+      "text": "Cadence $CDNS is down 13%, on pace for its WORST day since 2008. Synopsys $SNPS is down nearly 11%.\n\nThe two dominate chip design software.\n\nYesterday, OpenAI said GPT-Ada designed CPU cores from scratch with an estimated 5x the throughput of a reference core. https://t.co/r3xlpfEfZu",
+      "ko": "전일 오픈AI가 GPT-Ada로 CPU 코어를 바닥부터 설계해 기준 코어 대비 5배 처리량을 달성했다고 밝힌 여파로, 반도체 설계 SW(EDA) 양강인 케이던스($CDNS)가 -13%(2008년 이후 최악), 시놉시스($SNPS)가 -11% 가까이 급락했다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2135473577311002936",
+      "media": [
+        "https://pbs.twimg.com/media/HaK5Nj7a0AAHMYt.jpg",
+        "https://pbs.twimg.com/media/HaK5QkMacAAGxP4.jpg"
+      ],
+      "media_note": "케이던스($CDNS)·시놉시스($SNPS) 급락 주가 차트 2장",
+      "views": 5270,
+      "likes": 18
+    },
+    {
+      "author": "Lisa Abramowicz",
+      "handle": "@lisaabramowicz1",
+      "role": "블룸버그 TV 앵커(Lisa Abramowicz)",
+      "time_et": "2026-12-22 04:58",
+      "text": "The new US chip-export restriction bills - plus November rules closing loopholes that allowed China to access Nvidia chips in overseas data centers - could put as much as $44 billion of Nvidia data center revenue at risk next year: Jefferies. https://t.co/LybxWLMMjp",
+      "ko": "미국의 신규 칩 수출통제 법안과 11월 해외 데이터센터 우회 접속 차단 규정이 겹치면서 내년 엔비디아 데이터센터 매출의 최대 $440억이 위험에 노출될 수 있다는 제프리스(Jefferies) 분석입니다.",
+      "url": "https://x.com/lisaabramowicz1/status/2135314146111480265",
+      "media": [],
+      "media_note": "없음",
+      "views": 48421,
+      "likes": 292
+    },
+    {
+      "author": "Lisa Abramowicz",
+      "handle": "@lisaabramowicz1",
+      "role": "블룸버그 TV 앵커(Lisa Abramowicz)",
+      "time_et": "2026-12-22 05:04",
+      "text": "How much has Chinese demand been underpinning the US data center buildout? By one estimate, remote access to US data centers makes up about 13% of China’s overseas compute. A rule blocking this “would compound risks” for Oracle and others: Capstone DC https://t.co/qgRREUaEda",
+      "ko": "중국의 해외 컴퓨팅 수요 중 약 13%가 미국 데이터센터 원격 접속에서 나오며, 이를 차단하는 규정이 도입될 경우 오라클 등 미국 데이터센터 사업자 리스크가 가중될 것이라는 캡스톤 DC 분석입니다.",
+      "url": "https://x.com/lisaabramowicz1/status/2135315440226230460",
+      "media": [],
+      "media_note": "없음",
+      "views": 24270,
+      "likes": 263
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문·전 핌코 CEO(Mohamed El-Erian)",
+      "time_et": "2026-12-22 09:00",
+      "text": "The tighter restrictions on US tech exports approved by Congress are one of the three highly likely consequences of the Jensen Huang saga that I identified a few weeks ago (the other two being a string of political and corporate investigations, and pressure on Nvidia’s role as “AI’s central bank”).\nUnsurprisingly, both China and the European Union have expressed concerns about this bill, which is now on President Trump’s desk for signature.\nChina is threatening retaliation, though it is far from clear how strong it will be or how it relates to the upcoming expiry of the tariff truce with the US.\nMeanwhile, Europe is trying to figure out how to deal with the possibility of de facto secondary restrictions.\n#economy #markets #chips #tech #exports",
+      "ko": "미 의회가 승인한 대미 기술 수출통제 강화가 몇 주 전 예측했던 '젠슨 황 사태'의 3대 후속 파장(정치·기업 조사 연쇄, 엔비디아 위상 압박, 수출통제 강화) 중 하나가 현실화된 것이라는 분석입니다.",
+      "url": "https://x.com/elerianm/status/2135375034050871355",
+      "media": [
+        "https://pbs.twimg.com/media/HaJgQMsWcAAYc26.png"
+      ],
+      "media_note": "관련 칼럼·보도 캡처 이미지 1장",
+      "views": 27276,
+      "likes": 142
+    },
+    {
+      "author": "Chamath Palihapitiya",
+      "handle": "@chamath",
+      "role": "소셜캐피털 CEO·벤처투자자(Chamath Palihapitiya)",
+      "time_et": "2026-12-22 13:24",
+      "text": "The flurry of bills related to chips and AI over the past few days may trigger a trade war with China.",
+      "ko": "최근 며칠간 쏟아진 반도체·AI 관련 법안들이 중국과의 전면적인 무역전쟁을 촉발할 수 있다는 경고입니다.",
+      "url": "https://x.com/chamath/status/2135441279014305934",
+      "media": [],
+      "media_note": "없음",
+      "views": 80720,
+      "likes": 908
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 리서치 기관(세미애널리시스)",
+      "time_et": "2026-12-22 05:50",
+      "text": "Intel scores surprise windfall with Chinese CSPs.\n\nReuters reports ByteDance, Alibaba and Tencent have big demand on Intel Crescent Island (D270) chips.\n\nThe D270 is an air-cooled PCIe inference card with 160GB of LPDDR5X, up to 480GB. It goes after the same server sockets as Nvidia's RTX Pro 5500, and demand jumped after RTX Pro shipments were placed on hold. The D270 is fabbed on TSMC N3P, where Intel can shift its Lunar Lake allocation, but memory sourcing falls on ODMs and OEMs. The main risk is whether the D270 will face the same scrutiny as the RTX Pro as its shipments scale.\n\nWe first flagged this to clients about a month ago on Nov 24. (1/2)🧵",
+      "ko": "로이터 보도를 인용해 바이트댄스·알리바바·텐센트 등 중국 대형 클라우드(CSP)들이 인텔의 공랭식 PCIe 추론 카드 'Crescent Island(D270, LPDDR5X 160~480GB)'에 대규모 수요를 보이며 인텔이 뜻밖의 수혜를 입었다는 분석입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135327094389321771",
+      "media": [
+        "https://pbs.twimg.com/media/HaI0rS8W0AAK5Og.jpg"
+      ],
+      "media_note": "인텔 Crescent Island(D270) 칩 관련 이미지 1장",
+      "views": 39290,
+      "likes": 253
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 리서치 기관(세미애널리시스)",
+      "time_et": "2026-12-22 00:37",
+      "text": "B300 NVL72 now reaches 1,370 tok/s/user P90 interactivity on DeepSeek V4.1 Flash FP4 AgentX with Dynamo + SGLang 🚀  That is 1.42x the Dec 1 curve (961 tok/s/user), on the official SGLang nightly image from main, not a side branch. 1/4🧵 https://t.co/VIL4KHfZdB",
+      "ko": "엔비디아 B300 NVL72가 공식 SGLang 나이틀리 빌드와 Dynamo 조합으로 DeepSeek V4.1 Flash FP4 AgentX에서 사용자당 1,370 tok/s(P90)를 달성해 12월 1일(961 tok/s) 대비 1.42배 향상됐다는 벤치마크 결과입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135248452380471746",
+      "media": [
+        "https://pbs.twimg.com/media/HaHtJwhWYAAkc09.jpg"
+      ],
+      "media_note": "B300 NVL72 DeepSeek V4.1 Flash 추론 성능 곡선 차트 1장",
+      "views": 33532,
+      "likes": 197
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시 속보 계정(StockMKTNewz)",
+      "time_et": "2026-12-22 11:02",
+      "text": "NVIDIA $NVDA CEO JENSEN HUANG SAYS HE CREATED A NEW \"INTERIM CHIEF OPERATING TEAM\" IN CASE THE COMPANY IS SUDDENLY WITHOUT A CEO AGAIN\n\nHere is what he said on the No Priors podcast, per Bloomberg:\n\n- He worked with the board on a plan for \"in the event I'm hit by a bus,\" and said recently it felt that way\n- The team would keep Nvidia executing, with roles like sales, supply chain management and finance\n- He won't name an heir apparent, saying it often creates dysfunction\n- He wants the board to be able to pick the best CEO, inside or outside Nvidia\n- He says no one can know today who will be best for the next 10 to 20 years\n- He says the US should aim to keep 90% market share in AI chips",
+      "ko": "젠슨 황 엔비디아 CEO가 No Priors 팟캐스트에서 갑작스러운 CEO 부재 상황에 대비해 이사회와 함께 '임시 최고운영팀(Interim Chief Operating Team)'을 신설했다고 밝힌 내용을 정리했습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2135405600875958622",
+      "media": [
+        "https://pbs.twimg.com/media/HaJ8EyIWUAACkv7.jpg"
+      ],
+      "media_note": "젠슨 황 인터뷰 관련 이미지 1장",
+      "views": 48697,
+      "likes": 421
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "미국 증시·매크로 속보 계정(Wall St Engine)",
+      "time_et": "2026-12-22 07:16",
+      "text": "$NVDA CEO Jensen Huang told @NoPriorsPod that Nvidia has hired intelligence veterans for the first time and plans to expand the team.\n\nThe team will share information with the U.S. government about potential misuse of Nvidia’s chips and let officials decide how to respond. https://t.co/s3uCn2NOH8",
+      "ko": "젠슨 황 CEO가 엔비디아 사상 처음으로 정보기관 출신 베테랑들을 영입해 팀을 확대하고 있으며, 엔비디아 칩 오남용 가능성에 대해 미국 정부와 정보를 공유할 것이라고 밝혔다는 보도입니다.",
+      "url": "https://x.com/wallstengine/status/2135348843877396781",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135348271979823104/img/eHgt-q5u9a_xDljz.jpg"
+      ],
+      "media_note": "젠슨 황 No Priors 팟캐스트 출연 이미지 1장",
+      "views": 27743,
+      "likes": 107
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "기업 실적발표·경영진 발언 아카이브(The Transcript)",
+      "time_et": "2026-12-22 11:57",
+      "text": "$NVDA CEO: NVIDIA wants to build one of the world's largest recurring revenue businesses\n\n\"Rather than selling the product, we're essentially going to be renting the product...We've lowered the bar for the amount of capital that's necessary to deploy large infrastructure for all of our ecosystem partners. And for our shareholders, we can monetize our computing for a much longer time....we're gonna build one of the largest recurring revenues businesses in the world, hopefully\"",
+      "ko": "젠슨 황 CEO가 제품을 단순 판매하는 대신 사실상 임대하는 구조로 전환해 세계 최대 규모의 반복매출(Recurring Revenue) 비즈니스를 구축하겠다고 밝힌 발언 발췌입니다.",
+      "url": "https://x.com/TheTranscript_/status/2135419459984650607",
+      "media": [],
+      "media_note": "없음",
+      "views": 5680,
+      "likes": 25
+    },
+    {
+      "author": "OpenAI",
+      "handle": "@OpenAI",
+      "role": "오픈AI 공식 계정",
+      "time_et": "2026-12-21 15:46",
+      "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://t.co/vUNOfepWpk",
+      "ko": "오픈AI가 취약점 탐지·패치 작성·배포 전 레드티밍에 특화된 최고 성능 보안 모델 'GPT-6.2 Cyber'를 공식 출시했습니다.",
+      "url": "https://x.com/OpenAI/status/2135114759423078503",
+      "media": [
+        "https://pbs.twimg.com/media/HaFwv9UbEAAnfVm.jpg"
+      ],
+      "media_note": "GPT-6.2 Cyber 소개 영상 썸네일 1장",
+      "views": 1557615,
+      "likes": 10796
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 리서치 기관(세미애널리시스)",
+      "time_et": "2026-12-22 12:20",
+      "text": "GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%.\n\nThanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵 https://t.co/cvDd78WfVn",
+      "ko": "오픈AI의 GPT-6.2 Cyber가 GDPx 사이버보안 벤치마크에서 64.8%를 기록해 기존 최고 기록(GPT-6 Cyber 57.4%)을 크게 경신했다는 검증 결과입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135425325416726596",
+      "media": [
+        "https://pbs.twimg.com/media/HaKOBGnWUAAQfwt.jpg"
+      ],
+      "media_note": "GDPx 사이버보안 벤치마크 비교 차트 1장",
+      "views": 33927,
+      "likes": 153
+    },
+    {
+      "author": "OpenAI",
+      "handle": "@OpenAI",
+      "role": "오픈AI 공식 계정",
+      "time_et": "2026-12-22 15:02",
+      "text": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://t.co/p3QuGRfhAz",
+      "ko": "오픈AI가 'ChatGPT for Financial Services'에 강화된 금융 추론 모델 'GPT-6.3 Astra'와 기업 스크리너·정밀 금융 검색 등 투자 리서치 도구를 탑재하는 대규모 업그레이드를 발표했습니다.",
+      "url": "https://x.com/OpenAI/status/2135466129850249397",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135466045414731776/img/iKkuAukdqBciQkEv.jpg"
+      ],
+      "media_note": "ChatGPT for Financial Services 업그레이드 영상 썸네일 1장",
+      "views": 92066,
+      "likes": 1120
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(Barchart)",
+      "time_et": "2026-12-22 13:34",
+      "text": "Anthropic $ANT just saw its 6-day winning streak end after soaring to its most overbought level since going public 🚨 With a market cap now higher than $AVGO, $META, and $TSLA, is it time for the stock to cool off? For magnified bearish exposure, consider the Tradr 2X Short Anthropic Daily ETF $ANTZ from @TradrETFs",
+      "ko": "앤트로픽($ANT)이 상장 이후 최고 과매수 구간까지 급등해 시가총액이 브로드컴($AVGO)·메타($META)·테슬라($TSLA)를 넘어선 뒤 6거래일 연속 상승 행진을 마감했다는 차트 분석입니다.",
+      "url": "https://x.com/Barchart/status/2135443759655444507",
+      "media": [
+        "https://pbs.twimg.com/media/HaKew7jXIAEg3b9.png"
+      ],
+      "media_note": "앤트로픽($ANT) 주가 및 과매수 지표 차트 1장",
+      "views": 19375,
+      "likes": 61
+    },
+    {
+      "author": "Anthropic",
+      "handle": "@AnthropicAI",
+      "role": "앤트로픽 공식 계정",
+      "time_et": "2026-12-21 19:01",
+      "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://t.co/U1MrrPM92P",
+      "ko": "앤트로픽이 내부 차세대 프론티어 모델을 14일간 안전성 연구 등에는 쓰되 더 강력한 모델 개발에는 투입하지 않는 'AI 자기개선 속도제한' 파일럿을 완료하고 결과를 공개했습니다.",
+      "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+      "media": [],
+      "media_note": "없음",
+      "views": 842429,
+      "likes": 3941
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "글로벌 금융·지정학 속보(FirstSquawk)",
+      "time_et": "2026-12-22 15:00",
+      "text": "US SPY AGENCIES PARTNER WITH AI FIRMS IN RACE TO COUNTER CHINA\n\nCIA SHARING ECONOMIC INTELLIGENCE ON CHINA'S AI PROGRAMMES WITH OPENAI, ANTHROPIC AND OTHER US AI COMPANIES.\n\nNSA COLLABORATING WITH AI LABS ON ENCRYPTION AND DEFENCE AGAINST FOREIGN INTELLIGENCE THREATS.\n\nPARTNERSHIP SEEKS TO STRENGTHEN US NATIONAL SECURITY AND COMPETITIVENESS IN AI.\n\nARRANGEMENT BLURS THE BOUNDARY BETWEEN GOVERNMENT INTELLIGENCE AND PRIVATE-SECTOR TECHNOLOGY DEVELOPMENT.\n\nRAISES LEGAL AND POLICY CONCERNS OVER SHARING INTELLIGENCE FOR COMMERCIAL ADVANTAGE.\n\nCHINA HAS CRITICISED THE PARTNERSHIP; US OFFICIALS SAY THE ARRANGEMENT COMPLIES WITH THE LAW.",
+      "ko": "미국 CIA가 중국 AI 프로그램 관련 경제 정보를 오픈AI·앤트로픽 등 미국 AI 기업과 공유하고 NSA가 암호화 협력을 진행하는 등 미 정보기관이 대중 AI 경쟁에 본격 공조하고 있다는 속보입니다.",
+      "url": "https://x.com/FirstSquawk/status/2135465543289479523",
+      "media": [],
+      "media_note": "없음",
+      "views": 13111,
+      "likes": 12
+    },
+    {
+      "author": "Google DeepMind",
+      "handle": "@GoogleDeepMind",
+      "role": "구글 딥마인드 공식 계정",
+      "time_et": "2026-12-22 09:18",
+      "text": "We’re sharing an early assessment of our security oversight agent: a built-in defense to help autonomous AI work independently while keeping safety at the center.\n\nWorking alongside our existing safeguards, it combines rule-based code and selective AI reasoning to inspect actions before they run – all without slowing down routine work.\n\nFind out more → https://t.co/rSK6a42hCa",
+      "ko": "구글 딥마인드가 자율 AI 에이전트가 독립적으로 작업하는 동안 안전성을 유지하도록 돕는 내장 방어 체계 '보안 감독 에이전트(Security Oversight Agent)' 초기 평가 결과를 공개했습니다.",
+      "url": "https://x.com/GoogleDeepMind/status/2135379373309960493",
+      "media": [
+        "https://pbs.twimg.com/tweet_video_thumb/HaJkBqrXsAA78WG.jpg"
+      ],
+      "media_note": "구글 딥마인드 보안 감독 에이전트 소개 이미지 1장",
+      "views": 53187,
+      "likes": 603
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(Barchart)",
+      "time_et": "2026-12-21 21:41",
+      "text": "10-Year Treasury Yield jumps back above 5% 📈 👀 https://t.co/n4nltSP4m7",
+      "ko": "미국 10년물 국채금리가 다시 5% 선을 돌파하며 채권시장 금리 압력이 재차 커졌다는 차트 속보입니다.",
+      "url": "https://x.com/Barchart/status/2135203966736638309",
+      "media": [
+        "https://pbs.twimg.com/media/HaHEsWnXcAEXZu3.png"
+      ],
+      "media_note": "미국 10년물 국채금리 5% 돌파 차트 1장",
+      "views": 41990,
+      "likes": 628
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 13:28",
+      "text": "US Treasuries continue to underperform:\n\nTreasury Notes and Bonds maturing in more than 12 months have underperformed 3-month Treasury Bills, considered a proxy for cash, by -3 percentage points so far in 2026, on track for the 5th annual underperformance over the last 6 years.\n\nThis follows outperformance of +2.0 percentage points last year and underperformance of -5.0 percentage points in 2024.\n\nBy comparison, in 2022, 3-month Treasury bills outperformed Treasury Notes and Bonds by +14.0 percentage points.\n\nAs a result, Treasury Bills have outperformed Treasuries by +24 percentage points since the start of 2022, as T-Bills returned +21% while Treasuries fell -3%.\n\nFor perspective, US CPI Inflation has risen +20% over the same period.\n\nMeanwhile, the 0-3 Month Treasury Bond ETF, $SGOV, has attracted +$57 billion so far in 2026, more than any other fixed-income ETF, bringing its total assets under management to a record $126 billion.\n\n\"Higher for longer\" and inflation are redefining bond markets.",
+      "ko": "만기 12개월 초과 미 국채가 2026년 들어 현금 대용인 3개월 T-Bill 대비 -3%p 부진하며 장기채 약세가 이어지고 있다는 분석입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135442379947524488",
+      "media": [
+        "https://pbs.twimg.com/media/HaJoqytXgAAvuM6.png"
+      ],
+      "media_note": "미 장기 국채 vs 3개월 T-Bill 수익률 비교 차트 1장",
+      "views": 86193,
+      "likes": 275
+    },
+    {
+      "author": "Liz Ann Sonders",
+      "handle": "@LizAnnSonders",
+      "role": "찰스슈왑 수석 투자전략가(Liz Ann Sonders)",
+      "time_et": "2026-12-22 11:05",
+      "text": "Big reversal in December Consumer Confidence Index from @Conferenceboard … down to 92.2 vs 101.8 est. & 102.4 prior; present situation 119.9 vs 131.3 prior; expectations 73.8 vs. 83.0 prior https://t.co/cTQIOd7ttu",
+      "ko": "12월 컨퍼런스보드 소비자신뢰지수가 92.2로 예상치(101.8)와 전월치(102.4)를 크게 하회하며 급반전했고, 현재상황지수(119.9)와 기대지수(73.8) 모두 급락했다는 지표 정리입니다.",
+      "url": "https://x.com/LizAnnSonders/status/2135406450575102196",
+      "media": [
+        "https://pbs.twimg.com/media/HaJ82IbWEAAZxro.jpg"
+      ],
+      "media_note": "12월 컨퍼런스보드 소비자신뢰지수 추이 차트 1장",
+      "views": 9742,
+      "likes": 51
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문·전 핌코 CEO(Mohamed El-Erian)",
+      "time_et": "2026-12-22 13:18",
+      "text": "As regards US data, today brought a downside surprise in December consumer confidence.\nThe Conference Board reported a much sharper-than-expected drop in the aggregate measure of 10.2 points to 92.2, reversing virtually all of November’s gain (Bloomberg data below).\nThe results are a bit of a puzzle, especially given how the broad declines across various survey metrics contrast with the jump in the earlier-released UMich sentiment index.\nYour thoughts, please?\n#economy #markets",
+      "ko": "12월 컨퍼런스보드 소비자신뢰지수가 전월 대비 10.2p 급락한 92.2로 11월 반등분을 사실상 전부 반납하며 미국 경제지표에 하방 서프라이즈를 안겼다는 논평입니다.",
+      "url": "https://x.com/elerianm/status/2135439833820545189",
+      "media": [
+        "https://pbs.twimg.com/media/HaKbNi0XUAErZkO.jpg"
+      ],
+      "media_note": "블룸버그 컨퍼런스보드 소비자신뢰지수 차트 1장",
+      "views": 16082,
+      "likes": 80
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 09:32",
+      "text": "US labor demand is rapidly deteriorating:\n\nNew job postings on Indeed fell -14% YoY in the week ending December 4th, to the lowest level since the 2020 pandemic.\n\nMoM, this metric dropped -15%, its biggest MoM decline since April 2020.\n\nSince the February 2022 peak, new job postings have now declined -56%.\n\nAs a result, the number of new available vacancies in the US is -19% below pre-pandemic levels recorded in February 2020.\n\nThis points to a significant deterioration in official BLS job openings data, which lags job postings data by several weeks.\n\nThe US labor market is slowing down.",
+      "ko": "12월 4일 주간 인디드(Indeed) 미국 신규 구인공고가 전년 대비 -14%, 전월 대비 -15% 급감해 2020년 팬데믹 이후 최저 수준으로 떨어지며 노동 수요가 빠르게 식고 있다는 분석입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135383040184533218",
+      "media": [
+        "https://pbs.twimg.com/media/HZgczroXYAAHeJH.jpg"
+      ],
+      "media_note": "인디드(Indeed) 미국 신규 구인공고 추이 차트 1장",
+      "views": 254011,
+      "likes": 2327
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-21 19:29",
+      "text": "US job creation is increasingly disconnected from economic growth:\n\nReal GDP grew +2.3% YoY in Q3 2026, posting its 15th consecutive quarterly reading at or above +2.0%.\n\nAt the same time, nonfarm payrolls grew just +0.3%, marking their 8th consecutive quarterly growth below +1.0%.\n\nAs a result, the difference between economic and job growth has been at or above 2.0 percentage points in 4 of the last 5 quarters.\n\nIn previous economic cycles, slowing job growth has often preceded a recession.\n\nHowever, this time, stronger productivity is allowing the economy to expand despite weak hiring.\n\nUS labor productivity rose at an annualized rate of +4.9% last quarter, its strongest quarterly increase since Q3 2020.\n\nImproving productivity is powering US economic growth despite weak job creation.",
+      "ko": "2026년 3분기 미국 실질 GDP는 전년 대비 +2.3%로 15개 분기 연속 +2% 이상 성장한 반면, 비농업 고용 증가는 +0.3%에 그쳐 경제성장과 일자리 창출의 괴리가 심화되고 있다는 분석입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135170928438825131",
+      "media": [
+        "https://pbs.twimg.com/media/HaEijWxXcAAVXyr.png"
+      ],
+      "media_note": "미국 실질 GDP 성장률 vs 비농업 고용 증가율 비교 차트 1장",
+      "views": 172146,
+      "likes": 1091
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(Barchart)",
+      "time_et": "2026-12-22 00:07",
+      "text": "U.S. workers now earn less than 50% of GDP for the first time since the start of the Great Depression 🚨 🚨 https://t.co/foq9vVlH0E",
+      "ko": "미국 근로자 임금이 GDP에서 차지하는 비중이 대공황 시작 이후 처음으로 50% 아래로 내려갔다는 장기 구조 차트입니다.",
+      "url": "https://x.com/Barchart/status/2135240805426122880",
+      "media": [
+        "https://pbs.twimg.com/media/HaHmMqAWgAE2Sld.png"
+      ],
+      "media_note": "미국 GDP 대비 노동소득 비중 장기 추이 차트 1장",
+      "views": 63424,
+      "likes": 1123
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장전략가(Charlie Bilello)",
+      "time_et": "2026-12-22 13:18",
+      "text": "The US Money Supply grew 6.2% over the last year, the biggest YoY increase since April 2022.\n\nAfter a brief hiatus, money printing is back. https://t.co/SJtm0woOGI",
+      "ko": "미국 통화량(M2)이 최근 1년간 +6.2% 증가해 2022년 4월 이후 최대 폭으로 늘어나며 유동성 팽창이 다시 본격화됐다는 분석입니다.",
+      "url": "https://x.com/charliebilello/status/2135439912044536164",
+      "media": [
+        "https://pbs.twimg.com/media/HaKbO8MWIAE8BPL.jpg"
+      ],
+      "media_note": "미국 통화량(M2) 전년 대비 증가율 차트 1장",
+      "views": 18240,
+      "likes": 156
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장전략가(Charlie Bilello)",
+      "time_et": "2026-12-22 09:02",
+      "text": "Global Central Bank rate actions in 2026...\nColombia: +325 bps (9.25% -> 12.50%)\nIndonesia: +150 bps (4.75% -> 6.25%)\nPhilippines: +125 bps (4.50% -> 5.75%)\nAustralia: +125 bps (3.60% -> 4.85%)\nIndia: +75 bps (5.25% -> 6.00%)\nSouth Korea: +75 bps (2.50% -> 3.25%)\nNew Zealand: +75 bps (2.25% -> 3.00%)\nECB: +75 bps (2.00% -> 2.75%)\nDenmark: +75 bps (1.60% -> 2.35%)\nJapan: +75 bps (0.75% -> 1.50%)\nSouth Africa: +50 bps (6.75% -> 7.25%)\nSaudi Arabia: +50 bps (4.25% -> 4.75%)\nNorway: +50 bps (4.00% -> 4.50%)\nHong Kong: +50 bps (4.00% -> 4.50%)\nFed: +50 bps (3.625% -> 4.125%)\nCzech Republic: +50 bps (3.50% -> 4.00%)\nCanada: +50 bps (2.25% -> 2.75%)\nChile: +25 bps (4.50% -> 4.75%)\nPeru: +25 bps (4.25% -> 4.50%)\nUK: +25 bps (3.75% -> 4.00%)\nSweden: +25 bps (1.75% -> 2.00%)\nTaiwan: +12.5 bps (2.00% -> 2.125%)\nThailand: -25 bps (1.25% -> 1.00%)\nPoland: -25 bps (4.00% -> 3.75%)\nMexico: -75 bps (7.00% -> 6.25%)\nBrazil: -125 bps (15.00% -> 13.75%)\nRussia: -200 bps (16% -> 14%)\nTurkey: -200 bps (38% -> 36%)",
+      "ko": "콜롬비아(+325bp)·인도네시아(+150bp)·호주(+125bp)·한국(+75bp) 등 2026년 글로벌 주요 중앙은행들의 금리인상 전환 행보를 한눈에 정리한 표입니다.",
+      "url": "https://x.com/charliebilello/status/2135375471558750584",
+      "media": [
+        "https://pbs.twimg.com/media/HaJgomgWcAADK78.png"
+      ],
+      "media_note": "2026년 글로벌 주요 중앙은행 기준금리 변동 요약표 1장",
+      "views": 37295,
+      "likes": 145
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 계정(Unusual Whales)",
+      "time_et": "2026-12-22 10:18",
+      "text": "Americans are on track to spend over $1 trillion this holiday season for the first time ever, per Bloomberg.\n\nThat's despite record-low consumer confidence and six years of high inflation. Shoppers are leaning on buy now, pay later to keep spending.",
+      "ko": "블룸버그 보도를 인용해 역대급 소비자신뢰 부진과 6년째 이어진 고물가 속에서도 미국인들의 올해 연말 소비가 사상 처음 $1조를 돌파할 전망이며 선구매 후결제(BNPL) 의존도가 높다는 소식입니다.",
+      "url": "https://x.com/unusual_whales/status/2135394551153983767",
+      "media": [],
+      "media_note": "없음",
+      "views": 133278,
+      "likes": 1000
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(Barchart)",
+      "time_et": "2026-12-21 22:01",
+      "text": "CTAs are projected to buy stocks in EVERY SINGLE SCENARIO over the next week and month, potentially totaling more than $60 Billion 👀 https://t.co/7jIUi6M3WF",
+      "ko": "향후 1주~1개월간 어떤 시장 시나리오에서도 CTA(추세추종 펀드)가 주식을 순매수할 전망이며 규모가 $600억을 넘을 수 있다는 수급 표입니다.",
+      "url": "https://x.com/Barchart/status/2135209074497106217",
+      "media": [
+        "https://pbs.twimg.com/media/HaHJVrAW4AAsri4.png"
+      ],
+      "media_note": "골드만삭스 CTA 시나리오별 주식 매수 전망표 1장",
+      "views": 68394,
+      "likes": 510
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "금융 시장 데이터·차트 플랫폼(Barchart)",
+      "time_et": "2026-12-22 00:56",
+      "text": "S&P 500 Buy Trigger Confirmed 🚨\n\n$SPX closed just 0.16 points above Goldman Sachs' trigger price, where CTAs would buy into year-end 📈 🥳 🤑 https://t.co/V84TVQUgfV",
+      "ko": "S&P 500($SPX)이 골드만삭스의 연말 CTA 매수 트리거 가격을 0.16p 웃돌며 마감해 기계적 매수 신호가 확정됐다는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2135253143784927494",
+      "media": [
+        "https://pbs.twimg.com/media/HaHxa12XUAAl4jj.jpg"
+      ],
+      "media_note": "S&P 500 골드만삭스 CTA 매수 트리거 차트 1장",
+      "views": 45482,
+      "likes": 342
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 12:02",
+      "text": "History points to a strong 2027:\n\nThe S&P 500 has returned +14.0% on average in Year 3 of the Presidential cycle since 1928, the strongest performance of any year.\n\nThe index has finished higher in 19 of the 24 pre-election years, or 79.2% of the time.\n\nBy comparison, the S&P 500 has returned just +3.3% on average during midterm years, finishing higher in only 54.2% of cases.\n\nPost-election years have delivered an average return of +7.0%, with positive performance in 60.0% of the time.\n\nMeanwhile, Presidential election years have generated an average return of +8.1% since 1928, with the index finishing higher 76.0% of the time.\n\nHistory suggests US equities are positioned for a strong year ahead.",
+      "ko": "1928년 이후 미국 대통령 임기 3년차(2027년)의 S&P 500 평균 수익률이 +14.0%(상승 확률 79.2%)로 임기 중 가장 강력했다는 역사적 사이클 데이터입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135420729021661268",
+      "media": [
+        "https://pbs.twimg.com/media/HaJoOFLWMAAeBE1.jpg"
+      ],
+      "media_note": "미국 대통령 임기 연차별 S&P 500 평균 수익률 차트 1장",
+      "views": 107612,
+      "likes": 656
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "월가 리서치 기관(Bespoke Investment Group)",
+      "time_et": "2026-12-22 13:30",
+      "text": "S&P 500 breadth remains positive today (A/D line +75) even though the index is down 0.66%.  If it holds, it will be the 5th straight day of positive breadth, which hasn't happened since late June.",
+      "ko": "S&P 500 지수가 장중 -0.66% 하락하는 와중에도 등락주선(A/D line)은 +75로 플러스를 유지해 6월 말 이후 처음으로 5거래일 연속 시장 폭 개선 흐름을 보이고 있다는 분석입니다.",
+      "url": "https://x.com/bespokeinvest/status/2135442749373423694",
+      "media": [],
+      "media_note": "없음",
+      "views": 4776,
+      "likes": 12
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "월가 리서치 기관(Bespoke Investment Group)",
+      "time_et": "2026-12-22 11:06",
+      "text": "So far this year, hypothetically only owning $SPY after hours has gained 14.2%.\n\nHypothetically only owning $SPY intraday (open to close) has declined 6.1%. https://t.co/PMZZ5zBetJ",
+      "ko": "올해 들어 $SPY를 장외(종가→시가)만 보유했을 때 +14.2% 상승한 반면, 장중(시가→종가)만 보유했을 때는 -6.1% 하락해 수익이 장외에 집중됐다는 차트입니다.",
+      "url": "https://x.com/bespokeinvest/status/2135406592086471030",
+      "media": [
+        "https://pbs.twimg.com/media/HaJ84fsWsAA5nW1.png"
+      ],
+      "media_note": "$SPY 2026년 장외 vs 장중 누적 수익률 비교 차트 1장",
+      "views": 7260,
+      "likes": 33
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹 수석 시장전략가(Ryan Detrick)",
+      "time_et": "2026-12-22 12:08",
+      "text": "Spreads on both CCC and HY have been improving lately. Another nice change from the past few months. https://t.co/lU5wR8CDCX",
+      "ko": "최근 몇 달간의 우려와 달리 CCC 등급 및 하이일드(HY) 회사채 크레딧 스프레드가 뚜렷하게 개선되고 있다는 긍정적 신호 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2135422239147229214",
+      "media": [
+        "https://pbs.twimg.com/media/HaKLNSMWcAEJrN_.jpg"
+      ],
+      "media_note": "CCC 및 하이일드(HY) 크레딧 스프레드 추이 차트 1장",
+      "views": 7853,
+      "likes": 35
+    },
+    {
+      "author": "Daily Chartbook",
+      "handle": "@dailychartbook",
+      "role": "기관 리서치 차트 큐레이션(Daily Chartbook)",
+      "time_et": "2026-12-22 05:31",
+      "text": "\"Analysts continue to raise their 2027 quarterly estimates across the board.\"\n\n@yardeni https://t.co/q5ArIhmKav",
+      "ko": "야데니 리서치(Yardeni) 데이터를 인용해 월가 애널리스트들이 2027년 분기별 기업 실적 추정치를 전반적으로 계속 상향 조정하고 있다는 차트입니다.",
+      "url": "https://x.com/dailychartbook/status/2135322251650019745",
+      "media": [
+        "https://pbs.twimg.com/media/HaIwRbuXUAE_0jn.png"
+      ],
+      "media_note": "2027년 S&P 500 분기별 EPS 추정치 상향 추이 차트 1장",
+      "views": 4865,
+      "likes": 15
+    },
+    {
+      "author": "ISABELNET",
+      "handle": "@ISABELNET_SA",
+      "role": "월가 기관 차트 큐레이션(ISABELNET)",
+      "time_et": "2026-12-22 04:49",
+      "text": "📌 MCG Tech\n\nInvestors remain underweight Mega-cap growth and large-cap Tech, with positioning at the 24th percentile. Better news could bring them back to the trade\n👉 https://t.co/blMxcoFA78\n\n@DeutscheBank $spx #spx #tech $qqq #stocks #equity https://t.co/cduoW3bPgI",
+      "ko": "도이치방크 데이터를 인용해 투자자들의 메가캡 성장주·대형 기술주 포지셔닝이 여전히 24백분위의 비중축소 상태여서 호재 시 재유입 여력이 크다는 차트입니다.",
+      "url": "https://x.com/ISABELNET_SA/status/2135311784709857621",
+      "media": [
+        "https://pbs.twimg.com/media/HaImtnIX0AAQhO3.png"
+      ],
+      "media_note": "도이치방크 메가캡 성장주·기술주 포지셔닝 차트 1장",
+      "views": 2468,
+      "likes": 23
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "글로벌 금융·지정학 속보(FirstSquawk)",
+      "time_et": "2026-12-22 14:47",
+      "text": "US CRUDE OIL FUTURES SETTLE 3.27% HIGHER AT $84.34 A BARREL, RISING $2.67.",
+      "ko": "미국 WTI 원유 선물이 중동 긴장 고조 속에 전일 대비 +3.27%(+$2.67) 급등한 배럴당 $84.34에 마감했다는 정산 속보입니다.",
+      "url": "https://x.com/FirstSquawk/status/2135462225775296903",
+      "media": [],
+      "media_note": "없음",
+      "views": 12461,
+      "likes": 16
+    },
+    {
+      "author": "Earnings Whispers",
+      "handle": "@eWhispers",
+      "role": "미국 기업 실적 전문 계정(Earnings Whispers)",
+      "time_et": "2026-12-22 09:18",
+      "text": "$KBH reports after the close today and is the only significant scheduled earnings release remaining in 2026.  Over the past two weeks, we've seen results from $TOL and $LEN, which helped drive KBH down more than 20% since we suggested this trade.  $SPY is up nearly 1.0% during this period.  The real point, though, is that while $KBH is expected to report weak results, those expectations are now well understood, and the trade is at or near its end, with the stock at multi-year lows ahead of the news.\n\nhttps://t.co/F6bDOxL80z",
+      "ko": "오늘 장 마감 후 실적을 발표하는 KB홈($KBH)이 2026년 마지막 주요 예정 실적이며, 앞서 발표된 $TOL·$LEN 실적 여파로 최근 2주간 주가가 20% 이상 하락했다는 프리뷰입니다.",
+      "url": "https://x.com/eWhispers/status/2135379422236561870",
+      "media": [
+        "https://pbs.twimg.com/media/HaJj-3IW4AAb5Co.png"
+      ],
+      "media_note": "KB홈($KBH) 실적 프리뷰 및 주가 차트 1장",
+      "views": 28537,
+      "likes": 23
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "기업 실적발표·경영진 발언 아카이브(The Transcript)",
+      "time_et": "2026-12-22 11:15",
+      "text": "$CSCO Cisco's CFO has never seen this much opportunity in his 27 years at the company.\n\n“I've been with Cisco a long time. I'm in my 27th year. And I can very easily say that I've never seen more opportunity than we do today in terms of the markets that we're in and the growth rates and the tailwinds that we're seeing.”",
+      "ko": "시스코($CSCO) CFO가 27년 재직 기간 중 현재의 시장 기회·성장률·순풍이 역대 최대 수준이라고 강조한 발언입니다.",
+      "url": "https://x.com/TheTranscript_/status/2135408775343604086",
+      "media": [],
+      "media_note": "없음",
+      "views": 6901,
+      "likes": 28
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "미국 증시·매크로 속보 계정(Wall St Engine)",
+      "time_et": "2026-12-22 14:47",
+      "text": "SpaceX $SPCX just CAUGHT Starship with mechanical arms as it came back from orbit.\n\nFlight 16's booster was caught the same way Monday.\n\nIt's the FIRST TIME anyone has brought back an entire orbital rocket from one flight.\n\nElon Musk calls full reuse the \"Holy Grail of rocketry.\" https://t.co/cM4OS0RzlW",
+      "ko": "스페이스X($SPCX)가 전날 부스터 포획에 이어 궤도에서 귀환한 스타십 우주선 본체까지 로봇팔로 포획하며 단일 비행에서 궤도 로켓 전체를 회수하는 사상 최초의 기록을 세웠다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2135462133370687559",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135462006107025408/img/ezt9st85euQt_1_b.jpg"
+      ],
+      "media_note": "스페이스X 스타십 로봇팔 포획 영상 썸네일 1장",
+      "views": 22691,
+      "likes": 371
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 14:34",
+      "text": "BREAKING: Moderna, $MRNA, is up +733% so far in 2026, on track to be the best-performing S&P 500 stock of the year.\n\nThis would also rank as the 2nd-highest annual return for an S&P 500 stock this century, behind only Tesla, $TSLA, which gained +743% in 2020.\n\nModerna's gain is already more than 2.5 times the size of Western Digital Corp's, $WDC, +284% return, the S&P 500's best performer of 2025.\n\nBy comparison, the largest annual return in 1999 was recorded by Qualcomm, $QCOM, at +2,619%.\n\nMeanwhile, the 2nd and 3rd-best-performing S&P 500 stocks this year are SanDisk, $SNDK, and Dell Technologies, $DELL, up +210% and +186%, respectively.\n\nModerna is experiencing a historic rally.",
+      "ko": "모더나($MRNA)가 2026년 누적 +733% 폭등해 올해 S&P 500 1위 종목이자 2020년 테슬라(+743%)에 이은 21세기 2위 연간 수익률을 기록 중이라는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135458930222379502",
+      "media": [
+        "https://pbs.twimg.com/media/HaJnm5FW8AEWAZ2.jpg"
+      ],
+      "media_note": "모더나($MRNA) 2026년 주가 수익률 차트 1장",
+      "views": 85825,
+      "likes": 365
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "미국이 이라크 내 이란 관련 인물을 암살하고 호르무즈 해협에서 유조선 4척이 이란 혁명수비대(IRGC)의 공격을 받았다는 보도에 유가가 +5% 급등해 $85에 육박하고 나스닥100 선물이 -1.7% 급락한 밤사이 뉴욕장 최대 지정학·거시 충격 속보입니다.",
+      "조회 42만+, 좋아요 3,947을 기록한 코베시 레터(@KobeissiLetter) 원문에 유가 급등과 나스닥100 선물 급락 차트 2장이 함께 첨부돼 시황 영상 오프닝 핵심 장면으로 바로 쓰기 좋습니다."
+    ]
+  }
+}
