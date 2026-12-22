@@ -3,64 +3,64 @@
   "contract": "VX/F7",
   "month": "2027-01",
   "expiry": "2027-01-20",
+  "settle_2026-12-21": 19.2039,
   "settle_2026-12-18": 19.6035,
-  "settle_2026-12-17": 20.7277,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  },
  {
   "contract": "VX/G7",
   "month": "2027-02",
   "expiry": "2027-02-17",
+  "settle_2026-12-21": 20.0461,
   "settle_2026-12-18": 20.4094,
-  "settle_2026-12-17": 21.2989,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  },
  {
   "contract": "VX/H7",
   "month": "2027-03",
   "expiry": "2027-03-17",
+  "settle_2026-12-21": 20.5238,
   "settle_2026-12-18": 20.8978,
-  "settle_2026-12-17": 21.5986,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  },
  {
   "contract": "VX/J7",
   "month": "2027-04",
   "expiry": "2027-04-21",
+  "settle_2026-12-21": 21.133,
   "settle_2026-12-18": 21.425,
-  "settle_2026-12-17": 22.0955,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  },
  {
   "contract": "VX/K7",
   "month": "2027-05",
   "expiry": "2027-05-18",
+  "settle_2026-12-21": 21.3491,
   "settle_2026-12-18": 21.59,
-  "settle_2026-12-17": 22.1538,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  },
  {
   "contract": "VX/M7",
   "month": "2027-06",
   "expiry": "2027-06-16",
+  "settle_2026-12-21": 21.5469,
   "settle_2026-12-18": 21.7286,
-  "settle_2026-12-17": 22.2502,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  },
  {
   "contract": "VX/N7",
   "month": "2027-07",
   "expiry": "2027-07-21",
+  "settle_2026-12-21": 21.9151,
   "settle_2026-12-18": 22.0258,
-  "settle_2026-12-17": 22.5374,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  },
  {
   "contract": "VX/Q7",
   "month": "2027-08",
   "expiry": "2027-08-18",
+  "settle_2026-12-21": 22.05,
   "settle_2026-12-18": 22.1756,
-  "settle_2026-12-17": 22.5996,
   "source": "CBOE 공식 정산(cdn.cboe.com VX 계약별 기록)"
  }
 ]
