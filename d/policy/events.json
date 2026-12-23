@@ -11403,5 +11403,37 @@
   "tier": "small",
   "thread": "반도체 수출통제",
   "has_detail": false
+ },
+ {
+  "date": "2026-12-22",
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "nasdaq_pct": -1.08,
+  "mkt_note": "",
+  "status": "발생",
+  "tier": "small",
+  "has_detail": false,
+  "id": "e712",
+  "title": "미군, 봉쇄 뚫던 화물선 '켄 G' 무력화 — 카타르 LNG선 알샤말도 걸프서 피격",
+  "summary": "미국 중부사령부는 22일 반다르아바스를 떠나 봉쇄를 거듭 피하려던 파나마 선적 화물선 켄 G를 오만만에서 정밀 탄약으로 무력화했다고 밝혔습니다(유로뉴스·걸프뉴스). 미군 항공기가 배 뒤쪽을 때려 추진력을 잃게 했고 선원은 다치지 않았습니다. 카타르 해운사 나킬라트는 같은 날 공동 소유 LNG 운반선 알샤말이 걸프에서 미상 물체에 맞아 손상됐다고 확인했습니다. 미국 국무부는 중동 전역 자국민에게 \"적대 행위가 빠르게 커질 수 있다\"며 경계를 높이라고 경고했습니다. 봉쇄 단속과 선박 피격이 같은 날 겹쳐 해상 운임·보험 부담이 이어질 것이라는 것이 우리 판단입니다.",
+  "source_url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+  "media": "유로뉴스·걸프뉴스",
+  "thread": "호르무즈 해상 충돌"
+ },
+ {
+  "date": "2026-12-22",
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "nasdaq_pct": -1.08,
+  "mkt_note": "",
+  "status": "발생",
+  "tier": "small",
+  "has_detail": false,
+  "id": "e713",
+  "title": "유엔, 테헤란서 아락치와 호르무즈 인도 통로 협의 — \"분명한 진전\", 비료선 하루 5척부터",
+  "summary": "유엔 사업서비스기구(UNOPS)의 모레이라 다 시우바 대표가 22일 테헤란에서 아락치 이란 외무장관을 만나 인도 물자 선박의 안전 통과안을 논의했습니다(유로뉴스). 그는 협의가 \"매우 생산적\"이었고 \"분명한 진전\"이 있었다며 협의를 이어 가겠다고 밝혔습니다. 이 안은 미국과 이란이 동의하면 10일 안에 비료선 하루 5척부터 등록·감시·화물 확인을 거쳐 통과시키는 방식입니다. 유엔 하크 대변인은 정치적 합의만 나오면 바로 가동할 준비가 됐다고 했습니다(걸프뉴스). 미국 동의가 남아 있어 당장 해협 물동량이 늘어난다는 뜻은 아니라는 것이 우리 판단입니다.",
+  "source_url": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+  "media": "유로뉴스·걸프뉴스",
+  "thread": "이란 해협 협상"
  }
 ]
