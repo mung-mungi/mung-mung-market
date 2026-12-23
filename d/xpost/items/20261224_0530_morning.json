@@ -1,0 +1,733 @@
+{
+  "req": "12/24(목) 05:30 KST 1차 수집 — 12/22(화) 15:35 ET ~ 12/23(수) 15:35 ET 뉴욕장·장후 실적·AI 밸류체인·거시/금리/지정학: 11월 PCE 3.8%·근원 PCE 3.4%(3년 최고·1월 금리 인상 반영)·컴퓨터/반도체 수입물가 +31.1%·신규주택판매 4년 최저·소비자신뢰 92.2·골드만 침체확률 20%, 스페이스X 2027년 엔비디아 칩 $2,500억 매입 보도·트럼프 대중 칩 수출통제 반대 vs 중국 희토류 보복 경고·ASML 로비·세미애널리시스 MATCH/BLADE 경고, 앤트로픽($ANT) +10%·스페이스X($SPCX) +6%·테슬라 첫 사이버캡 무인 인도·오픈AI 컴퓨팅 비용 $900억·AI 공급망(TSMC 애리조나·KYEC·서버 CPU 3배), 시장폭 6연속 300+·$MAGS vs $RSP -9.5%p·$KBH 장후 실적·비트코인 — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-24T05:39:28+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 08:33",
+      "text": "BREAKING: US November PCE inflation, the Fed's preferred inflation metric, comes in at 3.8%, its 2nd-highest level since April 2023.\n\nCore PCE inflation rose to 3.4%, above expectations of 3.3%.\n\nThis puts Core PCE inflation at its highest level since October 2023.\n\nMarkets are pricing-in a January rate hike.",
+      "ko": "미국 11월 PCE 인플레이션이 3.8%(2023년 4월 이후 두 번째로 높은 수준), 근원 PCE는 예상치(3.3%)를 웃돈 3.4%(2023년 10월 이후 최고)로 올라 시장이 1월 금리 인상을 반영하고 있다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135730539675996460",
+      "media": [],
+      "media_note": "",
+      "views": 371127,
+      "likes": 3556
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널(WSJ) 연준 전문 기자",
+      "time_et": "2026-12-23 08:39",
+      "text": "The core PCE price index rose 0.25% in November (3% annualized rate), pushing the 12-month reading to 3.4%, a three year high.\n\nAnother firm month for core services ex-housing\n\nCore goods: -0.03% (2.4% y/y)\nHousing: +0.25% (3.4% y/y)\nCore services ex-housing: +0.36% (3.8% y/y) https://t.co/2CyKbflZVI",
+      "ko": "11월 근원 PCE가 전월비 +0.25%(연율 3%), 전년비 3.4%로 3년 최고치를 기록했으며 주거비 제외 근원 서비스(+0.36%, 전년비 3.8%)가 상승을 이끌었다는 WSJ 닉 티미라오스의 세부 분해입니다.",
+      "url": "https://x.com/NickTimiraos/status/2135732062552560042",
+      "media": [
+        "https://pbs.twimg.com/media/HaOkogWXoAAbo24.png",
+        "https://pbs.twimg.com/media/HaOkopPXMAABDLO.png"
+      ],
+      "media_note": "11월 근원 PCE 추이 및 항목별(재화·주거·주거제외 서비스) 기여도 차트 2장",
+      "views": 137926,
+      "likes": 513
+    },
+    {
+      "author": "Nick Timiraos",
+      "handle": "@NickTimiraos",
+      "role": "월스트리트저널(WSJ) 연준 전문 기자",
+      "time_et": "2026-12-23 08:44",
+      "text": "56% of the 177 PCE price categories in the Dallas Fed's trimmed mean measure had price increases of at least 3% on a year-over-year basis in November, the most so far this year and the highest such share since mid-2023. https://t.co/xcPgXoZ63q https://t.co/drSDzCU04R",
+      "ko": "댈러스 연은 절사평균(Trimmed Mean) 기준 177개 PCE 품목 중 56%가 전년비 3% 이상 상승해 2023년 중반 이후 최고 비중을 기록했다는 분석입니다.",
+      "url": "https://x.com/NickTimiraos/status/2135733307019264306",
+      "media": [
+        "https://pbs.twimg.com/media/HaOl_OxWAAEFDDR.png"
+      ],
+      "media_note": "댈러스 연은 PCE 177개 품목 중 전년비 3% 이상 상승 비중 추이 차트",
+      "views": 85613,
+      "likes": 405
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-23 09:27",
+      "text": "The Fed's preferred measure of inflation (Core PCE) moved up to 3.4% in November, its highest level in three years. This was the 69th consecutive month above the Fed's 2% target. Another 25 bps rate hike is likely coming in January, moving the Fed Funds Rate up to 4.25-4.50%. https://t.co/54P7LekUFU",
+      "ko": "연준 선호 물가지표인 근원 PCE가 11월 3.4%로 3년 최고치를 찍으며 69개월 연속 목표치(2%)를 상회했고, 1월 25bp 추가 금리 인상(기준금리 4.25~4.50%) 가능성이 높다는 분석입니다.",
+      "url": "https://x.com/charliebilello/status/2135743998417379615",
+      "media": [
+        "https://pbs.twimg.com/media/HaOvsKFXgAAzSs6.png"
+      ],
+      "media_note": "미국 근원 PCE 전년비 추이 및 2% 목표선 비교 차트",
+      "views": 34859,
+      "likes": 310
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문·전 핌코 CEO",
+      "time_et": "2026-12-23 08:43",
+      "text": "The main takeaways from the just-released US economic data:\n  Core PCE inflation came in line with consensus forecasts, while headline inflation was slightly hotter.\n  The labor market remains robust, as does personal spending.\n  Durable goods orders are starting to weaken notably.\n  The decline in new home sales is accelerating.\n#economy #markets #Inflation #housing #jobs #employment",
+      "ko": "근원 PCE는 예상 부합·헤드라인은 소폭 상회했고 고용과 소비는 견조한 반면, 내구재 주문이 뚜렷이 약해지고 신규 주택 판매 감소가 가속화되고 있다는 엘-에리언의 지표 종합 정리입니다.",
+      "url": "https://x.com/elerianm/status/2135733117952438341",
+      "media": [],
+      "media_note": "",
+      "views": 33240,
+      "likes": 293
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가",
+      "time_et": "2026-12-23 10:27",
+      "text": "Inflation continues to broaden out. \n\n56% of core PCE is about 3% YoY. \n\nIt was 51% last month and 46% a year ago. https://t.co/zvTxtFCHnx",
+      "ko": "근원 PCE 품목 중 전년비 3% 이상 상승 비중이 1년 전 46%, 전달 51%에서 이번에 56%로 확대되며 인플레이션 압력이 계속 번지고 있다는 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2135759260965277894",
+      "media": [
+        "https://pbs.twimg.com/media/HaO9ueAWUAA9Pjl.jpg"
+      ],
+      "media_note": "근원 PCE 내 전년비 3% 이상 상승 품목 비중 확대 차트",
+      "views": 9698,
+      "likes": 52
+    },
+    {
+      "author": "Jim Bianco",
+      "handle": "@biancoresearch",
+      "role": "비앙코 리서치 대표(채권·거시 전략가)",
+      "time_et": "2026-12-23 13:15",
+      "text": "Many are asking me about this post ...\n\nI'll repeat what I've been saying for a while.\n\nStop looking at TIPS breakevens and inflation swaps as reliable predictors of future inflation. They are not!\n\nSince 2005, one-year inflation swaps have explained just 10% of the variation in inflation one year later.\n\nAs the chart below suggests, they are often better described as a short-term reaction to changes in gasoline prices.\n\nSimply predicting 2.5% inflation every single month would have outperformed one-year inflation swaps on a root mean squared error basis.\n\nA forecast that never changes would have beaten the collective wisdom of the inflation swap market.\n\nInflation swaps and TIPS breakevens tell you what the market is pricing. They do a very poor job of telling you what inflation will actually be.\n\nThere is a big difference between the two.",
+      "ko": "TIPS 기대인플레이션과 인플레이션 스왑은 2005년 이후 실제 1년 뒤 물가 변동성의 10%만 설명했을 뿐 단기 휘발유 가격 반응에 가까워 신뢰할 예측 지표가 아니라는 짐 비앙코의 지적입니다.",
+      "url": "https://x.com/biancoresearch/status/2135801588090339680",
+      "media": [
+        "https://pbs.twimg.com/media/HaPj2SyXwAAg3HE.png"
+      ],
+      "media_note": "1년 인플레이션 스왑과 실제 CPI·휘발유 가격 비교 차트",
+      "views": 23648,
+      "likes": 105
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 20:56",
+      "text": "BREAKING: US import prices for computers, peripherals, and semiconductors surged +31.1% YoY in November, the largest annual increase on record in data going back to the 1990s.\n\nThis also marks their 3rd consecutive YoY increase of at least +20.0%.\n\nMoM, the US Import Price Index for computers, peripherals, and semiconductors jumped +4.1%, to 63.3 points, its highest since June 2008.\n\nThese import prices have risen for 13 consecutive months, their longest rising streak on record.\n\nMeanwhile, the US Import Price Index for semiconductors alone surged +20.8% YoY in November, to 74.4 points, its highest since February 2010.\n\nThe AI boom is driving a historic increase in electronics prices.",
+      "ko": "AI 붐 속에 11월 미국 컴퓨터·주변기기·반도체 수입물가가 전년비 +31.1% 급등해 1990년대 집계 이래 사상 최대 상승폭을 기록했고 반도체 단독으로도 +20.8% 뛰었다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135555043671540001",
+      "media": [
+        "https://pbs.twimg.com/media/HaEiXWZW4AArjAl.jpg"
+      ],
+      "media_note": "미국 컴퓨터·주변기기·반도체 수입물가지수 전년비 급등 차트",
+      "views": 149561,
+      "likes": 860
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정",
+      "time_et": "2026-12-23 09:37",
+      "text": "Goldman Sachs has raised its 12-month US recession odds to 20%, from 15%.",
+      "ko": "골드만삭스가 향후 12개월 미국 경기침체 확률 전망을 기존 15%에서 20%로 상향했다는 속보입니다.",
+      "url": "https://x.com/unusual_whales/status/2135746499208176046",
+      "media": [],
+      "media_note": "",
+      "views": 124441,
+      "likes": 705
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·실적·거시 속보 계정",
+      "time_et": "2026-12-23 14:14",
+      "text": "The US economy grew in all 50 states last quarter for the FIRST TIME since 2020, with total GDP growing at a 4.3% annual rate. https://t.co/A2wN9Jlx7t",
+      "ko": "지난 분기 미국 경제가 연율 4.3% 성장하면서 2020년 이후 처음으로 미국 50개 주 전체가 동반 성장했다는 지표 요약입니다.",
+      "url": "https://x.com/wallstengine/status/2135816230259101738",
+      "media": [
+        "https://pbs.twimg.com/media/HaPxWW7bgAAaENA.jpg"
+      ],
+      "media_note": "미국 50개 주별 분기 GDP 성장률 지도 차트",
+      "views": 21832,
+      "likes": 303
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 09:07",
+      "text": "BREAKING: The Consumer Confidence Index dropped -10.2 points in December, to 92.2, its largest monthly decline since August 2023.\n\nThis also marks its 2nd-largest monthly drop since the 2020 pandemic.\n\nThe Present Situation Index fell -11.4 points, to 119.9, while the Expectations Index declined -9.2 points, to 73.8.\n\nThe Consumer Confidence Index is now -36.7 points, or -28.5%, below its 2021 high.\n\nElevated living costs and weakening employment growth remain the biggest drags on Consumer Sentiment.\n\nMeanwhile, recent equity-market losses and signals from the Fed pointing to higher interest rates have added further pressure on confidence.\n\nUS consumer confidence remains low.",
+      "ko": "12월 미국 소비자신뢰지수가 전월비 -10.2p 급락한 92.2로 2023년 8월 이후 최대 월간 낙폭을 기록했으며 높은 생활비·고용 둔화·고금리 신호가 부담으로 작용했다는 분석입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135739059972502003",
+      "media": [
+        "https://pbs.twimg.com/media/HaOrNRCXYAErzt8.png"
+      ],
+      "media_note": "미국 소비자신뢰지수(현재상황·기대지수 포함) 추이 차트",
+      "views": 122283,
+      "likes": 611
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·실적·거시 속보 계정",
+      "time_et": "2026-12-23 10:02",
+      "text": "U.S. 🇺🇸 new home sales fell to their LOWEST level since September 2022.\n\nSales hit an annualized rate of 562,000 in November, below the 650,000 expected and down 26% YoY.\n\nAt this pace, it would take 10.1 months to sell every new home on the market, the longest since 2022.",
+      "ko": "11월 미국 신규 주택 판매가 연율 56만 2,000건으로 예상치(65만 건)를 크게 밑돌며 전년비 -26% 급감해 2022년 9월 이후 최저치를 기록했고 재고 소진 기간은 10.1개월로 늘었다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2135752801657749958",
+      "media": [],
+      "media_note": "",
+      "views": 39205,
+      "likes": 133
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정",
+      "time_et": "2026-12-23 08:37",
+      "text": "US home sellers outnumber buyers by 72.6%, about 651,000, the widest gap in Redfin records going back to 2013.\n\nBuyers fell to a record low of about 897,000, vs. 1.55 million sellers.",
+      "ko": "레드핀(Redfin) 집계 기준 미국 주택 매도자(155만 명)가 매수자(사상 최저 89만 7,000명)보다 72.6%(약 65만 1,000명) 많아 2013년 집계 이래 최대 격차를 기록했다는 데이터입니다.",
+      "url": "https://x.com/unusual_whales/status/2135731399336595793",
+      "media": [],
+      "media_note": "",
+      "views": 166278,
+      "likes": 1467
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정",
+      "time_et": "2026-12-23 09:17",
+      "text": "59% of fund managers expect Fed rate hikes to end in Q1 2027, and 85% expect the cycle to finish before July, per BofA.\n\nLong US dollar is now the most crowded trade. A record net 33% say gold is undervalued.",
+      "ko": "BofA 펀드매니저 설문에서 59%가 연준 금리 인상이 2027년 1분기 종료될 것으로 봤으며(85%는 7월 전 종료), 달러 매수가 가장 붐비는 거래이고 사상 최대 순 33%가 금을 저평가로 답했습니다.",
+      "url": "https://x.com/unusual_whales/status/2135741465846530106",
+      "media": [],
+      "media_note": "",
+      "views": 100640,
+      "likes": 219
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융·거시 속보 계정(Walter Bloomberg)",
+      "time_et": "2026-12-23 05:38",
+      "text": "$NVDA $SPCX - SPACEX TO BUY $250 BILLION IN NVIDIA CHIPS IN 2027\n\nSpaceX is reportedly on track to purchase approximately $250 billion in Nvidia chips next year, representing roughly 36% of Nvidia’s projected $700 billion in sales, according to The New York Times.\n\nNvidia has allegedly offered SpaceX preferential pricing and priority access to components, allowing it to bypass normal purchasing queues in some cases.\n\nThe reported arrangement highlights Nvidia’s growing dependence on a single major AI infrastructure customer.",
+      "ko": "NYT 보도에 따르면 스페이스X($SPCX)가 2027년 엔비디아($NVDA) 칩 약 2,500억 달러어치를 구매할 예정이며 이는 엔비디아 내년 예상 매출(7,000억 달러)의 약 36%에 달한다는 속보입니다.",
+      "url": "https://x.com/DeItaone/status/2135686379287830668",
+      "media": [],
+      "media_note": "",
+      "views": 281612,
+      "likes": 2074
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시 속보·데이터 계정(Evan)",
+      "time_et": "2026-12-23 07:19",
+      "text": "Elon Musk owned SpaceX $SPCX is reportedly on track to buy $250 Billion of Nvidia $NVDA chips next year - NYT\n\nNvidia is expected to bring in ~$725 Billion of total revenue in 2027\n\nThat means SpaceX could be ~34% of Nvidia's total revenue next year https://t.co/00NJbmqAko",
+      "ko": "일론 머스크의 스페이스X가 내년 엔비디아 칩 2,500억 달러어치를 매입할 전망으로, 엔비디아 2027년 예상 매출(~7,250억 달러)의 약 34%를 단일 고객이 차지하게 된다는 요약입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2135711903947129191",
+      "media": [
+        "https://pbs.twimg.com/media/HaOSi0qWwAEqJjl.jpg"
+      ],
+      "media_note": "스페이스X-엔비디아 2,500억 달러 칩 구매 요약 그래픽",
+      "views": 47886,
+      "likes": 943
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융·거시 속보 계정(Walter Bloomberg)",
+      "time_et": "2026-12-23 05:40",
+      "text": "$NVDA - TRUMP OPPOSES BROAD AI CHIP EXPORT RESTRICTIONS ON CHINA\n\nPresident Trump says the U.S. should restrict only Nvidia’s Blackwell and future top-tier AI chips, while allowing sales of other semiconductors to China.\n\nSpeaking to The Wall Street Journal, Trump warned that the new export-control legislation could trigger a major trade war with Beijing.\n\n“The chip market is crashing!” Trump wrote, arguing that Washington should protect its most advanced technology without disrupting broader semiconductor trade.\n\nHis comments come as Congress-approved chip export legislation awaits his signature.",
+      "ko": "트럼프 대통령이 WSJ에 의회 통과 대중 반도체 수출통제 법안이 대규모 무역전쟁을 촉발할 수 있다고 경고하며 엔비디아 블랙웰 등 최상위 AI 칩만 제한해야 한다고 반대 입장을 밝혔습니다.",
+      "url": "https://x.com/DeItaone/status/2135686950996652134",
+      "media": [],
+      "media_note": "",
+      "views": 164871,
+      "likes": 608
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정",
+      "time_et": "2026-12-23 11:01",
+      "text": "Trump texted WSJ after 2am that the chip export bill Congress passed unanimously would \"likely cause a large-scale trade war, and worse.\"\n\n\"The chip market is crashing!\" he wrote. \"We should only be shielding the Blackwell, and future elite chips.\"",
+      "ko": "트럼프 대통령이 새벽 2시 이후 WSJ에 문자 메시지를 보내 의회가 만장일치로 통과시킨 칩 수출 법안이 '반도체 시장을 폭락시키고 대규모 무역전쟁 이상을 초래할 것'이라고 경고했습니다.",
+      "url": "https://x.com/unusual_whales/status/2135767643928117523",
+      "media": [],
+      "media_note": "",
+      "views": 139004,
+      "likes": 709
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융·거시 속보 계정(Walter Bloomberg)",
+      "time_et": "2026-12-23 05:42",
+      "text": "$NVDA $ASML - CHINA THREATENS RARE EARTH EXPORT BAN OVER U.S. CHIP RESTRICTIONS\n\nChina is considering sweeping new rare earth export restrictions, potentially including a total ban, if President Trump signs the latest U.S. AI chip export-control legislation, Reuters reports.\n\nBeijing is also weighing restrictions on foreign-made semiconductor equipment containing Chinese rare earths, potentially affecting manufacturers worldwide.\n\nChina controls 91% of global refined rare earth output used in magnets and 94% of high-performance permanent magnet production, according to the IEA.\n\nThe existing U.S.-China trade truce expires January 10, 2027.\n\nNo final decision has been made, but the proposed retaliation could significantly disrupt global semiconductor supply chains.",
+      "ko": "로이터 보도에 따르면 중국이 트럼프 대통령의 대중 AI 칩 수출통제 법안 서명 시 전면 금지를 포함한 고강도 희토류 수출 제한과 해외 반도체 장비 제재를 검토 중이며 미중 무역휴전은 2027년 1월 10일 만료됩니다.",
+      "url": "https://x.com/DeItaone/status/2135687521656877238",
+      "media": [],
+      "media_note": "",
+      "views": 209745,
+      "likes": 808
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 전문 리서치 기관",
+      "time_et": "2026-12-23 09:07",
+      "text": "Congress Is Sleepwalking Into War With China\nThe Biggest Export Control Package of All Time:\nMATCH, BLADE, Super RASA and More\nhttps://t.co/kFIkHklI8u",
+      "ko": "세미애널리시스가 미 의회의 역대 최대 대중 수출통제 패키지(MATCH·BLADE·Super RASA 등)를 두고 '의회가 중국과의 전쟁으로 몽유병처럼 걸어 들어가고 있다'고 분석한 리포트 공유입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135739198753669180",
+      "media": [],
+      "media_note": "",
+      "views": 163641,
+      "likes": 481
+    },
+    {
+      "author": "Dylan Patel",
+      "handle": "@dylan522p",
+      "role": "세미애널리시스(SemiAnalysis) 창립자·수석 애널리스트",
+      "time_et": "2026-12-23 09:32",
+      "text": "I've got the deepest track record of calling out sanctions violations + loopholes\nBut the cult and Congress has gone a step too far\nChina may retaliate on rare earths, gallium, magnets, PCB, connectors, optics\nCatastrophic for American AI which is generally far ahead on all aspects of the stack\nA small tightening and status quo is a much better path\nThis could throw us into global recession",
+      "ko": "세미애널리시스 창립자 딜런 파텔이 의회의 과도한 제재로 중국이 희토류·갈륨·자석·PCB·커넥터·광학 부품 보복에 나설 경우 미국 AI와 글로벌 경제가 침체에 빠질 수 있다고 경고했습니다.",
+      "url": "https://x.com/dylan522p/status/2135745473017168172",
+      "media": [],
+      "media_note": "",
+      "views": 155162,
+      "likes": 1299
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·실적·거시 속보 계정",
+      "time_et": "2026-12-23 11:41",
+      "text": "$ASML is planning a lobbying push to change the US AI chip bill, CNBC reports\n\nIts main goal is to keep servicing the machines it already sold to China 🇨🇳, which cost up to $100 million each.\n\nThey are so complex that ASML keeps an engineer on site at all times. Without that, it warns, others could study the machines closely enough to copy its technology.\n\nIt also wants sales licenses decided case by case instead of a blanket ban.\n\nIf the bill becomes law, the US and its allies get 150 days to agree on the rules before it takes effect.",
+      "ko": "ASML($ASML)이 중국에 이미 판매한 대당 최대 1억 달러 장비의 현장 유지보수 권한을 지키고 포괄 금지 대신 건별 심사를 허용하도록 미국 AI 칩 법안 수정 로비에 나선다는 CNBC 보도입니다.",
+      "url": "https://x.com/wallstengine/status/2135777711620755743",
+      "media": [
+        "https://pbs.twimg.com/media/HaPOc9maMAAERKK.png"
+      ],
+      "media_note": "ASML 반도체 노광장비 및 로비 보도 그래픽",
+      "views": 33899,
+      "likes": 373
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 전문 리서치 기관",
+      "time_et": "2026-12-22 16:20",
+      "text": "🚨 SITUATION DETECTED 🚨 CHINA 2026 WFE IMPORTS HIT AN ATH\n\nWhile everyone is focused on the MATCH restrictions which passed the Senate yesterday, China WFE imports have hit a new ATH, surpassing 2025 in YTD terms, and are on track for their largest year ever in $ terms. (1/5)🧵 https://t.co/fWTfT7YHoE",
+      "ko": "미 상원이 MATCH 제재를 통과시킨 가운데 중국의 2026년 누적 웨이퍼 팹 장비(WFE) 수입액이 2025년을 넘어서며 사상 최고치를 경신했다는 세미애널리시스 데이터입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135485531580485683",
+      "media": [
+        "https://pbs.twimg.com/ext_tw_video_thumb/2135485507421208577/pu/img/vY5eGkPTSbryEYiw.jpg"
+      ],
+      "media_note": "중국 2026년 WFE 수입액 사상 최고치 추이 영상 썸네일",
+      "views": 46822,
+      "likes": 185
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·실적·거시 속보 계정",
+      "time_et": "2026-12-23 13:29",
+      "text": "Altimeter CEO Brad Gerstner told CNBC his fund BOUGHT BACK into CoreWeave $CRWV and added to its Nvidia $NVDA position after both stocks got “too cheap to ignore.” https://t.co/6piPmSiB6i",
+      "ko": "알티미터 캐피털 CEO 브래드 거스트너가 CNBC 인터뷰에서 코어위브($CRWV)와 엔비디아($NVDA)가 '무시하기엔 너무 싸졌다'며 코어위브를 재매수하고 엔비디아 비중을 늘렸다고 밝혔습니다.",
+      "url": "https://x.com/wallstengine/status/2135804887783125390",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135804708065595393/img/k29svqlX2Ep-AjML.jpg"
+      ],
+      "media_note": "브래드 거스트너 CNBC 인터뷰 영상 썸네일",
+      "views": 44830,
+      "likes": 401
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문·전 핌코 CEO",
+      "time_et": "2026-12-23 13:30",
+      "text": "This S&P downgrade is another headwind to Nvidia's willingness and ability to continue playing the role of \"AI's central bank.\"\nThis will likely result in greater dispersion over time in the funding conditions of AI-related companies. It also impacts the tail risk of a financial accident—an issue I discussed in this week's FT column ( https://t.co/hzFgfKuwnx ).\n#economy #markets #ArtificialIntelligence",
+      "ko": "S&P의 엔비디아 등급 하향이 엔비디아가 'AI의 중앙은행' 역할을 지속할 의지와 여력에 역풍이 되어 향후 AI 기업 간 자금조달 격차 확대와 금융사고 꼬리위험을 키울 수 있다는 엘-에리언의 분석입니다.",
+      "url": "https://x.com/elerianm/status/2135805370060677271",
+      "media": [
+        "https://pbs.twimg.com/media/HaPlQ5oWkAAFDKI.png"
+      ],
+      "media_note": "엔비디아 신용등급 하향 및 AI 자금조달 관련 FT 칼럼·차트 이미지",
+      "views": 13733,
+      "likes": 53
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 10:45",
+      "text": "BREAKING: Anthropic stock, $ANT, surges nearly +10% and SpaceX, $SPCX, rises over +6% as investors continue buying the dip in AI stocks. https://t.co/b3UpQxE3hh",
+      "ko": "AI 종목 저가 매수세가 이어지며 앤트로픽($ANT) 주가가 장중 약 +10% 급등하고 스페이스X($SPCX)도 +6% 넘게 상승했다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135763611784225106",
+      "media": [
+        "https://pbs.twimg.com/media/HaO5cG9WQAA9JPG.png",
+        "https://pbs.twimg.com/media/HaO5q5XWkAAJ0qJ.png"
+      ],
+      "media_note": "앤트로픽($ANT) 및 스페이스X($SPCX) 장중 주가 급등 차트 2장",
+      "views": 257776,
+      "likes": 3636
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션·시장 데이터 분석 계정",
+      "time_et": "2026-12-23 14:21",
+      "text": "Anthropic, $ANT, is up 10.2% today at $151.84, after jumping from about $139 at the open.\n\nGamma exposure on ANT has nearly tripled with it. GEX is now $171M, up from about $60M at the open. https://t.co/jBd6pcFLTq",
+      "ko": "앤트로픽($ANT)이 시가 $139에서 $151.84(+10.2%)로 급등하면서 감마 익스포저(GEX)도 개장 초 6,000만 달러에서 1억 7,100만 달러로 약 3배 급증했다는 옵션 데이터입니다.",
+      "url": "https://x.com/unusual_whales/status/2135818218199548392",
+      "media": [
+        "https://pbs.twimg.com/media/HaPzWPoXMAARtTr.jpg"
+      ],
+      "media_note": "앤트로픽($ANT) 감마 익스포저(GEX) 급증 차트",
+      "views": 77868,
+      "likes": 116
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·실적·거시 속보 계정",
+      "time_et": "2026-12-23 10:17",
+      "text": "Spacex $SPCX +5%\n\nFollowing yesterday's first full Starship recovery and analyst calls today:\n\nDan Ives: $250 PT, Calls it \"the landlord of the AI buildout\"\nStifel: target raised to $225 from $190\nErste: upgraded to Buy on AI growth https://t.co/Pmb3L5JRvF",
+      "ko": "스페이스X($SPCX)가 스타십 첫 전체 회수 성공에 이어 댄 아이브스(목표가 $250, 'AI 인프라의 집주인'), 스티펠($190→$225), 에르스테(매수 상향) 등 월가 호평 속에 +5% 이상 상승했습니다.",
+      "url": "https://x.com/wallstengine/status/2135756576166473729",
+      "media": [
+        "https://pbs.twimg.com/media/HaO7NdvbMAA5jf5.jpg"
+      ],
+      "media_note": "스페이스X($SPCX) 주가 및 월가 목표가 요약 이미지",
+      "views": 44071,
+      "likes": 316
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·실적·거시 속보 계정",
+      "time_et": "2026-12-23 13:15",
+      "text": "OPENAI COULD OWE AT LEAST $90 BILLION FOR COMPUTING POWER NEXT YEAR, AND $120 BILLION TO $160 BILLION IN 2028 - The Information",
+      "ko": "더 인포메이션 보도에 따르면 오픈AI가 내년 컴퓨팅 비용으로 최소 900억 달러, 2028년에는 1,200억~1,600억 달러를 부담해야 할 수 있다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2135801513297727897",
+      "media": [],
+      "media_note": "",
+      "views": 20484,
+      "likes": 145
+    },
+    {
+      "author": "OpenAI",
+      "handle": "@OpenAI",
+      "role": "오픈AI 공식 계정",
+      "time_et": "2026-12-23 12:41",
+      "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ",
+      "ko": "오픈AI가 보이저(Voyager) 프로그램 모델 중 하나인 GPT-Ada와 인간이 협업해 제작한 신규 데모 영상을 공개했습니다.",
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135792941818134528/img/gFjYsEa3wAd_AzUA.jpg"
+      ],
+      "media_note": "오픈AI GPT-Ada 협업 데모 영상 썸네일",
+      "views": 684485,
+      "likes": 9113
+    },
+    {
+      "author": "Google DeepMind",
+      "handle": "@GoogleDeepMind",
+      "role": "구글 딥마인드 공식 계정",
+      "time_et": "2026-12-23 10:08",
+      "text": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats.\n\nGemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court. https://t.co/1fWZskpCS1",
+      "ko": "구글 딥마인드가 제미나이 헬륨(영상 분석·슛/스탯 추출)과 제미나이 네온(구글 안티그래비티 3D 인터랙티브 대시보드 구축) 협업 데모를 공개했습니다.",
+      "url": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135753980382756864/img/DMbDj12AGEk6dPfs.jpg"
+      ],
+      "media_note": "구글 딥마인드 제미나이 헬륨·네온 3D 농구 분석 대시보드 영상 썸네일",
+      "views": 74991,
+      "likes": 1035
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 증시·실적·거시 속보 계정",
+      "time_et": "2026-12-23 12:15",
+      "text": "Tesla $TSLA just DELIVERED its first Cybercab to a customer, and the car drove itself there from the factory in Austin.\n\nIt has no steering wheel and no pedals. It costs $29,990, plus a required $299 a month.\n\nThat $299 covers:\n- Self-driving\n- New tires and windshields when needed\n- Wipers, washer fluid and cabin filters\n- Camera cleaning and safety inspections\n- Roadside help, with towing up to 50 miles\n\nIt can also drive itself to a charger, find its own parking spot, and go to a Tesla service center and back with nobody inside. https://t.co/ckpHHh3psw",
+      "ko": "테슬라($TSLA)가 운전대와 페달이 없는 첫 고객용 사이버캡($29,990 + 월 $299 구독)을 오스틴 공장에서 고객 집까지 무인 자율주행으로 직접 인도했다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2135786392093675857",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135781798172925952/img/tpVTVLHaevOV-toy.jpg"
+      ],
+      "media_note": "테슬라 사이버캡 첫 무인 인도 영상 썸네일",
+      "views": 358097,
+      "likes": 2939
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 테크 애널리스트",
+      "time_et": "2026-12-23 13:56",
+      "text": "My prediction is that 2027 will deliver a supply chain squeeze unlike anything we’ve seen yet, due to three compounding factors: rising chip complexity, increasing fab constraints, and scale-up domains rapidly expanding. \n\nNvidia’s $NVDA NVLink domain will eventually scale from 72 GPUs to 576 GPUs, and then to 1,152 GPUs, Google’s $GOOG TPUs are moving from 256 to 1,152 per pod, and AMD $AMD is moving from 8 GPUs to 72 GPUs -- and these larger systems require more and more of already-constrained HBM, networking, and packaging.",
+      "ko": "엔비디아 NVLink(72→576→1,152 GPU), 구글 TPU(256→1,152), AMD(8→72) 등 스케일업 확대로 2027년 HBM·네트워킹·패키징에서 사상 초유의 공급망 병목이 올 것이라는 베스 킨딕의 전망입니다.",
+      "url": "https://x.com/Beth_Kindig/status/2135811784682668261",
+      "media": [],
+      "media_note": "",
+      "views": 19044,
+      "likes": 308
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 테크 애널리스트",
+      "time_et": "2026-12-23 10:40",
+      "text": "Server CPU shipments are forecast to roughly triple by 2028, per GF Securities, rising from 6.6 million in 2026 to 20.7 million units in 2028, driven primarily by Nvidia’s $NVDA Vera, $AMZN AWS’ Graviton and Google’s $GOOG Axion CPUs. \n\n$AMD $ARM https://t.co/fsgNJz3col",
+      "ko": "GF증권 전망에 따르면 엔비디아 베라(Vera), AWS 그래비톤, 구글 액시온 주도로 서버 CPU 출하량이 2026년 660만 대에서 2028년 2,070만 대로 약 3배 급증할 전망입니다.",
+      "url": "https://x.com/Beth_Kindig/status/2135762456798523524",
+      "media": [
+        "https://pbs.twimg.com/media/HaPAohjWsAAULTE.jpg"
+      ],
+      "media_note": "2026~2028년 서버 CPU 출하량 3배 증가 전망(GF증권) 차트",
+      "views": 14098,
+      "likes": 91
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 전문 리서치 기관",
+      "time_et": "2026-12-23 13:50",
+      "text": "China puts 3,000-4,000 workers on a single 100-120 MW datacenter building at peak, 3-5x what a US site runs.\n\nWhen we visited Inner Mongolia, one high-tech zone had nearly 30,000 construction workers across 22 projects. Because labor is that abundant, Chinese sites rarely go fully modular, and Capex has dropped below $3M/MW, roughly a fifth of US costs.\n\nCan the US actually build out gigawatts of AI capacity with the labor it has? (1/4)🧵",
+      "ko": "중국이 100~120MW 데이터센터 1개 동 건설에 미국의 3~5배인 3,000~4,000명을 투입해 MW당 설비투자 비용을 300만 달러 미만(미국의 약 1/5)으로 낮췄다는 세미애널리시스 현장 분석입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2135810408103448638",
+      "media": [
+        "https://pbs.twimg.com/media/HaPsP4qXYAAYnv4.jpg"
+      ],
+      "media_note": "중국 데이터센터 건설 현장 및 비용 비교 이미지",
+      "views": 15934,
+      "likes": 142
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만·아시아 반도체 공급망 전문 애널리스트",
+      "time_et": "2026-12-23 03:31",
+      "text": "TSMC Arizona’s local supply chain is broadening out, with 10 semiconductor suppliers—including Taiwan's Chang Chun Group, LCY Chemical, and Topco Scientific—already in or announcing plans for Casa Grande, Arizona, about a 90-minute drive south of TSMC’s north Phoenix fabs, media report, noting the University of Arizona in Tucson, roughly 2 hours away, recently opened a Talent and Innovation Hub in partnership with Taiwan’s National Yang Ming Chiao Tung University, while Arizona State University sits closer with four campuses across the Phoenix metro area and its main campus in Tempe. TSMC has been recruiting at both universities. https://t.co/nnqrKGA0ZU",
+      "ko": "TSMC 애리조나 팹 남쪽 카사그란데에 대만 창춘그룹·LCY케미컬·톱코사이언티픽 등 반도체 소재·부품 협력사 10곳이 진출하며 현지 공급망이 빠르게 넓어지고 있다는 소식입니다.",
+      "url": "https://x.com/dnystedt/status/2135654498844770587",
+      "media": [],
+      "media_note": "",
+      "views": 3462,
+      "likes": 56
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만·아시아 반도체 공급망 전문 애널리스트",
+      "time_et": "2026-12-23 03:44",
+      "text": "Nvidia’s main chip testing partner, KYEC, set 2027 consolidated capex at NT$39.2 billion (US$1.2B) – NT$31.5B for its Taiwan parent company and NT$7.7B for overseas subsidiaries, media report. That’s down from this year’s NT$50B as factory and cleanroom construction wraps up, though equipment spending remains flat. KYEC expects 2026 - 2028 capex to rise significantly versus the prior three years on strong AI/HPC testing demand. https://t.co/258EmewEPe",
+      "ko": "엔비디아 핵심 칩 테스트 파트너 KYEC가 2027년 연결 설비투자(Capex)를 392억 대만달러(약 12억 달러)로 확정했으며 AI/HPC 테스트 수요에 2026~2028년 투자가 크게 늘 전망입니다.",
+      "url": "https://x.com/dnystedt/status/2135657779881021481",
+      "media": [],
+      "media_note": "",
+      "views": 3731,
+      "likes": 20
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "주요 기업 어닝콜·경영진 발언 큐레이션 계정",
+      "time_et": "2026-12-23 11:15",
+      "text": "$SNOW Snowflake CEO: AI is compressing enterprise database migrations that previously took more than three years into just three months.\n\n“That Teradata migration -- and I'm sure she has nightmares about previous migrations that she started that went nowhere, that used to take 3-plus years can now be done in 3 months with a small team, and you will have a system that is cheaper and faster and more valuable so that you can democratize access to that data.”",
+      "ko": "스노우플레이크($SNOW) CEO가 AI 도입으로 과거 3년 이상 걸리던 테라데이타 등 기업용 데이터베이스 마이그레이션이 소규모 팀으로 3개월 만에 끝난다고 밝혔습니다.",
+      "url": "https://x.com/TheTranscript_/status/2135771164253495441",
+      "media": [],
+      "media_note": "",
+      "views": 14039,
+      "likes": 60
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시 속보·데이터 계정(Evan)",
+      "time_et": "2026-12-23 10:24",
+      "text": "Advisers working on the agreed $115 billion merger of Marvell $MRVL and Lumentum $LITE stand to earn more than $200 million in legal fees - Bloomberg https://t.co/8IjuPppOKy",
+      "ko": "마벨($MRVL)과 루멘텀($LITE)의 1,150억 달러 규모 합병 자문사들이 2억 달러 이상의 법률·자문 수수료를 받게 된다는 블룸버그 보도 요약입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2135758451980603522",
+      "media": [
+        "https://pbs.twimg.com/media/HaO88y2W4AITn_u.jpg"
+      ],
+      "media_note": "마벨($MRVL)-루멘텀($LITE) 1,150억 달러 합병 관련 이미지",
+      "views": 24734,
+      "likes": 105
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 13:15",
+      "text": "BREAKING: The Magnificent 7 ETF, $MAGS, has underperformed the S&P 500 Equal-Weight ETF, $RSP, by -9.5 percentage points so far in Q4 2026, on track for its largest quarterly underperformance since Q1 2026.\n\nThis would also mark its 3rd-largest quarterly underperformance since inception in April 2023.\n\nThis comes as $MAGS has declined -6.4% so far this quarter, while $RSP has risen +3.1%.\n\nYear-to-date, $MAGS is up just +1.7%, following gains of +21.2% and +62.7% in 2025 and 2024.\n\nBy comparison, $RSP is up +12.0% year-to-date, following returns of +9.3% and +11.0% in 2025 and 2024.\n\nPrice action is broadening.",
+      "ko": "4분기 들어 매그니피센트7 ETF($MAGS, -6.4%)가 S&P 500 동일가중 ETF($RSP, +3.1%) 대비 -9.5%p 부진하며 연초 이후로도 +1.7% 대 +12.0%로 시장 순환매가 뚜렷하다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135801361346535581",
+      "media": [
+        "https://pbs.twimg.com/media/HaOrhKuWoAEkcsP.png"
+      ],
+      "media_note": "4분기 $MAGS 대비 $RSP 상대 수익률 격차 차트",
+      "views": 84918,
+      "likes": 242
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 10:08",
+      "text": "BREAKING: Non-dealer net long positioning in US equity futures is up to a record $371 billion.\n\nThis measure captures asset managers, hedge funds, Commodity Trading Advisors (CTAs), and other institutional investors.\n\nOver the last 6 weeks, net long positioning in US equity futures has surged +$30 billion.\n\nSince its late 2025 low, this figure has more than doubled.\n\nBy comparison, the previous record was ~$320 billion in 2024, while the average since 2008 is just ~$87 billion.\n\nInstitutional investors remain extremely bullish on the US equity market.",
+      "ko": "자산운용사·헤지펀드·CTA 등 비딜러 기관의 미국 주가지수 선물 순매수 포지션이 사상 최대인 3,710억 달러(2008년 이후 평균 870억 달러)까지 급증했다는 데이터입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135754301100167416",
+      "media": [
+        "https://pbs.twimg.com/media/HaOrZgjXoAAEqK9.jpg"
+      ],
+      "media_note": "비딜러 기관 미국 주가지수 선물 순매수 포지션 사상 최고치 차트",
+      "views": 129022,
+      "likes": 536
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 21:45",
+      "text": "The US stock market is in its own league.\n\nTotal public equity market capitalization of the US stock market is up to $76.3 trillion.\n\nThis is nearly 4 times the size of developed Europe's market and almost 4 times China and Hong Kong combined.\n\nThis is also larger than the combined market value of developed Europe, China, Hong Kong, Japan, India, Canada, Taiwan, the UK, South Korea, Germany, and France.\n\nBy comparison, Japan's equity market is valued at $7.9 trillion, while India's stands at $5.6 trillion.\n\nThe gap between the US and other global equity markets is unprecedented.",
+      "ko": "미국 상장주식 전체 시가총액이 76조 3,000억 달러에 달해 선진 유럽이나 중국+홍콩의 약 4배, 유럽·중국·일본·인도·한국 등 주요 11개 시장을 합친 것보다 크다는 비교입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135567485671751917",
+      "media": [
+        "https://pbs.twimg.com/media/HZ6ubaqXMAAZddk.jpg"
+      ],
+      "media_note": "글로벌 주요 증시 시가총액 비교(미국 $76.3T) 차트",
+      "views": 203762,
+      "likes": 1721
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 14:28",
+      "text": "Americans are more invested in stocks than ever:\n\nThe median value of US consumers' stock market investments is up to a record $354,000.\n\nThese investments include single stocks, mutual funds, and retirement accounts such as 401(k)s or IRAs.\n\nSince July 2024, this value has more than doubled.\n\nSince the 2020 pandemic low, the median value of consumers’ stock market investments has surged +293%.\n\nFor perspective, the average between 2010 and 2019 was ~$103,500.\n\nAsset owners are the only winners in this market.",
+      "ko": "미국 소비자 주식 투자(개별주·펀드·401k/IRA 포함) 중간값이 사상 최고인 35만 4,000달러로 2024년 7월 이후 두 배 이상, 팬데믹 저점 대비 +293% 급증했다는 데이터입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135819821530882557",
+      "media": [
+        "https://pbs.twimg.com/media/HaOq8L3WgAAwK7T.png"
+      ],
+      "media_note": "미국 소비자 주식 투자 중간값 사상 최고치($354,000) 추이 차트",
+      "views": 78427,
+      "likes": 407
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가",
+      "time_et": "2026-12-23 15:10",
+      "text": "An hour to go and looking like six days in a row with more than 300 advancers. \n\nHaven't been a streak like that in 23 months. https://t.co/nM7BjB0DI7",
+      "ko": "장 마감 1시간 전 기준 S&P 500에서 6거래일 연속 300개 이상 종목이 상승할 전망으로, 이는 23개월 만에 처음 나오는 강한 시장폭(Breadth) 랠리라는 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2135830542620692798",
+      "media": [
+        "https://pbs.twimg.com/media/HaP-js_XAAAEunq.jpg"
+      ],
+      "media_note": "S&P 500 일별 300종목 이상 상승 연속일수 차트",
+      "views": 4461,
+      "likes": 45
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "비스포크 인베스트먼트 그룹(시장 데이터·리서치)",
+      "time_et": "2026-12-23 08:37",
+      "text": "The mega-caps have had a big rally over the last week.  NVIDIA $NVDA is up the most (+13.2%), yet it's still the farthest below its 50-DMA of the group: https://t.co/Fza8qBkvm2",
+      "ko": "최근 일주일 대형 기술주 반등에서 엔비디아($NVDA)가 +13.2%로 가장 크게 올랐지만 여전히 50일 이동평균선 대비 괴리율은 그룹 내 가장 낮다는 비스포크 분석입니다.",
+      "url": "https://x.com/bespokeinvest/status/2135731630929023244",
+      "media": [
+        "https://pbs.twimg.com/media/HaOd5xzXoAEj5bV.png"
+      ],
+      "media_note": "초대형주 최근 1주일 수익률 및 50일 이동평균선 대비 위치 차트",
+      "views": 6407,
+      "likes": 17
+    },
+    {
+      "author": "ISABELNET",
+      "handle": "@ISABELNET_SA",
+      "role": "글로벌 투자은행 리서치·차트 큐레이션 계정",
+      "time_et": "2026-12-23 04:49",
+      "text": "📌Equity\n\nJPMorgan's overall equity position index has slipped to about 45%, its lowest level since early 2025. Investors have unwound much of the leverage built up in the past three rallies, leaving room for flows to pick up\n👉https://t.co/Lec7q10LT3\n\n@jpmorgan $spx #spx #stocks https://t.co/F8swC5SjW1",
+      "ko": "JP모건 전체 주식 포지셔닝 지수가 약 45%로 2025년 초 이후 최저치까지 내려와 레버리지 청산이 상당 부분 진행됐으며 추가 자금 유입 여력이 생겼다는 기관 차트입니다.",
+      "url": "https://x.com/ISABELNET_SA/status/2135674192410317171",
+      "media": [
+        "https://pbs.twimg.com/media/HaNwV6DXoAAJcwo.png"
+      ],
+      "media_note": "JP모건 전체 주식 포지셔닝 지수 추이 차트",
+      "views": 2152,
+      "likes": 18
+    },
+    {
+      "author": "ISABELNET",
+      "handle": "@ISABELNET_SA",
+      "role": "글로벌 투자은행 리서치·차트 큐레이션 계정",
+      "time_et": "2026-12-23 04:50",
+      "text": "📌 Bonds\n\nCTAs have barely started covering their bond shorts. Overall bond exposure stands at the 25th percentile, leaving plenty of room for further buying\n👉 https://t.co/blMxcoG7WG\n\nh/t @DeutscheBank #treasuries #bonds #rates https://t.co/5zpasXtR4p",
+      "ko": "도이치방크 집계 기준 CTA의 채권 숏 커버링이 이제 막 시작된 단계로 전체 채권 익스포저가 하위 25분위에 머물러 추가 매수 여력이 크다는 기관 차트입니다.",
+      "url": "https://x.com/ISABELNET_SA/status/2135674362242203665",
+      "media": [
+        "https://pbs.twimg.com/media/HaNwe4UWIAAnmAg.png"
+      ],
+      "media_note": "도이치방크 CTA 채권 포지셔닝 백분위 추이 차트",
+      "views": 2303,
+      "likes": 20
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "주요 기업 어닝콜·경영진 발언 큐레이션 계정",
+      "time_et": "2026-12-22 16:56",
+      "text": "KB Home Executive Chair: \"Housing market conditions became more challenging in the fourth quarter...Despite the difficult environment for the homebuilding industry, we met our delivery guidance for the quarter...\"\n\n$KBH: -4% AH https://t.co/f9E7T6jyqb",
+      "ko": "KB홈($KBH) 경영진이 4분기 실적발표에서 주택시장 여건이 더 까다로워졌으나 인도 가이던스는 달성했다고 밝혔으며 주가는 시간외 -4% 하락했습니다.",
+      "url": "https://x.com/TheTranscript_/status/2135494661527814251",
+      "media": [
+        "https://pbs.twimg.com/media/HaLNE7obYAANDvX.jpg"
+      ],
+      "media_note": "KB홈($KBH) 4분기 실적발표 핵심 발언 인용 카드",
+      "views": 5083,
+      "likes": 17
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-22 17:33",
+      "text": "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as $365 million worth of levered positions are liquidated in 4 hours. https://t.co/u7fZiAiKKt",
+      "ko": "4시간 만에 레버리지 포지션 3억 6,500만 달러가 청산되며 비트코인이 $49,000를 돌파하고 이더리움이 $1,600에 근접했다는 급반등 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135504132324651428",
+      "media": [
+        "https://pbs.twimg.com/media/HaLVsIdWwAAPa1U.jpg",
+        "https://pbs.twimg.com/media/HaLVsIdXMAEhwLh.jpg"
+      ],
+      "media_note": "비트코인 $49,000 돌파 및 이더리움 반등 차트 2장",
+      "views": 233698,
+      "likes": 2938
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 12:15",
+      "text": "BREAKING: Bitcoin is down -43% so far in Q4 2026, on track for its worst quarterly performance since Q2 2022.\n\nThis follows a +43% gain in Q3, its best quarterly performance since Q4 2024.\n\nBitcoin has now closed lower in 4 of the last 5 quarters.\n\nBitcoin is also down -46% year-to-date, on track for its worst annual performance since 2022.\n\nThis will mark its 4th annual loss over the last 12 years.\n\nMeanwhile, the largest spot-Bitcoin ETF, $IBIT, has recorded -$3.4 billion in outflows so far this year, on track for its first annual outflow since its inception in January 2024.\n\nThe cryptocurrency market is having a rough year.",
+      "ko": "비트코인이 2026년 4분기 -43%(연초 대비 -46%) 하락해 2022년 2분기 이후 최악의 분기를 기록 중이며 최대 현물 ETF($IBIT)도 출시 첫 연간 순유출(-34억 달러)을 기록 중입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135786262237987205",
+      "media": [
+        "https://pbs.twimg.com/media/HaOrvDNXsAAzrUV.jpg"
+      ],
+      "media_note": "비트코인 분기별 수익률 및 $IBIT 자금 유출입 차트",
+      "views": 105539,
+      "likes": 607
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "연준이 가장 중시하는 11월 미국 PCE 인플레이션이 3.8%(2023년 4월 이후 2번째 최고), 근원 PCE가 예상치(3.3%)를 웃돈 3.4%(3년 최고·69개월 연속 목표치 상회)로 발표되며 시장이 1월 추가 금리 인상을 본격 반영한 밤사이 뉴욕장 최대 거시 핵심 속보입니다.",
+      "조회 37만+, 좋아요 3,556의 코베시 레터(@KobeissiLetter) 원문과 바로 뒤따르는 닉 티미라오스(@NickTimiraos)·찰리 빌렐로(@charliebilello)의 근원 PCE 세부 차트들을 묶어 시황 영상 오프닝 핵심 장면으로 활용하기에 가장 적합합니다."
+    ]
+  }
+}
