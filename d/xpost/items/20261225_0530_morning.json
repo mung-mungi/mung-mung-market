@@ -1,0 +1,688 @@
+{
+  "req": "12/25(금) 05:30 KST 1차 수집 — 12/23(수) 15:35 ET ~ 12/24(목) 15:35 ET 크리스마스이브 뉴욕장 조기폐장·AI 밸류체인·거시/지정학: 미·중 6개월 무역휴전(2027.7.10) 직후 트럼프 대중 AI 칩 수출통제법 서명 선언(거부권 없음·중국 보복 경고·반도체주 장중 저점), S&P 500 11/13 이후 최고 종가(12/16 저점 대비 +8%·시총 +$5T)·VIX 5주 -59% 역대 최대 폭락·SPY 300+ 상승 7거래일 사상 신기록·신규 실업수당 18.1만(1969년 최저 타이)·달러 9주 연속 상승·뉴욕연은 윌리엄스 추가 긴축 시사, 앤트로픽($ANT) $160 사상 최고(시총 $2.1T·스페이스X 추월)·AI CapEx 대만 85%/한국 65%·싱가포르 메가스피드($NVDA 밀수) 형사기소·엔비디아 2026년 $700억 투자·SK하이닉스 $100억 AI 펀드·아스피드 BMC·세미애널리시스 모듈형 DC·오픈AI 리테일·제너랙($GNRC) +7% — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-25T05:38:15+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-24 13:05",
+      "text": "BREAKING: The S&P 500 officially posts its highest close since November 13th, now up +8% from its December 16th low.\n\nThe index has now added +$5 trillion in market cap from its low seen 7 trading days ago. https://t.co/RzpUFHTgY8",
+      "ko": "S&P 500이 11월 13일 이후 최고 종가를 기록하며 12월 16일 저점 대비 +8% 반등, 7거래일 만에 시가총액 5조 달러를 회복했다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2136161364934525027",
+      "media": [
+        "https://pbs.twimg.com/media/HaUrICqW0AAkfDN.png"
+      ],
+      "media_note": "S&P 500 최근 반등 구간(12/16 저점 대비 +8%·시총 +5조 달러) 추이 차트",
+      "views": 122180,
+      "likes": 1778
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-24 13:10",
+      "text": "The US stock market is now closed for Christmas.\n\nThe S&P 500 rallied 2% this week for its first back-to-back weekly gains since early September. It's up 8.5% this year, with four trading days left.\n\nTrading resumes Monday.\n\nMerry Christmas, y’all! Enjoy the holiday!",
+      "ko": "뉴욕증시가 크리스마스이브 조기 폐장한 가운데 S&P 500이 이번 주 +2% 상승하며 9월 초 이후 첫 2주 연속 상승, 연초 대비 +8.5%(잔여 4거래일)를 기록했다는 마감 정리입니다.",
+      "url": "https://x.com/wallstengine/status/2136162582117691405",
+      "media": [],
+      "media_note": "",
+      "views": 18905,
+      "likes": 152
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-24 06:52",
+      "text": "The S&P 500 just had its BEST week before Christmas Eve on record, up 5.8% from December 16 to December 23.\n\nThat beats 5.7% in 1998. \n\nThe average for that week since 1928 is just 0.2% https://t.co/H0jxyDQZKF",
+      "ko": "S&P 500이 12월 16일~23일 사이 +5.8% 급등해 1998년(+5.7%)을 제치고 1928년 이후 사상 최고의 크리스마스이브 직전 주간 수익률(평균 +0.2%)을 기록했다는 통계입니다.",
+      "url": "https://x.com/wallstengine/status/2136067436055310503",
+      "media": [
+        "https://pbs.twimg.com/media/HaTV1eAbkAAJrt_.jpg"
+      ],
+      "media_note": "역대 크리스마스이브 직전 주간 S&P 500 수익률 비교 차트",
+      "views": 27796,
+      "likes": 190
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장 전략가",
+      "time_et": "2026-12-24 15:16",
+      "text": "The 59% decline in the $VIX over the last 5 weeks is the biggest volatility crash in history.\n\nThe historical precedent for stocks is bullish: 23 positive returns in 23 comparable instances over the following year, with an average S&P 500 return of +23%.\n\nMerry Christmas! https://t.co/EUNNdXTL2X",
+      "ko": "최근 5주간 VIX 지수가 59% 급락해 역사상 최대 변동성 폭락을 기록했으며, 과거 유사 사례 23건 모두 1년 뒤 S&P 500이 상승(평균 +23%)했다는 찰리 빌렐로의 분석입니다.",
+      "url": "https://x.com/charliebilello/status/2136194240736637220",
+      "media": [
+        "https://pbs.twimg.com/media/HaVG5n8WkAAwvv8.png"
+      ],
+      "media_note": "VIX 5주 급락 역대 사례 및 이후 S&P 500 1년 수익률 통계 표/차트",
+      "views": 8873,
+      "likes": 72
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 15:09",
+      "text": "Make that a record breaking 7 days in a row with more than 300 advancers on the $SPY. \n\nSince 1998, that has never happened before using @StockCharts data. 🥇 https://t.co/khboJnY3Xh",
+      "ko": "SPY 기준 상승 종목 300개 이상을 7거래일 연속 달성해 1998년 이후 사상 신기록을 세웠다는 라이언 데트릭의 시장폭(Breadth) 기록입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136192452964778415",
+      "media": [
+        "https://pbs.twimg.com/media/HaVHtrJXUAEOYAm.jpg"
+      ],
+      "media_note": "SPY 300종목 이상 상승 연속 거래일 추이 차트",
+      "views": 4453,
+      "likes": 53
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 14:02",
+      "text": "443 stocks higher today for the S&P 500, the most this year. 🎄 🌲 https://t.co/vtRb7L8ac2",
+      "ko": "크리스마스이브 당일 S&P 500 구성 종목 중 443개가 상승 마감해 올해 최다 상승 종목 수를 기록했다는 집계입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136175682388402448",
+      "media": [
+        "https://pbs.twimg.com/media/HaU4dZqXMAAJBds.jpg"
+      ],
+      "media_note": "S&P 500 당일 상승 종목 수(443개) 시장폭 차트",
+      "views": 7101,
+      "likes": 104
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 14:41",
+      "text": "A new Zweig Breadth Thrust is so so so so close 📈 https://t.co/LTXTuFtj4d",
+      "ko": "강력한 강세장 전환 신호로 꼽히는 츠바이크 브레드스 스러스트(Zweig Breadth Thrust) 발동이 임박했다는 라이언 데트릭의 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136185528441516339",
+      "media": [
+        "https://pbs.twimg.com/media/HaVBaRFW0AArUyd.jpg",
+        "https://pbs.twimg.com/media/HaVBam4WMAAYkFJ.jpg"
+      ],
+      "media_note": "츠바이크 브레드스 스러스트(ZBT) 지표 추이 및 과거 발동 후 수익률 차트 2장",
+      "views": 9285,
+      "likes": 198
+    },
+    {
+      "author": "Jim Bianco",
+      "handle": "@biancoresearch",
+      "role": "비앙코 리서치(Bianco Research) 대표",
+      "time_et": "2026-12-24 14:55",
+      "text": "1/2\n\nAfter a 12% correction, it double-bottomed on Nov 20th and Dec 15th (red).\n\nThe $SPX has rocketed ahead 7.8% in the last 7 trading days.\n\nIt has now retraced more than half of the previous decline (blue) and made a higher high today, above the Dec 2nd peak.\n\nSee the repost https://t.co/Z4Mesvn2V1 https://t.co/L4sL6JbrDK",
+      "ko": "S&P 500이 12% 조정 후 11월 20일·12월 15일 이중바닥을 형성하고 7거래일간 +7.8% 급등해 직전 하락폭의 절반 이상을 되돌리며 12월 2일 고점을 돌파했다는 짐 비앙코의 기술적 분석입니다.",
+      "url": "https://x.com/biancoresearch/status/2136189028860940567",
+      "media": [
+        "https://pbs.twimg.com/media/HaVEUtMXIAA0t1D.png"
+      ],
+      "media_note": "S&P 500 이중바닥(11/20·12/15) 및 50% 되돌림 돌파 기술적 차트",
+      "views": 11037,
+      "likes": 46
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 10:46",
+      "text": "Active managers jumped right back in the pool. \n\nNAAIM surged 21.2 pts to 68.37, the biggest 1-week rise since May 2024, right off last week’s 52-week low.\n\nThis doesn't appear to be bearish though, as after 60 prior 20+ pt jumps, $SPY was higher 3 mos later 49 of 60 times (+3.1% avg) and 1 yr later 45 of 60 (+9.6% avg).",
+      "ko": "액티브 매니저 주식 노출도(NAAIM)가 직전 주 52주 저점에서 한 주 만에 21.2pt 급등한 68.37(2024년 5월 이후 최대 주간 상승)을 기록했으며, 과거 20pt+ 급등 60회 중 49회(3개월 뒤 평균 +3.1%) 상승했다는 분석입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136126250930360686",
+      "media": [
+        "https://pbs.twimg.com/media/HaULfsBXMAAW4ln.jpg",
+        "https://pbs.twimg.com/media/HaULf_yXYAAt3H6.jpg"
+      ],
+      "media_note": "NAAIM 노출지수 주간 급등 추이 및 과거 사례별 SPY 수익률 표 2장",
+      "views": 10180,
+      "likes": 85
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-24 11:30",
+      "text": "The short sellers are beginning to capitulate. \n\nOn December 17th, we warned that the \"end of the world\" trade was \"very nervous.\"\n\nWe said the trade was at an increasing risk of an unwind, which is exactly what is happening now.\n\nSince then, the S&P 500 has risen +6.5% and now stands ~5.5% away from a fresh record high.\n\nIt is clear that sentiment has begun to recovery and there are a ton of short sellers trapped in this market. Indeed, the world is not ending.\n\nMarkets are a game of expectations versus reality.\n\nAnd, expectations were incredibly low heading into mid-December.\n\nThis is exactly why yesterday's short sellers have become today's buyers.\n\nAs many are learning the hard way, this is a dangerous market to be trapped short in.\n\nThe biggest technological revolution in world history continues.",
+      "ko": "12월 중순 극도로 낮아진 기대치 속에 몰렸던 공매도 세력이 항복(숏커버링)에 나서며 S&P 500이 12월 17일 이후 +6.5% 급등해 사상 최고치까지 약 5.5% 남았다는 코베시 레터의 진단입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2136137325390233644",
+      "media": [],
+      "media_note": "",
+      "views": 210649,
+      "likes": 1954
+    },
+    {
+      "author": "Mohamed A. El-Erian",
+      "handle": "@elerianm",
+      "role": "알리안츠 수석 경제고문·전 핌코 CEO",
+      "time_et": "2026-12-24 12:45",
+      "text": "This week's look at the global economy and markets (links below) looks at how stocks delivered a strikingly calm “Santa Claus rally” despite a crowded slate of diverging macroeconomic data, new congressional tech-export restrictions awaiting President Trump’s signature, and S&P’s downgrade of Nvidia.\nLooking ahead, it outlines the key policy, geoeconomic, and AI credit tests waiting just past the holiday lull...and what they mean for whether 2026’s defining trio of resilience, volatility, and dispersion carries into 2027.\nWishing you all a wonderful 2027 and a Merry Christmas to those celebrating.\nhttps://t.co/bGdDc6ibVn\nhttps://t.co/7l53VpR21r\n#economy #markets",
+      "ko": "엇갈린 거시지표, 의회 기술 수출통제법, S&P의 엔비디아 등급 하향 등 악재에도 증시가 이례적으로 차분한 산타랠리를 펼쳤으며 연휴 뒤 정책·지정학·AI 신용 시험대가 기다린다는 엘-에리안의 주간 총평입니다.",
+      "url": "https://x.com/elerianm/status/2136156237918097814",
+      "media": [
+        "https://pbs.twimg.com/media/HaUmQq1W0AAM8jE.jpg"
+      ],
+      "media_note": "모하메드 엘-에리안 주간 글로벌 경제·시장 노트 표지/요약 이미지",
+      "views": 12949,
+      "likes": 51
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 13:51",
+      "text": "Tech and staples in the red this week, but lots of other green out there this week. https://t.co/nkCUspvNKK",
+      "ko": "이번 주 기술주와 필수소비재는 약세였으나 나머지 다수 업종이 강세를 보이며 순환매가 확산됐다는 주간 업종 히트맵입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136172850629263524",
+      "media": [
+        "https://pbs.twimg.com/media/HaU14uUWMAA4vLW.jpg"
+      ],
+      "media_note": "S&P 500 업종별 주간 수익률 비교 차트",
+      "views": 6034,
+      "likes": 27
+    },
+    {
+      "author": "Bespoke",
+      "handle": "@bespokeinvest",
+      "role": "비스포크 인베스트먼트 그룹(Bespoke Investment Group)",
+      "time_et": "2026-12-24 08:52",
+      "text": "Here's how a couple market indicators look on Christmas Eve 2026.  The S&P has moved out of extreme oversold territory back up to neutral, just below its 50-DMA.  The % of overbought stocks has just eclipsed the % that are oversold. https://t.co/yC9gwDFzWh",
+      "ko": "크리스마스이브 기준 S&P 500이 극단적 과매도 구간을 벗어나 50일 이동평균선 바로 아래 중립 구간으로 복귀했고 과매수 종목 비중이 과매도를 넘어섰다는 비스포크의 지표 점검입니다.",
+      "url": "https://x.com/bespokeinvest/status/2136097685585133791",
+      "media": [
+        "https://pbs.twimg.com/media/HaTxQZgXwAEo29r.png"
+      ],
+      "media_note": "크리스마스이브 기준 S&P 500 과매수·과매도 및 50일선 지표 대시보드",
+      "views": 6456,
+      "likes": 12
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-24 12:42",
+      "text": "TRUMP SAYS HE WILL SIGN THE BILL RESTRICTING AI CHIP SALES TO CHINA 🇨🇳, NBC NEWS REPORTS\n\n\"I'M NOT GOING TO DO A VETO,\" HE SAID, EVEN THOUGH HE THINKS IT \"CAN CAUSE LOTS OF PROBLEMS\"\n\nCHINA HAS THREATENED \"RESOLUTE COUNTERMEASURES\" IF THE US GOES AHEAD https://t.co/53T4J8A1gw",
+      "ko": "트럼프 대통령이 대중 AI 칩 판매를 제한하는 의회 수출통제법에 대해 '많은 문제를 일으킬 수 있다'면서도 거부권을 행사하지 않고 서명하겠다고 밝혔으며, 중국은 '단호한 대응조치'를 경고했다는 NBC발 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2136155459761660224",
+      "media": [
+        "https://pbs.twimg.com/media/HaUl_pXbcAAn0fO.png"
+      ],
+      "media_note": "트럼프 대중 AI 칩 수출통제법 서명 관련 보도 이미지",
+      "views": 148517,
+      "likes": 593
+    },
+    {
+      "author": "Special Situations 🌐 Research Newsletter (Jay)",
+      "handle": "@SpecialSitsNews",
+      "role": "특수상황·시장 리서치 뉴스레터(Special Situations Research)",
+      "time_et": "2026-12-24 12:49",
+      "text": "Semiconductor stocks down at lows of the day as President Trump signs the semiconductor export control bill \n\nPhilly semi index down 0.63% $AVGO $MU $DRAM https://t.co/WXnPhlCbQt",
+      "ko": "트럼프 대통령의 반도체 수출통제법 서명 소식에 필라델피아 반도체지수(SOX)가 -0.63% 하락하며 브로드컴($AVGO)·마이크론($MU) 등 반도체주가 장중 저점으로 밀렸다는 장중 반응입니다.",
+      "url": "https://x.com/SpecialSitsNews/status/2136157206194032754",
+      "media": [
+        "https://pbs.twimg.com/media/HaUnfjdWsAAmTzl.jpg"
+      ],
+      "media_note": "반도체 수출통제법 서명 보도에 따른 필라델피아 반도체지수($SOX) 장중 하락 차트",
+      "views": 4279,
+      "likes": 9
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-23 15:53",
+      "text": "THE US 🇺🇸 & CHINA 🇨🇳 AGREED TO EXTEND THEIR TRADE TRUCE BY SIX MONTHS, TO JULY 10, 2027.\n\nUNDER THE TRUCE, THE US CUT TARIFFS & CHINA PAUSED ITS TOUGHEST RARE EARTH LIMITS",
+      "ko": "미국과 중국이 관세 인하 및 중국의 초강력 희토류 수출 제한 유예를 유지하는 무역휴전을 2027년 7월 10일까지 6개월 연장하기로 합의했다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2135841347328451045",
+      "media": [],
+      "media_note": "",
+      "views": 288617,
+      "likes": 1585
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "금융·거시 속보 계정(Walter Bloomberg)",
+      "time_et": "2026-12-23 16:20",
+      "text": "U.S. AND CHINA EXTEND TRADE TRUCE BY SIX MONTHS TO JULY 2027\n\nThe U.S. and China have agreed to extend their trade truce until July 10, 2027, according to Treasury Secretary Scott Bessent.\n\nThe agreement maintains the suspension of higher U.S. tariffs and Chinese rare earth export restrictions, while preserving commitments to increase Chinese purchases of U.S. agricultural products.\n\nThe extension averts a potential January trade escalation, providing additional time for negotiations amid tensions over semiconductor export controls.\n\nChina has not yet publicly confirmed the agreement.",
+      "ko": "스콧 베센트 재무장관에 따르면 미·중이 2027년 7월 10일까지 무역휴전을 6개월 연장해 고율 관세·희토류 제한 유예와 농산물 구매 약속을 유지하며 1월 무역 갈등 격화를 피했으나 중국 측 공식 확인은 아직이라는 월터 블룸버그의 상세 속보입니다.",
+      "url": "https://x.com/DeItaone/status/2135847975675171054",
+      "media": [],
+      "media_note": "",
+      "views": 198123,
+      "likes": 714
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-23 15:58",
+      "text": "Treasury Secretary Scott Bessent says the U.S.-China relationship is “the strongest it has ever been” and that extending the trade truce avoids “unnecessary disruption to the economy.” https://t.co/DigqJmIwhp https://t.co/ZTqJGSmul7",
+      "ko": "스콧 베센트 미국 재무장관이 미·중 관계가 '역대 가장 강력하다'며 무역휴전 연장으로 경제에 불필요한 혼란을 피했다고 강조한 발언입니다.",
+      "url": "https://x.com/wallstengine/status/2135842402263015519",
+      "media": [
+        "https://pbs.twimg.com/media/HaQIuhIa4AAF1nm.jpg"
+      ],
+      "media_note": "스콧 베센트 미국 재무장관 발언 관련 이미지",
+      "views": 35692,
+      "likes": 333
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-23 16:44",
+      "text": "Trump says the U.S. 🇺🇸 and China 🇨🇳 will “avoid further escalation” during their trade truce, which runs through July 10. https://t.co/G6TBfgFgXi https://t.co/ZTqJGSmul7",
+      "ko": "트럼프 대통령이 7월 10일까지 이어지는 무역휴전 기간 동안 미국과 중국이 '추가 갈등 격화를 피할 것'이라고 밝힌 영상 발언입니다.",
+      "url": "https://x.com/wallstengine/status/2135854034812878911",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135853805975834624/img/mKVCkB8B1JEd1N-S.jpg"
+      ],
+      "media_note": "트럼프 대통령 미·중 무역휴전 발언 영상 썸네일",
+      "views": 33102,
+      "likes": 225
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 18:38",
+      "text": "BREAKING: President Trump says the Fed is a bigger “problem” than China. https://t.co/0bkWNqCyPr",
+      "ko": "트럼프 대통령이 중국보다 연준(Fed)이 더 큰 '문제'라고 발언했다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135882884821192821",
+      "media": [
+        "https://pbs.twimg.com/media/HaQuKfRX0AAeVFG.jpg"
+      ],
+      "media_note": "트럼프 대통령 발언 관련 보도 이미지",
+      "views": 406049,
+      "likes": 6102
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "금융·옵션·정치 데이터 속보 플랫폼(Unusual Whales)",
+      "time_et": "2026-12-24 09:37",
+      "text": "New York Fed President John Williams says \"some further tightening\" will likely be needed next year to get inflation back to 2%.\n\nHe sees inflation not reaching target until 2029. Markets expect another hike in January.",
+      "ko": "존 윌리엄스 뉴욕 연은 총재가 인플레이션을 2%로 되돌리기 위해 내년 '약간의 추가 긴축'이 필요할 가능성이 높으며 2029년에야 목표치에 도달할 것으로 본다는 발언입니다(시장은 1월 추가 인상 반영 중).",
+      "url": "https://x.com/unusual_whales/status/2136108886767935807",
+      "media": [],
+      "media_note": "",
+      "views": 108339,
+      "likes": 373
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 08:59",
+      "text": "Initial claims held at 181K, tying the lowest level since 1969 (3rd time in 4 weeks). 📉 \n\nThe 4-wk avg fell to 184.5K, also tied for the lowest since 1969. 📉 \n\nContinuing claims dropped to 1.652M, lowest since Feb 2023 and down 13.5% YoY (steepest drop since Nov 2022). 📉 https://t.co/RGV5RpCfD0",
+      "ko": "미국 주간 신규 실업수당 청구건수가 18.1만 건(4주 평균 18.45만 건)으로 1969년 이후 최저 수준과 타이를 이뤘고, 계속 청구건수도 165.2만 건(2023년 2월 이후 최저·전년비 -13.5%)으로 떨어졌다는 고용 지표입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136099351092936781",
+      "media": [
+        "https://pbs.twimg.com/media/HaTzCd3XEAA4QAj.jpg"
+      ],
+      "media_note": "미국 신규·계속 실업수당 청구건수 추이 차트",
+      "views": 8922,
+      "likes": 36
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 08:42",
+      "text": "The Fed has had 24 meetings in January since 1994. \n\nOnly once did they hike. \n\nHere's how often they hike per month. https://t.co/bYQH6SY2Hl",
+      "ko": "1994년 이후 연준은 1월 FOMC 회의를 24차례 열었으나 금리를 인상한 것은 단 한 번(2006년)뿐이었다는 월별 금리 인상 빈도 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136095171250938148",
+      "media": [
+        "https://pbs.twimg.com/media/HaTvO-dWAAAuhA1.jpg"
+      ],
+      "media_note": "1994년 이후 월별 FOMC 금리 인상 횟수 비교 차트",
+      "views": 9010,
+      "likes": 56
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-24 12:38",
+      "text": "The US Dollar is making history:\n\nThe US Dollar Index is on track for its 9th consecutive weekly gain, its longest winning streak since November 2024.\n\nThis would also mark its 2nd-longest winning streak this century.\n\nOver this period, the US Dollar Index has risen +4.3%, to its highest since the first week of March 2025.\n\nSince its January 27th intraday low, the index has rallied +11.3%.\n\nOver the same period, the EURUSD currency pair has declined -11.6%, to 1.07, near its lowest since March 2025.\n\nThe US Dollar is experiencing a historic run.",
+      "ko": "미국 달러인덱스(DXY)가 9주 연속 상승(2024년 11월 이후 최장·21세기 2번째 최장 기록)하며 1월 27일 저점 대비 +11.3% 급등, 유로/달러는 1.07까지 하락했다는 외환 분석입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2136154593000391000",
+      "media": [
+        "https://pbs.twimg.com/media/HaUGoqyWYAE7WnB.jpg"
+      ],
+      "media_note": "미국 달러인덱스(DXY) 9주 연속 상승 추이 차트",
+      "views": 92250,
+      "likes": 535
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "금융·옵션·정치 데이터 속보 플랫폼(Unusual Whales)",
+      "time_et": "2026-12-24 07:37",
+      "text": "Goldman Sachs has cut its 2027 US GDP growth forecast to 2.0%, from 2.3%.",
+      "ko": "골드만삭스가 2027년 미국 GDP 성장률 전망치를 기존 2.3%에서 2.0%로 하향 조정했다는 속보입니다.",
+      "url": "https://x.com/unusual_whales/status/2136078687787487430",
+      "media": [],
+      "media_note": "",
+      "views": 106580,
+      "likes": 371
+    },
+    {
+      "author": "Jim Bianco",
+      "handle": "@biancoresearch",
+      "role": "비앙코 리서치(Bianco Research) 대표",
+      "time_et": "2026-12-24 10:34",
+      "text": "*US DIESEL FALLS BELOW $5 A GALLON FOR FIRST TIME SINCE JULY https://t.co/LzrbtmGUfy",
+      "ko": "미국 디젤(경유) 가격이 지난 7월 이후 처음으로 갤런당 5달러 아래로 하락했다는 짐 비앙코의 원자재·물가 차트입니다.",
+      "url": "https://x.com/biancoresearch/status/2136123344911032601",
+      "media": [
+        "https://pbs.twimg.com/media/HaUI2DxXEAAZr8J.png"
+      ],
+      "media_note": "미국 디젤 가격(갤런당 5달러 하회) 추이 차트",
+      "views": 16993,
+      "likes": 173
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "금융·옵션·정치 데이터 속보 플랫폼(Unusual Whales)",
+      "time_et": "2026-12-24 08:57",
+      "text": "PMorgan's David Kelly warns 11 of the last 12 US recessions were preceded by, or coincided with, a spike in business investment.\n\nInvestment just hit 15% of GDP, a level topped only in 1981-82. A 20% stock drop would wipe out about $25 trillion in wealth, he says.J",
+      "ko": "JP모건 데이비드 켈리가 과거 미국 경기침체 12번 중 11번이 기업투자 급증과 맞물렸으며, 현재 기업투자가 GDP의 15%(1981~82년 이후 최고)에 달해 주가 20% 하락 시 약 25조 달러의 자산이 증발할 수 있다고 경고한 내용입니다.",
+      "url": "https://x.com/unusual_whales/status/2136098821100724421",
+      "media": [],
+      "media_note": "",
+      "views": 117486,
+      "likes": 442
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹(Carson Group) 수석 시장 전략가",
+      "time_et": "2026-12-24 13:55",
+      "text": "CCC and high yield spreads continue to contract. https://t.co/LaEyo2V5GU",
+      "ko": "CCC 등급 및 하이일드 회사채 신용 스프레드가 계속 축소되며 위험자산 선호가 유지되고 있다는 라이언 데트릭의 신용시장 차트입니다.",
+      "url": "https://x.com/RyanDetrick/status/2136173971070488860",
+      "media": [
+        "https://pbs.twimg.com/media/HaU257DXgAAfZ4P.jpg"
+      ],
+      "media_note": "CCC 등급 및 하이일드 회사채 스프레드 축소 추이 차트",
+      "views": 6379,
+      "likes": 30
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-24 05:58",
+      "text": "Costco $COST is using a $489 million tariff refund to cut prices on steaks, toilet paper, baby wipes and more. In many cases, sales more than doubled\n\nOther recent cuts:\n- Walnuts: $13.79 → $9.99\n- Coffee: $21.99 → $19.99\n- Parmesan: $19.99 → $17.99\n- Honey: $19.69 → $17.79\n- Olive oil: $16.89 → $15.59\n\nMore are planned this quarter",
+      "ko": "코스트코($COST)가 4억 8,900만 달러 규모의 관세 환급금을 스테이크·화장지·물티슈·호두·커피 등 생필품 가격 인하에 투입해 다수 품목 판매량이 2배 이상 늘었다는 소식입니다.",
+      "url": "https://x.com/wallstengine/status/2136053972171645360",
+      "media": [],
+      "media_note": "",
+      "views": 88227,
+      "likes": 884
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-24 10:42",
+      "text": "BREAKING: Anthropic stock, $ANT, hits a fresh record high of $160/share, now worth $2.1 trillion.\n\nAnthropic is now officially larger than SpaceX, making it the 6th most valuable public company in the world.\n\nThat's +119% since the November 25th bottom. https://t.co/qHIzSPNxeB",
+      "ko": "앤트로픽($ANT) 주가가 160달러로 사상 최고치를 경신하며 시가총액 2조 1,000억 달러를 돌파, 스페이스X를 제치고 세계 6위 상장사(11월 25일 저점 대비 +119%)에 올랐다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2136125341815247016",
+      "media": [
+        "https://pbs.twimg.com/media/HaUKX7DXUA8Leo0.png"
+      ],
+      "media_note": "앤트로픽($ANT) 주가 사상 최고치(160달러·시총 2.1조 달러) 차트",
+      "views": 248630,
+      "likes": 2448
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-24 14:41",
+      "text": "The AI revolution is reshaping global equity markets:\n\nAI CapEx-related stocks now account for 85% of Taiwan's equity market, the highest proportion among any major world stock market or region.\n\nThis includes companies whose businesses are directly exposed to investment in AI infrastructure.\n\nThis is followed by South Korea, at 65%, and the Netherlands at 53%.\n\nBy comparison, such firms account for 35% of Asia Pacific ex Japan markets and 34% of the US equity market.\n\nOverall, AI CapEx-related stocks represent ~30% of the MSCI All-Country World Index (ACWI), which captures ~85% of stocks across Developed and Emerging Markets. \n\nAI spending is transforming world markets.",
+      "ko": "AI 설비투자(CapEx) 관련 종목이 대만 증시의 85%(세계 1위), 한국 증시의 65%(2위), 네덜란드 53%, 미국 34%, MSCI ACWI의 약 30%를 차지하며 글로벌 증시를 재편하고 있다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2136185542198890970",
+      "media": [
+        "https://pbs.twimg.com/media/HaUGdIiXkAAPSLu.jpg"
+      ],
+      "media_note": "주요국 증시별 AI CapEx 관련 종목 시가총액 비중 비교 차트(대만 85%·한국 65%)",
+      "views": 59696,
+      "likes": 203
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-23 23:17",
+      "text": "No country comes close to US tech dominance:\n\nThe US has 60 technology companies generating more than $1 billion in annual net income, the highest number of any country.\n\nThis exceeds the combined total for China, Taiwan, Japan, and the Eurozone, which have 20, 17, 13, and 8 such companies, respectively.\n\nBy comparison, South Korea and Canada have just 4 and 3 such firms, respectively,\n\nMeanwhile, since the pre-2008 Financial Crisis peak, US technology profits have surged +982%.\n\nAt the same time, US non-tech profits rose +127%, while Eurozone profits increased just +12% over the same period.\n\nUS tech is in its own league.",
+      "ko": "연간 순이익 10억 달러 이상 기술기업이 미국 60개로 중국(20)·대만(17)·일본(13)·유로존(8)·한국(4)을 압도하며, 2008년 금융위기 직전 대비 미국 테크 이익이 +982% 급증했다는 비교 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2135952874995683446",
+      "media": [
+        "https://pbs.twimg.com/media/HaJn_z1WkAAl5IN.png"
+      ],
+      "media_note": "국가별 연 순이익 10억 달러 이상 기술기업 수 및 이익 증가율 비교 차트",
+      "views": 281017,
+      "likes": 2080
+    },
+    {
+      "author": "Sam Altman",
+      "handle": "@sama",
+      "role": "오픈AI(OpenAI) CEO",
+      "time_et": "2026-12-23 15:56",
+      "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
+      "ko": "샘 올트먼 오픈AI CEO가 AI 모델이 일부 핵심 영역에서 인간보다 똑똑해진 중대한 전환점이라며 연방정부의 관심이 필요하고, 오픈AI는 안전·보안 집중을 위해 역량 개선 속도를 자발적으로 크게 늦췄다고 밝힌 성명입니다.",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "media": [],
+      "media_note": "",
+      "views": 13510933,
+      "likes": 50402
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "금융·옵션·정치 데이터 속보 플랫폼(Unusual Whales)",
+      "time_et": "2026-12-24 11:37",
+      "text": "JUST IN: Singapore will criminally charge Megaspeed, the firm at the center of the Nvidia $NVDA chip smuggling scandal, per NYT\n\nIt faces two counts of handling criminal proceeds. Each carries a fine of at least S$1 million. Megaspeed denies wrongdoing.",
+      "ko": "싱가포르 당국이 엔비디아($NVDA) 칩 밀수 스캔들의 중심에 선 메가스피드(Megaspeed)를 범죄수익 취급 혐의 2건으로 형사 기소할 예정이라는 뉴욕타임스발 속보입니다.",
+      "url": "https://x.com/unusual_whales/status/2136139085635067961",
+      "media": [],
+      "media_note": "",
+      "views": 108699,
+      "likes": 529
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만·아시아 반도체 공급망 전문 애널리스트(Dan Nystedt)",
+      "time_et": "2026-12-23 19:57",
+      "text": "US officials investigating Nvidia AI chip diversion have looked into AI servers sold by Taiwan’s Gigabyte and Asustek, media report, adding Gigabyte said checks by the US are not the same as a criminal investigation, and Asustek declined to comment. Gigabyte has suspended shipments to Southeast Asia until customers obtain the latest permits.",
+      "ko": "미국 당국이 엔비디아 AI 칩 우회 반출 조사 과정에서 대만 기가바이트·에이수스텍이 판매한 AI 서버를 들여다봤으며, 기가바이트가 최신 허가 확보 전까지 동남아 출하를 중단했다는 대만 공급망 소식입니다.",
+      "url": "https://x.com/dnystedt/status/2135902568622768438",
+      "media": [],
+      "media_note": "",
+      "views": 8649,
+      "likes": 46
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만·아시아 반도체 공급망 전문 애널리스트(Dan Nystedt)",
+      "time_et": "2026-12-23 20:01",
+      "text": "Nvidia invested at least US$70 billion in 2026, mainly in companies tied to the AI boom, CNBC reported, adding it also took part in 148 funding rounds, up from 97 in 2025. Nvidia made US$58.1B in equity purchases in the 9-months thru Oct. 25, up from just under US$5 billion same time a year ago. Some fear it may pull back in 2027.",
+      "ko": "엔비디아($NVDA)가 2026년 AI 붐 관련 기업들에 최소 700억 달러를 투자(148건 투자 라운드 참여, 10월 25일까지 9개월간 지분 매입 581억 달러)했으며, 일각에서는 2027년 투자 축소 우려가 나온다는 CNBC 보도 정리입니다.",
+      "url": "https://x.com/dnystedt/status/2135903770743861518",
+      "media": [],
+      "media_note": "",
+      "views": 6204,
+      "likes": 35
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만·아시아 반도체 공급망 전문 애널리스트(Dan Nystedt)",
+      "time_et": "2026-12-24 01:50",
+      "text": "SK Hynix approved US$10 billion in 2027 for an AI and semiconductor investment fund, media report, citing a regulatory filing. The fund will be externally managed and has not yet been set up. SK Hynix held ₩114.5 trillion won (US$85.7 billion) in cash as of end-September. https://t.co/3H0XLC02wy",
+      "ko": "SK하이닉스가 공시를 통해 2027년 100억 달러 규모의 AI·반도체 투자 펀드 조성을 승인했으며(외부 운용 예정), 9월 말 기준 현금 보유액이 114조 5,000억 원(857억 달러)에 달한다는 소식입니다.",
+      "url": "https://x.com/dnystedt/status/2135991493131448510",
+      "media": [],
+      "media_note": "",
+      "views": 4211,
+      "likes": 35
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만·아시아 반도체 공급망 전문 애널리스트(Dan Nystedt)",
+      "time_et": "2026-12-23 19:55",
+      "text": "Aspeed Technology, a leading maker of server management chips (BMC), forecast 1st quarter 2027 revenue at NT$7.3 billion to NT$7.5 billion (US$220M-$227M), Taiwan media report, adding January – November revenue is up 94.1% year-on-year to NT$15.94 billion. Aspeed said its 8th-generation management chip, the AST2700 is shipping and the AST2750 is in mass production. \n\nOne new Aspeed chip, the AST1840, integrates an auxiliary management chip (SMC) and an embedded FPGA chip into a single package, ending the need for external FPGA & flash memory, and saving space on the mainboard. It’s using Lattice’s FPGAs in the AST1840. $LSCC https://t.co/Ohoi7vdXai",
+      "ko": "서버 관리칩(BMC) 1위 대만 아스피드(Aspeed)가 2027년 1분기 매출 가이던스로 73억~75억 대만달러(1~11월 누적 전년비 +94.1%)를 제시하고 8세대 AST2700 출하·AST2750 양산 및 래티스($LSCC) FPGA 통합 AST1840을 공개했다는 AI 서버 공급망 지표입니다.",
+      "url": "https://x.com/dnystedt/status/2135902101788307643",
+      "media": [],
+      "media_note": "",
+      "views": 5736,
+      "likes": 28
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체·AI 인프라 전문 리서치 기관(SemiAnalysis)",
+      "time_et": "2026-12-24 11:00",
+      "text": "Since we posted our deep dive in late July, the LEGO datacenter race has been heating up. We estimate that ~52% of the datacenter capacity added in 2027 will use some flavor of modular, up from ~25% in 2025.\n\nxAI is building with ~2 to 3x fewer peak workers than its peers. Besides excellent supply chain management, factory-integrated equipment is a key reason why. The rest of the industry, from Fluidstack to AWS to Hut 8, is now moving work into the factory to do the same. (1/5)🧵",
+      "ko": "세미애널리시스 분석에 따르면 2027년 신규 증설 데이터센터 용량의 약 52%(2025년 약 25%)가 모듈형(LEGO) 방식을 채택할 전망이며, xAI의 공장 통합 설비 전략을 AWS·Hut 8 등 업계 전반이 도입하고 있다는 리포트입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2136129812271894799",
+      "media": [
+        "https://pbs.twimg.com/media/HaUOvmAXQAAkr3D.jpg"
+      ],
+      "media_note": "모듈형(LEGO) AI 데이터센터 비중 전망 및 공장 통합 설비 분석 차트",
+      "views": 19834,
+      "likes": 130
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시·기업 뉴스 계정(StockMKTNewz)",
+      "time_et": "2026-12-24 08:02",
+      "text": "OPENAI IS REPORTEDLY PLANNING ITS OWN RETAIL STORES FOR THE HARDWARE DEVICE JONY IVE IS BUILDING\n\nTwo new job postings point to a physical retail push, and one of them pays up to $423,000, per Business Insider. Here is what the listings say:\n\nA channel lead on the hardware marketing team will set OpenAI's retail strategy and build launch plans with retail partners. The role is in San Francisco and pays up to $423,000 plus equity.\n\nA visual merchant on the same team will build displays and hands-on demo stations at OpenAI-owned experiences and third-party retail. That role pays up to $318,000 plus equity.\n\nThe listings do not say whether the spaces will be permanent stores or temporary pop-ups.",
+      "ko": "오픈AI가 조니 아이브와 개발 중인 AI 하드웨어 기기를 위해 자체 오프라인 리테일 매장·체험관 전략 담당자(최대 연봉 42.3만 달러+지분)를 채용하며 물리적 리테일 진출을 준비 중이라는 비즈니스 인사이더 보도입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2136085204305379773",
+      "media": [
+        "https://pbs.twimg.com/media/HaTmI7PXwAExZg2.jpg"
+      ],
+      "media_note": "오픈AI 조니 아이브 하드웨어 리테일 채용 공고 요약 이미지",
+      "views": 47226,
+      "likes": 269
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-24 09:08",
+      "text": "Nvidia and SpaceX’s AI unit joined the Frontier Model Forum, founded by OpenAI, Anthropic, Google and Microsoft.\n\nThe group is working with the White House on voluntary AI safety standards.\n\nIt could launch an AI incident reporting system in early 2027, per The Information. https://t.co/mOPJlO8cxq",
+      "ko": "엔비디아와 스페이스X의 AI 부문이 오픈AI·앤트로픽·구글·마이크로소프트가 설립한 프론티어 모델 포럼에 합류해 백악관과 자율적 AI 안전 기준 및 2027년 초 사고 보고 시스템 출범을 논의 중이라는 소식입니다.",
+      "url": "https://x.com/wallstengine/status/2136101784091545662",
+      "media": [
+        "https://pbs.twimg.com/media/HaT01CNbsAAgAWz.jpg"
+      ],
+      "media_note": "프론티어 모델 포럼(엔비디아·스페이스X 합류) 관련 이미지",
+      "views": 25630,
+      "likes": 164
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "금융·증시 속보 미디어(Wall St Engine)",
+      "time_et": "2026-12-24 11:30",
+      "text": "Generac $GNRC +7%\n\nFollowing a U.S. Department of Energy proposal that would exempt generators used solely for backup power at data centers from restrictions on foreign-made grid equipment.\n\nThat’s good for Generac, which sources its engines from Europe and Asia and has roughly $4.5 billion in data center orders, including $2.4 billion from Amazon.\n\nJefferies and Piper Sandler say the proposal eases a major regulatory concern weighing on the stock.",
+      "ko": "미국 에너지부(DOE)가 데이터센터 비상발전 전용 발전기를 외국산 전력망 장비 규제에서 면제하는 방안을 제안하면서 아마존 24억 달러 포함 약 45억 달러의 데이터센터 수주를 보유한 제너랙($GNRC)이 +7% 급등했다는 소식입니다.",
+      "url": "https://x.com/wallstengine/status/2136137460971413892",
+      "media": [
+        "https://pbs.twimg.com/media/HaUUPxlaYAAmycK.jpg"
+      ],
+      "media_note": "제너랙($GNRC) +7% 급등 관련 이미지/차트",
+      "views": 21339,
+      "likes": 84
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "금융·옵션·정치 데이터 속보 플랫폼(Unusual Whales)",
+      "time_et": "2026-12-24 09:57",
+      "text": "US employers have cited AI in 142,393 job cuts so far in 2026, up 160% from 54,694 a year earlier, per Challenger, Gray & Christmas.\n\nThat's 21% of all cuts this year. In November alone, AI was cited in 20,992 cuts, 28% of the total.",
+      "ko": "챌린저·그레이앤드크리스마스 집계 기준 2026년 미국 기업들이 AI를 사유로 밝힌 감원 규모가 14만 2,393명(전년비 +160%·전체 감원의 21%, 11월 한 달은 28%)에 달했다는 고용 충격 지표입니다.",
+      "url": "https://x.com/unusual_whales/status/2136113919827857523",
+      "media": [],
+      "media_note": "",
+      "views": 115689,
+      "likes": 552
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드(I/O Fund) 수석 테크 애널리스트",
+      "time_et": "2026-12-24 12:48",
+      "text": "Anthropic $ANT expects AI systems will be capable of ‌significantly improving themselves without human intervention as soon as next summer, per the FT.",
+      "ko": "앤트로픽($ANT)이 이르면 내년 여름부터 인간 개입 없이 AI 시스템이 스스로를 대폭 개선할 수 있을 것으로 전망한다는 파이낸셜타임스(FT) 보도 요약입니다.",
+      "url": "https://x.com/Beth_Kindig/status/2136157004687388883",
+      "media": [],
+      "media_note": "",
+      "views": 9891,
+      "likes": 56
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "금융·옵션·정치 데이터 속보 플랫폼(Unusual Whales)",
+      "time_et": "2026-12-24 10:11",
+      "text": "JUST IN: A Dutch court has banned the sale of Meta $META smart glasses in the Netherlands, citing \"large-scale and structural\" privacy breaches.\n\nMeta is also barred from using recordings of Dutch residents to train AI. Meta says it will appeal.",
+      "ko": "네덜란드 법원이 대규모·구조적 개인정보 침해를 이유로 메타($META) 스마트글래스의 자국 내 판매를 금지하고 네덜란드 거주자 녹화 데이터의 AI 학습 활용도 차단했다는 속보입니다(메타 항소 예정).",
+      "url": "https://x.com/unusual_whales/status/2136117592934715872",
+      "media": [],
+      "media_note": "",
+      "views": 104344,
+      "likes": 737
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "미국 증시·기업 뉴스 계정(StockMKTNewz)",
+      "time_et": "2026-12-24 08:14",
+      "text": "Dan Ives just reiterated his Outperform rating and $400 price target on Google $GOOGL stock\n\n\"In our view 2027 is the year the Cloud backlog converts at scale, TPUs become a business customers buy rather than an advantage Google keeps to itself, and the Search gap narrows as the AI Mode formats mature.\"",
+      "ko": "웨드부시 댄 아이브스가 구글($GOOGL) 투자의견 Outperform과 목표주가 400달러를 재확인하며 2027년 클라우드 수주잔고의 본격 매출 전환과 TPU 외판 사업화를 핵심 촉매로 꼽았다는 소식입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2136088082625548632",
+      "media": [
+        "https://pbs.twimg.com/media/HaToIppXMAAPuB9.png"
+      ],
+      "media_note": "댄 아이브스 구글($GOOGL) 목표가 400달러 리포트 요약 이미지",
+      "views": 44224,
+      "likes": 245
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-24 10:30",
+      "text": "BREAKING: Bitcoin rises above $49,000 and ETH nears $1,600 as dip buyers continue to rotate into crypto.\n\n$100 million worth of levered shorts have been liquidated over the last 60 minutes. https://t.co/HNGnRL5q16",
+      "ko": "저가 매수세가 암호화폐로 순환 유입되며 비트코인이 4만 9,000달러를 돌파하고 이더리움이 1,600달러에 근접, 60분 만에 1억 달러 규모의 레버리지 숏 포지션이 청산됐다는 속보입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2136122226059751884",
+      "media": [
+        "https://pbs.twimg.com/media/HaUDA-CXAAAJhXZ.png",
+        "https://pbs.twimg.com/media/HaUDEuPWIAA7zfu.png"
+      ],
+      "media_note": "비트코인 4만 9,000달러 돌파 및 이더리움 반등 차트 2장",
+      "views": 137714,
+      "likes": 2341
+    }
+  ],
+  "pick": {
+    "index": 13,
+    "reason": [
+      "미·중이 6개월 무역휴전(2027년 7월 10일) 연장에 합의한 직후, 트럼프 대통령이 당초 반대 기조를 뒤집고 대중 AI 칩 판매를 제한하는 의회 수출통제법에 거부권 없이 서명하겠다고 선언(중국은 '단호한 대응조치' 경고)해 크리스마스이브 마감 직전 반도체주($SOX·$AVGO·$MU)가 장중 저점으로 밀린 밤사이 최대 정책·AI 밸류체인 변수입니다.",
+      "조회 14.8만+의 Wall St Engine(@wallstengine) 속보와 바로 이어지는 필라델피아 반도체지수 장중 반응(@SpecialSitsNews), 그리고 S&P 500 +8% 산타랠리·VIX 역대 최대 폭락 차트들을 대비시키면 연휴 직후 2027년 초 AI 반도체 리스크를 짚는 시황 영상 핵심 장면으로 가장 적합합니다."
+    ]
+  }
+}
