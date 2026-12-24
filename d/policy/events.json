@@ -11612,5 +11612,53 @@
   "tier": "small",
   "thread": "미국 공습 옵션",
   "has_detail": false
+ },
+ {
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "status": "발생",
+  "tier": "small",
+  "has_detail": false,
+  "nasdaq_pct": 1.14,
+  "mkt_note": "",
+  "date": "2026-12-23",
+  "id": "e725",
+  "thread": "미국 공습 옵션",
+  "title": "트럼프 \"이란은 막다른 길, 처신 안 하면 끝내버린다\" — \"지난주 전쟁 전보다 석유 더 실어냈다\"",
+  "summary": "트럼프 대통령은 23일 마러라고에서 기자들에게 \"바라건대 그들이 처신하길 바란다, 아니면 그냥 끝내버릴 것이다, 그들은 막다른 길에 있다\"고 말했습니다. 이어 \"지난주 우리는 전쟁이 시작되기 전보다 더 많은 석유를 실어냈다\"며 호르무즈 물동량이 전쟁 전보다 많다고 주장했습니다. 전날 \"당장 계획 없다\"던 발언에 경고를 다시 얹은 것으로, 새 공습 일정은 밝히지 않았습니다. 브렌트유는 24일 아시아장에서 한때 1.1% 내린 89.68달러로 90달러 밑에 내려왔고, 성탄절인 25일에는 원유 선물 거래가 없습니다(블룸버그).",
+  "source_url": "https://dailystar.co.za/2026/12/24/oil-prices-decline-as-us-indicates-no-iran-strikes-and-assures-strong-supply-levels/",
+  "media": "블룸버그·이스라엘내셔널뉴스"
+ },
+ {
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "status": "발생",
+  "tier": "small",
+  "has_detail": false,
+  "nasdaq_pct": 1.14,
+  "mkt_note": "",
+  "date": "2026-12-23",
+  "id": "e726",
+  "thread": "호르무즈 해상 충돌",
+  "title": "이란 \"무허가 환적하던 유조선 기뢰 맞고 불\" — 2척이냐 4척이냐 엇갈려, 독립 확인 없어",
+  "summary": "이란 타스님 통신은 23일 호르무즈 해협에서 허가 없이 선박 간 환적을 하던 \"규정 위반\" 유조선 2척이 기뢰를 건드려 불이 났다고 전했습니다(블룸버그). 알자지라는 이란 측이 최소 4척이 기뢰에 맞아 불탔다고 밝혔다고 전해 척수가 엇갈립니다. 선박 이름과 위치는 공개되지 않았고 독립적으로 확인된 내용은 없습니다. RBC캐피털마켓은 이란이 \"거의 매일 유조선을 노리고 있다\"며 해협 통항이 줄었다고 짚었습니다.",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+  "media": "블룸버그·알자지라"
+ },
+ {
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "status": "발생",
+  "tier": "small",
+  "has_detail": false,
+  "nasdaq_pct": 1.14,
+  "mkt_note": "",
+  "date": "2026-12-23",
+  "id": "e727",
+  "thread": "후티-사우디 전선",
+  "title": "사우디 연합군, 리야드 향한 후티 드론 4대 격추 — 바레인은 11월 뒤 첫 경보",
+  "summary": "사우디 주도 연합군은 리야드 지역을 향해 날아온 후티 드론 4대를 요격해 파괴했다고 밝혔습니다(알자지라). 칼리지타임스는 사우디에 파편이 떨어졌지만 다친 사람은 없고, 바레인이 11월 뒤 처음으로 짧은 경보를 울렸다고 전했습니다. 바레인 경보의 원인은 아직 공식 설명이 없습니다. 걸프 산유국 영공까지 위협이 다시 넓어지는 흐름이라는 것이 우리 판단입니다.",
+  "source_url": "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-24-2026",
+  "media": "알자지라·칼리지타임스"
  }
 ]
