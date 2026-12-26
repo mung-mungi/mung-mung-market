@@ -11943,6 +11943,22 @@
   "has_detail": false
  },
  {
+  "id": "e745",
+  "date": "2026-12-25",
+  "month": "2026-12",
+  "category": "한국 관련",
+  "title": "이재명 \"핵추진 잠수함 건조 시작\" — 연료 농축우라늄은 미국과 협의 중",
+  "summary": "이재명 대통령은 한국 시각 26일 X에 핵추진 잠수함 건조 절차가 시작됐고 정부가 예산을 확보하며 세부 설계에 들어간다고 밝혔습니다(로이터). \"우리 기술로 핵추진 잠수함을 만들 수 있다\"고 했습니다. 한미 원자력협정에 따라 연료인 농축우라늄은 미국에서 받아야 해 한국은 미국과 협의 중이고, 이달 정상회담 뒤 실무 협의가 다시 열릴 예정입니다. 비용·일정 숫자는 나오지 않았고, 무역·방위비 협상과 함께 미국 측 승인 범위가 다음 쟁점이라는 것이 우리 판단입니다.",
+  "nasdaq_pct": null,
+  "mkt_note": "성탄절 휴장 — 장 없음",
+  "status": "진행중",
+  "source_url": "https://www.brecorder.com/news/40455389/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel",
+  "media": "로이터",
+  "tier": "small",
+  "thread": "한국 대미 투자",
+  "has_detail": false
+ },
+ {
   "id": "e744",
   "date": "2026-12-26",
   "month": "2026-12",
@@ -11956,6 +11972,22 @@
   "media": "타스·이란인터내셔널",
   "tier": "small",
   "thread": "이란 해협 협상",
+  "has_detail": false
+ },
+ {
+  "id": "e746",
+  "date": "2026-12-26",
+  "month": "2026-12",
+  "category": "이란 전쟁·유가",
+  "title": "이라크 대표단 테헤란 도착 — 바스라 유조선 드론 피해 \"7억 달러 넘어\"",
+  "summary": "알자지라와 더내셔널에 따르면 바드르기구 수장 하디 알아미리가 이끄는 이라크 고위 대표단이 26일 테헤란에 도착했습니다. 인민동원군 위원장, 에너지 담당 부총리, 국가안보보좌관이 함께 갔고 알자이디 총리의 직접 지시라고 더내셔널이 전했습니다. 이라크 정부 대변인은 이번 주 유조선 공격에 드론이 최소 13대 쓰였고 피해가 7억 달러를 넘는다고 밝혔습니다. 바스라 원유 수출길 안전을 이란 측과 직접 따지는 자리라, 결과에 따라 걸프 북단 공급 불안이 줄지 가늠할 수 있다는 것이 우리 판단입니다.",
+  "nasdaq_pct": null,
+  "mkt_note": "주말 — 장 없음",
+  "status": "진행중",
+  "source_url": "https://www.thenationalnews.com/news/mena/2026/12/26/iraq-sends-pro-iran-politician-to-tehran-over-oil-tanker-drone-attacks-that-caused-700-million-in-damage/",
+  "media": "알자지라·더내셔널",
+  "tier": "small",
+  "thread": "호르무즈 해상 충돌",
   "has_detail": false
  }
 ]
