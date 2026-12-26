@@ -11662,6 +11662,22 @@
   "media": "알자지라·칼리지타임스"
  },
  {
+  "id": "e742",
+  "date": "2026-12-23",
+  "month": "2026-12",
+  "category": "반도체 수출통제",
+  "title": "로이터 \"중국, 칩 법안 보복으로 희토류 수출 전면 금지까지 검토\" — 외국산 장비도 겨냥",
+  "summary": "로이터는 소식통 2명을 인용해 중국이 미국 AI 칩 수출통제법에 맞서 희토류 수출을 폭넓게 막는 방안, 전면 금지까지 검토한다고 보도했습니다. 중국 희토류가 들어간 외국산 반도체 장비까지 통제하는 방안도 저울질하지만, 실제로 시행할지는 확인되지 않았습니다. 국제에너지기구 집계로 중국은 2024년 자석용 정제 희토류의 91%를 만들었습니다. 지난해 10월 내놓았다 미뤄 둔 확대 통제의 유예는 1월 10일 끝나, 트럼프 대통령의 서명 시한(1월 1일)과 맞물린 다음 고비입니다.",
+  "nasdaq_pct": 1.14,
+  "mkt_note": "",
+  "status": "진행중",
+  "source_url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+  "media": "로이터",
+  "tier": "small",
+  "thread": "반도체 수출통제",
+  "has_detail": false
+ },
+ {
   "id": "e728",
   "date": "2026-12-24",
   "month": "2026-12",
