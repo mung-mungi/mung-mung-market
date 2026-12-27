@@ -1,0 +1,598 @@
+{
+  "req": "12/28(월) 05:30 KST 1차 수집 — 12/25(금) 15:30 ET ~ 12/27(일) 15:35 ET 크리스마스 연휴·주말(정규장 없음): 백악관 'AI 칩 법안이 중국의 대만 공격 불가피하게 만든다' 경고(액시오스)·미국-이란 직접대화 요청·쿠바 긴장·소말리아 송금 금지, 엔비디아 내년 매출 +75%·$700억 투자·자사주 매입, 맞춤형 AI 칩 비중 54%(2027)·마벨-루멘텀 중국 보복 우려·소프트뱅크 SB에너지 IPO 보류·앤트로픽 $2.1조, AI 42종목 이익기여 56%·시장폭 52%·1월 계절성·개인 순매수 사상 최대·원유 기간구조 경고·비트코인 $5만 — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2026-12-28T05:38:14+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(월터 블룸버그)",
+      "time_et": "2026-12-27 13:48",
+      "text": "WHITE HOUSE WARNS U.S. CHIP BILL COULD TRIGGER CHINESE ATTACK ON TAIWAN\n\nThe White House is warning Republican lawmakers that new semiconductor export restrictions make a Chinese attack on Taiwan “inevitable,” according to Axios.\n\nA message reportedly sent on Trump’s behalf calls for an emergency congressional meeting, arguing the legislation has severely damaged U.S.-China relations.\n\nTrump previously said he would sign the bill, but the latest warning raises fresh uncertainty over his position.\n\nThe claim that a Chinese attack is inevitable is unsubstantiated. U.S. policy does not recognize Chinese sovereignty over Taiwan.",
+      "ko": "백악관이 공화당 의원들에게 대중 AI 칩 수출통제 법안이 중국의 대만 공격을 '불가피'하게 만든다고 경고했다는 액시오스 보도입니다.",
+      "url": "https://x.com/DeItaone/status/2137259400884847077",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 145973,
+      "likes": 603
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장·기업 뉴스 계정(월스트엔진)",
+      "time_et": "2026-12-27 13:47",
+      "text": "The White House is warning 🇺🇸 Republicans in Congress that the AI chip bill makes a Chinese 🇨🇳 attack on Taiwan 🇹🇼 \"inevitable\" per Axios",
+      "ko": "같은 액시오스 보도: 백악관이 AI 칩 법안이 중국의 대만 공격을 '불가피'하게 만든다고 공화당에 경고했습니다.",
+      "url": "https://x.com/wallstengine/status/2137259090581868588",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 29526,
+      "likes": 214
+    },
+    {
+      "author": "Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(월터 블룸버그)",
+      "time_et": "2026-12-27 12:19",
+      "text": "TRUMP ANNOUNCES PLAN TO BAN MONEY TRANSFERS FROM U.S. TO SOMALIA\n\nPresident Trump says he has directed his administration to ban remittances from the United States to Somalia, citing welfare fraud and national security concerns.\n\nTrump alleges that billions in fraudulently obtained benefits have been transferred overseas, with some funds reaching terrorist groups.\n\nAn executive order is expected, but no implementation date has been announced.",
+      "ko": "트럼프 대통령이 복지 사기·안보를 이유로 미국→소말리아 송금을 금지하는 행정명령을 예고했습니다.",
+      "url": "https://x.com/DeItaone/status/2137236988415688811",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 122690,
+      "likes": 574
+    },
+    {
+      "author": "Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "속보 헤드라인 계정(월터 블룸버그)",
+      "time_et": "2026-12-27 14:58",
+      "text": "SENIOR IRANIAN OFFICIAL TO REUTERS: US HAS SENT IRAN A MESSAGE EARLIER THIS MONTH ASKING FOR DIRECT TALKS\n\nSENIOR IRANIAN OFFICIAL TO REUTERS: TEHRAN HAS NOT RESPONDED YET",
+      "ko": "이란 고위 관리가 로이터에 '미국이 이달 초 직접 대화를 요청하는 메시지를 보냈고, 이란은 아직 답하지 않았다'고 밝혔습니다.",
+      "url": "https://x.com/DeItaone/status/2137277026255933847",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 67717,
+      "likes": 197
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신 공식 계정",
+      "time_et": "2026-12-27 14:20",
+      "text": "US Democrats, some Republicans warn against Trump attack on Cuba https://t.co/hAHnH6qmtJ",
+      "ko": "미국 민주당과 일부 공화당 의원이 트럼프 대통령의 쿠바 공격에 반대 경고를 냈습니다.",
+      "url": "https://x.com/Reuters/status/2137267315796230479",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 51116,
+      "likes": 147
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 사이트(제로헤지)",
+      "time_et": "2026-12-27 13:15",
+      "text": "China Escalates Rhetoric In Defense Of Cuba, Tells US To 'Stop Threatening' Or Face Blowback https://t.co/RL3YR6xbs0",
+      "ko": "중국이 쿠바를 옹호하며 미국에 '위협을 멈추지 않으면 역풍'이라고 수위를 높였습니다.",
+      "url": "https://x.com/zerohedge/status/2137250959466111085",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 64951,
+      "likes": 276
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신 공식 계정",
+      "time_et": "2026-12-25 16:30",
+      "text": "Iran-backed Iraq militia says it attacked US base in Kuwait https://t.co/xCIDLUncK0",
+      "ko": "이란 지원 이라크 민병대가 쿠웨이트의 미군 기지를 공격했다고 주장했습니다.",
+      "url": "https://x.com/Reuters/status/2136575234538926434",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 73504,
+      "likes": 262
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신 공식 계정",
+      "time_et": "2026-12-27 14:40",
+      "text": "Houthis claim responsibility for attack on Saudi power station https://t.co/1E4bLkwX5n",
+      "ko": "후티 반군이 사우디 발전소 공격을 자신들이 했다고 주장했습니다.",
+      "url": "https://x.com/Reuters/status/2137272338529898625",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 58720,
+      "likes": 54
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 사이트(제로헤지)",
+      "time_et": "2026-12-27 13:41",
+      "text": "Last December Goldman forecast US debt held by the public would be $52 trillion in ten years. Today, Goldman forecasts $59 trillion in 2036 debt. \n\n$7 trillion increase in 1 year. And somehow gold and bitcoin dropped in 2026. \n\nhttps://t.co/YOTZviNEoG",
+      "ko": "골드만삭스의 10년 뒤(2036년) 미국 국가부채 전망이 1년 만에 $52조 → $59조(+$7조)로 늘었다는 지적입니다.",
+      "url": "https://x.com/zerohedge/status/2137257588525809920",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 50278,
+      "likes": 172
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장 뉴스·옵션 흐름 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-25 18:01",
+      "text": "Americans may be living through the most expensive December in at least 20 years, a Johns Hopkins economist told the NY Post.\n\nHe blames the war in Iran and tariffs for pushing up fuel, airfare and grocery prices.",
+      "ko": "존스홉킨스 경제학자: 이란 전쟁·관세로 연료·항공료·식료품이 올라 최근 20년 중 가장 비싼 12월일 수 있다고 했습니다.",
+      "url": "https://x.com/unusual_whales/status/2136598110847799517",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 216755,
+      "likes": 2745
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장 뉴스·옵션 흐름 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-27 14:01",
+      "text": "The world's billionaires saw their combined wealth jump nearly 25% this year to a record $19.7 trillion, per UBS.\n\nThe number of billionaires topped 3,000 for the first time, hitting 3,302.",
+      "ko": "UBS: 올해 전 세계 억만장자 자산 합계가 약 25% 늘어 사상 최대 $19.7조, 억만장자 수는 처음 3,000명을 넘어 3,302명입니다.",
+      "url": "https://x.com/unusual_whales/status/2137262488324588027",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 97093,
+      "likes": 613
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장 뉴스·옵션 흐름 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-27 12:01",
+      "text": "AI is booming, but it could leave other industries struggling and Americans facing higher prices, per BI.\n\nThe AI build-out is driving up prices for electricity, chips and electronics.",
+      "ko": "BI: AI 투자 붐이 전기·칩·전자제품 가격을 끌어올려 다른 산업과 소비자 부담이 커질 수 있다는 보도입니다.",
+      "url": "https://x.com/unusual_whales/status/2137232289759183257",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 114702,
+      "likes": 375
+    },
+    {
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "role": "테슬라·스페이스X CEO(일론 머스크)",
+      "time_et": "2026-12-25 18:51",
+      "text": "SpaceX team has significantly improved power usage of training compute for each successive training run https://t.co/PmroP0i0O0",
+      "ko": "일론 머스크: 스페이스X 팀이 학습(트레이닝) 컴퓨팅의 전력 사용 효율을 매 학습마다 크게 개선했다고 밝혔습니다(차트 첨부).",
+      "url": "https://x.com/elonmusk/status/2136610716605878511",
+      "media": [
+        "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 7356955,
+      "likes": 25641
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장·기업 뉴스 계정(월스트엔진)",
+      "time_et": "2026-12-27 13:06",
+      "text": "$NVDA expects its sales to grow about 75% next fiscal year. That'd be about $740B & make Nvidia the 3rd biggest US company by sales behind only Amazon & Walmart.",
+      "ko": "엔비디아는 다음 회계연도 매출이 약 75% 늘 것으로 예상, 약 $7,400억이면 아마존·월마트에 이어 미국 매출 3위 기업이 됩니다.",
+      "url": "https://x.com/wallstengine/status/2137248805078839459",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 34971,
+      "likes": 595
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장·기업 뉴스 계정(월스트엔진)",
+      "time_et": "2026-12-27 12:12",
+      "text": "More than half of AI chips shipped next year could be custom chips like Google's TPU or Amazon's Trainium per forecasts cited by Mizuho. Here's the industry forecast for custom chips' share of AI chips shipped:\n\n2026: 41%\n2027: 54%\n2028: 55%",
+      "ko": "미즈호 인용 전망: 맞춤형 AI 칩(구글 TPU·아마존 트레이니엄 등) 출하 비중 2026년 41% → 2027년 54% → 2028년 55%.",
+      "url": "https://x.com/wallstengine/status/2137235126262313429",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 28142,
+      "likes": 248
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O Fund 수석 기술 애널리스트(베스 킨디그)",
+      "time_et": "2026-12-25 18:05",
+      "text": "Nvidia $NVDA has invested at least $70 billion in AI-related firms and infrastructure during 2026, including $58.1 billion in equity investments, including to Anthropic $ANT, OpenAI, Meta $META, CoreWeave $CRWV, Nebius $NBIS, Marvell $MRVL and others.",
+      "ko": "엔비디아가 2026년 AI 기업·인프라에 최소 $700억을 투자(지분 투자 $581억: 앤트로픽·오픈AI·메타·코어위브·네비우스·마벨 등)했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2136599300058894796",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 42072,
+      "likes": 349
+    },
+    {
+      "author": "Barron's",
+      "handle": "@barronsonline",
+      "role": "배런스 공식 계정",
+      "time_et": "2026-12-25 16:11",
+      "text": "Nvidia buybacks are set to exceed Apple’s record run https://t.co/txgN7LS1V2",
+      "ko": "배런스: 엔비디아 자사주 매입 규모가 애플의 기록적 매입을 넘어설 전망입니다.",
+      "url": "https://x.com/barronsonline/status/2136570448028578132",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 25621,
+      "likes": 201
+    },
+    {
+      "author": "Barron's",
+      "handle": "@barronsonline",
+      "role": "배런스 공식 계정",
+      "time_et": "2026-12-25 16:34",
+      "text": "China’s retaliation target might be Marvell’s $115 billion deal for Lumentum https://t.co/PqrlCBFTA3",
+      "ko": "배런스: 중국의 보복 대상이 마벨의 $1,150억 규모 루멘텀 인수가 될 수 있다는 기사입니다.",
+      "url": "https://x.com/barronsonline/status/2136576219797737884",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 19868,
+      "likes": 38
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 사이트(제로헤지)",
+      "time_et": "2026-12-25 17:15",
+      "text": "World's Largest Data Center In Limbo As SoftBank Halts SB Energy IPO Indefinitely https://t.co/g9YDwOKHf2",
+      "ko": "소프트뱅크가 SB에너지 상장을 무기한 보류해 '세계 최대 데이터센터' 계획이 불투명해졌다는 기사입니다.",
+      "url": "https://x.com/zerohedge/status/2136586578998841517",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 177248,
+      "likes": 966
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장·기업 뉴스 계정(월스트엔진)",
+      "time_et": "2026-12-25 17:21",
+      "text": "Amazon is in talks with $META and OpenAI to let their AI agents connect to its store, the FT reports.\n\nIt currently blocks both. Progress is slow, with $AMZN wary of sharing data with Meta and seeking a \"fair fee.\"\n\nIt announced its first AI agent partner this week, Instinct.",
+      "ko": "FT: 아마존이 메타·오픈AI의 AI 에이전트가 아마존 쇼핑에 접속하도록 허용하는 협상 중이나 데이터·수수료 문제로 진전이 느립니다.",
+      "url": "https://x.com/wallstengine/status/2136588233366725111",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 131653,
+      "likes": 942
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장 뉴스·옵션 흐름 계정(언유주얼 웨일즈)",
+      "time_et": "2026-12-25 17:01",
+      "text": "97% of messages in Anthropic's public internal Slack channels are now written by AI agents, up from 41% in March, per BI.\n\nAgent-to-agent messages jumped from 3% to 88%.",
+      "ko": "BI: 앤트로픽 사내 공개 슬랙 메시지의 97%를 AI 에이전트가 작성(3월 41%), 에이전트끼리 주고받는 메시지 비중 3% → 88%.",
+      "url": "https://x.com/unusual_whales/status/2136583011198255137",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 429549,
+      "likes": 2087
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-26 15:30",
+      "text": "Not even NVIDIA can keep up with NVIDIA's spending $NVDA https://t.co/zO3IFfjYiO",
+      "ko": "엔비디아의 투자·지출 규모가 자체 현금 창출을 앞지르고 있다는 차트입니다.",
+      "url": "https://x.com/TrendSpider/status/2136922498822222053",
+      "media": [
+        "https://pbs.twimg.com/media/HadA9hBXsAAzjqs.png"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 49997,
+      "likes": 302
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-26 21:45",
+      "text": "One AI company is worth more than these 11 companies combined. $ANT \n\nOracle. Intel. Netflix. American Express. Disney. McDonald's. Uber. CVS. Starbucks. Robinhood. Spotify.\n\n🟧 Anthropic: $2.100 trillion \n🟦 All 11 combined: ~$2 trillion https://t.co/o4txTVjXRM",
+      "ko": "앤트로픽($ANT) 시가총액 $2.1조가 오라클·인텔·넷플릭스·디즈니 등 11개 기업 합계(약 $2조)보다 크다는 비교 그래픽입니다.",
+      "url": "https://x.com/TrendSpider/status/2137016870029152516",
+      "media": [
+        "https://pbs.twimg.com/media/HadMqimX0AAZ8Jf.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 41735,
+      "likes": 131
+    },
+    {
+      "author": "Mike Zaccardi, CFA, CMT",
+      "handle": "@MikeZaccardi",
+      "role": "시장 분석가(마이크 자카르디)",
+      "time_et": "2026-12-27 08:53",
+      "text": "Lazard: AI Capex Boom in Historical Context... this is a big boom https://t.co/u64pDf4BBz",
+      "ko": "라자드: 역사적 투자 붐과 비교한 AI 설비투자(capex) 규모 차트 — '아주 큰 붐'.",
+      "url": "https://x.com/MikeZaccardi/status/2137184979226431882",
+      "media": [
+        "https://pbs.twimg.com/media/HajOadxXoAAOXTV.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 8290,
+      "likes": 73
+    },
+    {
+      "author": "Special Situations Research Newsletter",
+      "handle": "@SpecialSitsNews",
+      "role": "기업·시장 리서치 뉴스레터 계정",
+      "time_et": "2026-12-25 18:43",
+      "text": "Evercore: The semiconductor cycle is in its “late innings,” but a rally may be coming \n\nWith the SOX down 36% from its June peak, Evercore sees semis as oversold and expects a rally over the next 3–6 months.\n\nIts longer-term concern: as chipmakers add capacity, supply could catch https://t.co/Z6rGZABAKI",
+      "ko": "에버코어: SOX가 6월 고점 대비 36% 하락해 과매도, 앞으로 3~6개월 반등을 예상하지만 반도체 사이클은 '후반부'라는 의견입니다.",
+      "url": "https://x.com/SpecialSitsNews/status/2136608746591723689",
+      "media": [
+        "https://pbs.twimg.com/media/HabCPavXsAAx9im.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 8116,
+      "likes": 29
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장·기업 뉴스 계정(월스트엔진)",
+      "time_et": "2026-12-27 14:51",
+      "text": "Microsoft $MSFT CEO Satya Nadella says he sometimes catches himself \"wondering whether any of this [AI] will actually leave people better off\" https://t.co/PhbHhUIRiE https://t.co/MxtGMRzCQe",
+      "ko": "마이크로소프트 CEO 사티아 나델라가 'AI가 사람들을 정말 더 낫게 만들지 스스로 묻곤 한다'고 말했습니다.",
+      "url": "https://x.com/wallstengine/status/2137275202149228636",
+      "media": [
+        "https://pbs.twimg.com/media/HakgchAbcAAhBr9.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 17716,
+      "likes": 80
+    },
+    {
+      "author": "Bloomberg",
+      "handle": "@business",
+      "role": "블룸버그 공식 계정",
+      "time_et": "2026-12-27 13:00",
+      "text": "SpaceX’s $2 trillion valuation hinges on the success of its experimental heavy rocket, Starship. Here’s how that’s going (from the archive) https://t.co/jcdqZ4X7k8",
+      "ko": "블룸버그: 스페이스X의 $2조 기업가치는 실험용 대형 로켓 스타십의 성공에 달려 있다는 기사(아카이브)입니다.",
+      "url": "https://x.com/business/status/2137247185129361887",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 26586,
+      "likes": 48
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-27 12:12",
+      "text": "Historically, January has been a strong month for stocks, with tech leading the way:\n\nSince 1928, the S&P 500 has gained +1.2% on average in January, the 4th-highest monthly return of the year.\n\nThis is behind July, April, and December, which have averaged +1.7%, +1.3%, and +1.3%, respectively.\n\nJanuary has closed positive for 4 consecutive years now, including a +1.4% gain in 2026.\n\nJanuary also has the 3rd-highest hit rate, with positive returns occurring 63% of the time, behind only December and April at 73% and 65%, respectively.\n\nMeanwhile, Information Technology has returned +2.4% on average in January since 1990, making it the best-performing sector over this period.\n\nHistory points to a strong start to the year.",
+      "ko": "1928년 이후 S&P 500의 1월 평균 상승률 +1.2%로 연중 4번째로 높고, 기술주가 1월을 주도해 왔다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2137235057404244102",
+      "media": [
+        "https://pbs.twimg.com/media/Hajt92YWkAA2wBM.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 109971,
+      "likes": 693
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-25 17:07",
+      "text": "US equity demand is strong, but increasingly uneven across investor groups:\n\nETFs purchased +$1.4 trillion in US equities over the 4 quarters ended Q3 2026, the largest amount among all investor groups.\n\nThis was followed by households at +$1.1 trillion and foreign investors at +$773 billion.\n\nBy comparison, mutual funds and pension funds sold -$948 billion and -$199 billion, respectively.\n\nTo put this differently, for every +$1 of ETF purchases, mutual funds sold -68 cents in US equities.\n\nA historic shift is underway in how investors access equity markets.",
+      "ko": "2026년 3분기까지 4개 분기 동안 ETF가 미국 주식 +$1.4조로 가장 많이 샀고, 투자자 그룹별 수요가 고르지 않다는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2136584640001458522",
+      "media": [
+        "https://pbs.twimg.com/media/HaUGOd6WAAADwRd.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 175190,
+      "likes": 689
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-27 13:15",
+      "text": "Retail investors have had an exceptionally active year:\n\nRetail investors have bought a record +$336.4 billion in US equities in 2026, according to Goldman Sachs estimates.\n\nThis covers S&P 500 stocks, 15 retail-favorite non-index stocks, and 28 large ETFs.\n\n75% of these purchases have gone into single stocks.\n\nThis year's purchases are already +$46.9 billion, or +16%, higher than the full-year 2025 total.\n\nBy comparison, retail investors bought +$112.9 billion in 2024.\n\nRetail investor appetite for trading has never been stronger.",
+      "ko": "골드만삭스 추정: 개인투자자가 2026년 미국 주식을 사상 최대 +$3,364억 순매수했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2137250911819063730",
+      "media": [
+        "https://pbs.twimg.com/media/HajuOGrWwAAv5YB.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 92404,
+      "likes": 351
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-27 14:00",
+      "text": "The gap between AI names and the rest of the market is set to widen:\n\nA basket of 42 AI stocks is expected to contribute 56% of the S&P 500's earnings growth for full-year 2026.\n\nThis follows a ~55% contribution to earnings growth in 2025.\n\nNext year, AI companies are estimated https://t.co/jlu5df34FT",
+      "ko": "AI 관련 42개 종목이 2026년 S&P 500 이익 증가의 56%를 기여할 전망(2025년 약 55%)이라는 차트입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2137262243809284206",
+      "media": [
+        "https://pbs.twimg.com/media/HajuaijWEAAMx0J.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 82204,
+      "likes": 334
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "시장 분석 뉴스레터 계정(코베시 레터)",
+      "time_et": "2026-12-27 15:15",
+      "text": "Market breadth is improving sharply:\n\nThe proportion of S&P 500 stocks trading above their 50-day moving average surged +10 percentage points last week, to 52%, the highest reading since December 10th.\n\nThis figure has more than doubled since its intraday low on December 16th. https://t.co/2ToWtXsRVc",
+      "ko": "50일 이동평균선 위 S&P 500 종목 비율이 지난주 +10%p 올라 52%(12/10 이후 최고)로 시장 폭이 빠르게 개선됐습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2137281110853706169",
+      "media": [
+        "https://pbs.twimg.com/media/HajunZkXYAEGaEW.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 45382,
+      "likes": 167
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨 그룹 수석 시장 전략가(라이언 디트릭)",
+      "time_et": "2026-12-27 12:28",
+      "text": "If the October 6th $SPY peak will turn into a bear market like so many think, it'll be the first 🐻 going back more than 40 years that ever saw a $VIX sub-15\n\nThe tech bubble burst, GFC, Covid, and 2022 bears lasted nearly 5 total yrs\n\nNot once did any of those see a sub-15 $VIX https://t.co/kjfTY0q03T",
+      "ko": "10/6 $SPY 고점이 약세장으로 이어진다면 VIX 15 미만을 기록한 40여 년 만의 첫 약세장이 된다는 지적입니다.",
+      "url": "https://x.com/RyanDetrick/status/2137239121600905424",
+      "media": [
+        "https://pbs.twimg.com/media/Haj_px0WAAAh9OM.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 11524,
+      "likes": 121
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-26 14:15",
+      "text": "The cloud is finally clearing 👀 $QQQ https://t.co/VeNlQeyDBa",
+      "ko": "나스닥100($QQQ) 일목 구름대 돌파 조짐 차트입니다.",
+      "url": "https://x.com/TrendSpider/status/2136903623204634727",
+      "media": [
+        "https://pbs.twimg.com/media/Hac-ekLWkAAKEW8.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 70589,
+      "likes": 821
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스·논평 사이트(제로헤지)",
+      "time_et": "2026-12-27 15:25",
+      "text": "This Death-Cross Setup Has Only Happened 4 Times Since 1950, Last In 1999; Here's The Levels To Watch On Monday https://t.co/oyg9x8JQy9",
+      "ko": "1950년 이후 4번뿐(마지막 1999년)인 데드크로스 패턴과 월요일 주목할 지수 수준을 다룬 기사입니다.",
+      "url": "https://x.com/zerohedge/status/2137283672671723546",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 24130,
+      "likes": 51
+    },
+    {
+      "author": "SentimenTrader",
+      "handle": "@sentimentrader",
+      "role": "시장 심리 데이터 리서치(센티먼트레이더)",
+      "time_et": "2026-12-25 16:37",
+      "text": "Crude oil just flashed a warning. The Crude Oil Term Structure crossed above 1.05, and over the last 15 years, crude was higher six months later just 23% of the time after crossings like this.\n\nThis week's TradingEdge Weekly video covers two bullish indicator signals, the crude",
+      "ko": "원유 기간구조 지표가 1.05를 넘어섰고, 최근 15년간 이런 경우 6개월 뒤 유가가 오른 비율은 23%뿐이라는 경고입니다.",
+      "url": "https://x.com/sentimentrader/status/2136576971039535311",
+      "media": [],
+      "media_note": "첨부 없음(기사 링크만)",
+      "views": 18776,
+      "likes": 52
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-25 18:25",
+      "text": "JUST IN 🚨: Bitcoin $BTC back at $50,000 📈 🤑 🥳 Merry Christmas! https://t.co/3TwejVcjSl",
+      "ko": "크리스마스 당일 비트코인이 $50,000으로 복귀했습니다.",
+      "url": "https://x.com/Barchart/status/2136604223269728296",
+      "media": [
+        "https://pbs.twimg.com/media/Haa-OAtXcAAt3ag.png"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 59638,
+      "likes": 1114
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터·차트 플랫폼(바차트)",
+      "time_et": "2026-12-25 18:04",
+      "text": "$DELL forms a Death Cross ☠️ for the first time since January 🚨 The last one marked a bottom 👀 https://t.co/MBghvamg67",
+      "ko": "델($DELL)이 1월 이후 처음 데드크로스를 형성, 지난번엔 바닥 신호였다는 차트입니다.",
+      "url": "https://x.com/Barchart/status/2136599074576978275",
+      "media": [
+        "https://pbs.twimg.com/media/Haa5iUDW0AAc1dh.png"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 59708,
+      "likes": 528
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-25 17:00",
+      "text": "$SNDK doesn't need a full recovery to double\n\nA 50% retracement would put shares at $180.66 🌶️ https://t.co/LCvWOm9r5t",
+      "ko": "샌디스크($SNDK)는 하락폭의 50%만 되돌려도 $180.66으로 두 배가 된다는 차트입니다.",
+      "url": "https://x.com/TrendSpider/status/2136582772823392321",
+      "media": [
+        "https://pbs.twimg.com/media/HaVMEjzXUAArTNs.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 91041,
+      "likes": 990
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-27 09:15",
+      "text": "$INTC quietly building a base at familiar levels 👀 https://t.co/gCXhi7pKkv",
+      "ko": "인텔($INTC)이 익숙한 가격대에서 바닥(베이스)을 다지고 있다는 차트입니다.",
+      "url": "https://x.com/TrendSpider/status/2137190514050904073",
+      "media": [
+        "https://pbs.twimg.com/media/HaiMZvMXIAEm0lI.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 48355,
+      "likes": 447
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-27 15:30",
+      "text": "Buying Microsoft here means you're paying the same valuation as:  \n\n-2020 Covid lows \n-2022/23 Bear Market lows\n\nOh, and Microsoft owns nearly a quarter of OpenAI \n$MSFT https://t.co/7wqBxyj5hz",
+      "ko": "마이크로소프트를 지금 사면 2020년 코로나 저점·2022/23년 약세장 저점과 같은 밸류에이션이며 오픈AI 지분 약 4분의 1 보유라는 차트입니다.",
+      "url": "https://x.com/TrendSpider/status/2137284887375708265",
+      "media": [
+        "https://pbs.twimg.com/media/HakEfw4bcAA0_lG.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 7859,
+      "likes": 33
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼(트렌드스파이더)",
+      "time_et": "2026-12-27 14:15",
+      "text": "January’s strongest sectors might surprise you 👀\n\nCommunication Services $XLC and Energy $XLE average over 4% apiece, nearly double the return of Tech. https://t.co/CzJ65fFnnp https://t.co/xzaob4nD6n",
+      "ko": "1월 가장 강한 섹터는 커뮤니케이션서비스($XLC)·에너지($XLE)로 평균 4%대, 기술주의 약 두 배라는 차트입니다.",
+      "url": "https://x.com/TrendSpider/status/2137266011480982012",
+      "media": [
+        "https://pbs.twimg.com/media/HakPSwybYAA52Tu.jpg"
+      ],
+      "media_note": "첨부 이미지/차트",
+      "views": 18380,
+      "likes": 31
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "백악관이 공화당에 대중 AI 칩 수출통제 법안이 중국의 대만 공격을 '불가피'하게 만든다고 경고했다는 액시오스 보도로, 크리스마스 전후 법안 서명·중국 보복 경고에 이은 주말 사이 최대 AI 반도체 지정학 변수입니다.",
+      "엔비디아 내년 매출 +75% 전망(@wallstengine)·맞춤형 칩 비중 확대·마벨-루멘텀 보복 우려(@barronsonline)와 함께 엮으면 2026년 마지막 거래 주간 반도체 변동성을 짚는 시황 영상 첫 장면으로 가장 적합합니다."
+    ]
+  }
+}
