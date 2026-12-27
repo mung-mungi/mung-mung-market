@@ -72,7 +72,9 @@
   "var NQ=[]": "가볍게: 데일리 시황 칸 높이 한 번에 재기",
   "EARNLZ_JS": "가볍게: 실적 결과 접힌 노트 본문은 펼칠 때 붙이기",
   "window.__lzHollow||Object": "가볍게: 실적 결과 본문 늦게 붙이기 연결",
-  "주요 인물": "AI·테크 타임라인 주요 인물 분류(사용자 2026-11-09 — 젠슨 황 등 헤드라인급만)"
+  "주요 인물": "AI·테크 타임라인 주요 인물 분류(사용자 2026-11-09 — 젠슨 황 등 헤드라인급만)",
+  "mm-dk-card": "메인 맨 위 오늘의 데스크 바로 가기(2026-12-27)",
+  "desk_theme.json": "데스크 테마 읽기(2026-12-27)"
  },
  "_tools/navfab.js": [
   "up>48",
@@ -375,5 +377,11 @@
  ],
  "_tools/push_notify.py": [
   "p-earn.html#' + new[0]['id']"
+ ],
+ "_tools/deskcard.js": [
+  "mm-dk-card"
+ ],
+ "_tools/build_desk.py": [
+  "desk_theme.json"
  ]
 }

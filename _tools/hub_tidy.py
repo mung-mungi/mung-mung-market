@@ -961,3 +961,4 @@ EASY['index.html'] = EASY.get('index.html', []) + ['homev2']  # 메인 13칸 재
 EASY['p-fx.html'] = EASY.get('p-fx.html', []) + ['fxasia']  # 아시아 통화(2026-11-09)
 EASY['p-earn.html'] = EASY.get('p-earn.html', []) + ['earngo']  # 실적 알림 → 그 노트로(2026-11-12)
 EASY['index.html'] = EASY.get('index.html', []) + ['owngo']  # 주인장 보고 알림 → 주인장 칸(2026-11-12)
+EASY['index.html'] = EASY.get('index.html', []) + ['deskcard']  # 오늘의 데스크 바로 가기(사용자 2026-12-27)

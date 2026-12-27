@@ -1,0 +1,290 @@
+<!doctype html><html lang="ko"><head><script data-perf src="_tools/perf.js?v=9ba57ad6"></script><link data-hsicon rel="manifest" href="manifest.webmanifest"><meta data-hsicon name="mobile-web-app-capable" content="yes"><meta data-hsicon name="apple-mobile-web-app-capable" content="yes"><script data-hshome src="_tools/homestart.js?v=c83e2f44"></script><link data-wrapfix rel="stylesheet" href="_tools/wrapfix.css?v=5dc6fb74"><script data-wrapfix src="_tools/wrapfix.js?v=bd6f94b8"></script><link data-navfab rel="stylesheet" href="_tools/navfab.css?v=e6107edd"><script data-navfab defer src="_tools/navfab.js?v=2b317daa"></script><link data-push rel="stylesheet" href="_tools/push.css?v=48cf3e4b"><script data-push defer src="_tools/push.js?v=9cd6d2a7"></script><script data-names src="_tools/names.js?v=5e4090ac"></script><script data-stale defer src="_tools/stale.js?v=3fdaf8d0"></script><link data-descfold rel="stylesheet" href="_tools/descfold.css?v=3f4d602c"><script data-descfold defer src="_tools/descfold.js?v=61b7b9e4"></script><link data-hsicon rel="apple-touch-icon" href="img/icon180.png?v=2"><meta data-hsicon name="apple-mobile-web-app-title" content="멍뭉 터미널"><link data-splash rel="stylesheet" href="_tools/splash.css?v=f2f9596e"><script data-splash src="_tools/splash.js?v=7b362534"></script><meta name="robots" content="noindex,nofollow"><meta property="og:type" content="website"><meta property="og:site_name" content="멍뭉 터미널"><meta property="og:title" content="오늘의 데스크 · 멍뭉 터미널"><meta property="og:description" content="AI 밸류체인 80종목의 실적 속보·실적 캘린더·목표주가·공매도·시세를 한 화면에서."><meta property="og:url" content="https://mung-mungi.github.io/mung-mung-market/p-desk.html"><meta property="og:image" content="https://mung-mungi.github.io/mung-mung-market/og-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta charset="utf-8"><script data-ver="202612271852">(function(){var me="202612271852",last=0;function chk(){var n=Date.now();if(n-last<20000)return;last=n;try{fetch("version.json?t="+n,{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){if(!j||!j.v||j.v<=me)return;var k="mmv-"+j.v+location.pathname;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,"1")}catch(e){}var u=new URL(location.href);u.searchParams.set("v",j.v);location.replace(u.toString())}).catch(function(){})}catch(e){}}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()});addEventListener("pageshow",function(e){if(e.persisted)chk()});function ver(){if(!/\/(index\.html)?$/.test(location.pathname))return;var t=document.querySelector("header.bn .tx");if(!t||document.getElementById("mm-ver"))return;var p=document.createElement("p");p.id="mm-ver";p.textContent="v3.0";p.style.cssText="margin:3px 0 0;font-size:12px;color:#9a978f;font-variant-numeric:tabular-nums;letter-spacing:.2px";t.appendChild(p)}document.readyState!=="loading"?ver():document.addEventListener("DOMContentLoaded",ver)})();</script><meta name="color-scheme" content="light"><script>document.documentElement.setAttribute("data-theme","light")</script><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><meta http-equiv="Pragma" content="no-cache">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>오늘의 데스크 · 멍뭉 터미널</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="img/icon180.png?v=2">
+<!-- 오늘의 데스크(사용자 2026-12-27): 시장 전체를 한 화면에. 자료 d/desk.json ← _tools/build_desk.py(Actions desk.yml) -->
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1b18;--mute:#77736b;--line:#e4e0d6;--up:#c62828;--dn:#1d5fa8;--good:#1a7f37;--amber:#9a6200;
+--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 13px/1.4 var(--sans)}
+.mk-w{max-width:430px;margin:0 auto;padding:max(6px,env(safe-area-inset-top)) 10px calc(58px + env(safe-area-inset-bottom))}
+.mk-top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:4px;gap:6px}
+.mk-h1{margin:0;font:700 17px/1 var(--mono);letter-spacing:.02em;white-space:nowrap}.mk-h1 i{font-style:normal;color:var(--amber)}
+.mk-asof{font:600 9.5px var(--mono);color:var(--mute);margin-top:4px;white-space:nowrap;display:flex;align-items:center;gap:4px}
+.mk-home{font:700 10px var(--sans);color:var(--ink);text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:2px 7px;margin-right:4px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.mk-live{display:inline-block;width:6px;height:6px;border-radius:9px;background:var(--good);animation:mkbl 1.6s ease-in-out infinite}
+@keyframes mkbl{50%{opacity:.25}}
+.mk-cmp{font:700 9.5px var(--sans);border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:3px 8px;box-shadow:0 1px 2px rgba(0,0,0,.06);cursor:pointer}
+body.mk-c .mk-cmp{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mk-kp{display:flex;gap:9px;flex:none}.mk-kp div{text-align:right}.mk-kp b{display:block;font:700 15px/1.05 var(--mono);white-space:nowrap}.mk-kp small{font:600 8.5px var(--sans);color:var(--mute);white-space:nowrap}
+.mk-kp i{font-style:normal;font-size:9.5px;color:var(--mute)}
+.mk-tape{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 5px;padding:2px 0;font:700 9.5px var(--mono);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mk-tape>div{display:inline-block;animation:mktp 40s linear infinite;will-change:transform}
+.mk-tape span{margin-right:14px}.mk-u{color:var(--up)}.mk-d{color:var(--dn)}
+@keyframes mktp{to{transform:translateX(-50%)}}
+.mk-th{background:#1c1b18;color:#fff;border-radius:8px;padding:5px 9px 6px;margin:0 0 4px}
+.mk-th .t1{display:flex;align-items:center;gap:6px;font:700 10px var(--sans)}.mk-th .t1 b{background:var(--up);border-radius:4px;padding:1px 6px}.mk-th .t1 em{font-style:normal;color:#f4c56a}
+.mk-th p{margin:2px 0 4px;font-size:10px;line-height:1.3;color:#e9e6df;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk-th .ch{display:flex;gap:4px;overflow:hidden}.mk-th .ch span{white-space:nowrap;font-size:9px;background:#2e2c28;border:1px solid #444037;border-radius:999px;padding:2px 7px}
+.mk-th .u{color:#ff8a80}.mk-th .d{color:#8fb8ef}.mk-th .nn{color:#f4c56a}
+.mk-g{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.mk-s6{grid-column:span 6}.mk-s4{grid-column:span 4}.mk-s2{grid-column:span 2}
+.mk-t{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;position:relative;box-shadow:0 1px 2px rgba(0,0,0,.05);display:block;color:inherit;text-decoration:none;min-width:0}
+.mk-t:active{transform:scale(.98)}
+.mk-t::after{content:"⤢";position:absolute;right:4px;bottom:2px;font-size:8px;color:#b9b3a6}
+a.mk-t::after{content:"›";font-size:11px;bottom:0}
+.mk-h{display:flex;justify-content:space-between;align-items:center;gap:4px;padding:3px 6px;border-bottom:1px solid var(--line);background:#fbfaf7}
+.mk-h b{font:700 9px var(--mono);letter-spacing:.03em;white-space:nowrap}.mk-h span{font:700 9px var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk-1{font-size:9px;line-height:1.3;color:#4a4740;padding:1px 6px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk-t canvas,.mk-t svg{display:block;width:100%}
+.mk-hg{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:3px 4px}
+.mk-hg i{position:relative;overflow:hidden;font-style:normal;border-radius:3px;padding:1px 1px;text-align:center;font:700 8px/1.12 var(--sans);animation:mkpop .45s ease-out both}
+.mk-hg i em{display:block;font:700 8.5px var(--mono);font-style:normal}
+.mk-hg i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:mksh 1.1s ease-in-out 3;animation-delay:inherit}
+@keyframes mkpop{from{opacity:0;transform:scale(.6)}}@keyframes mksh{to{transform:translateX(120%)}}
+.mk-big{font:700 17px/1 var(--mono);padding:5px 6px 1px}.mk-big small{font-size:10px;color:var(--mute)}
+.mk-nm{display:flex;flex-wrap:wrap;gap:2px;padding:2px 5px 2px}.mk-nm span{font-size:8.5px;font-weight:700;background:#e8f4ea;color:var(--good);border-radius:999px;padding:1px 4px}
+.mk-ec{display:grid;grid-template-columns:auto 1fr auto;gap:0 3px;padding:2px 6px 3px;font-size:9px;line-height:1.32}.mk-ec b{font-family:var(--mono)}
+.mk-sh{padding:3px 6px;font-size:9px;line-height:1.35}.mk-sh b{font:700 17px var(--mono);color:var(--up)}
+.mk-bar{display:flex;justify-content:space-between;gap:8px;font:600 9.5px var(--sans);color:var(--mute);margin-top:4px}.mk-bar b{color:var(--ink)}
+.mk-cv{transition:background .3s}
+body.mk-c .mk-cv{background:#fff6dc;border-radius:4px;padding:0 3px;font-size:8px}.mk-cv i{font-style:normal;color:var(--mute);font-weight:600}
+.mk-dr{stroke-dasharray:1;stroke-dashoffset:1;animation:mkdr 1.3s .25s ease-out forwards}@keyframes mkdr{to{stroke-dashoffset:0}}
+.mk-fa{opacity:0;animation:mkfa .6s 1.2s ease forwards}@keyframes mkfa{to{opacity:1}}
+.mk-gr{transform-box:fill-box;transform-origin:50% 100%;animation:mkgr .7s ease-out both}@keyframes mkgr{from{transform:scaleY(0)}}
+.mk-hb{transform-box:fill-box;transform-origin:0 50%;animation:mkhb .8s ease-out both}@keyframes mkhb{from{transform:scaleX(0)}}
+/* 크게 보기 */
+.mk-ov{position:fixed;inset:0;background:var(--bg);overflow:auto;visibility:hidden;opacity:0;transition:opacity .18s;z-index:20;padding:52px 10px 30px;-webkit-overflow-scrolling:touch}
+.mk-ov.on{visibility:visible;opacity:1}
+.mk-x{position:fixed;top:max(10px,env(safe-area-inset-top));right:12px;z-index:21;font:700 13px var(--sans);background:var(--ink);color:#fff;border:0;border-radius:999px;padding:8px 14px;display:none}
+.mk-ov.on~.mk-x{display:block}
+.mk-p{max-width:430px;margin:0 auto 8px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:none}
+.mk-p.on{display:block}
+.mk-p .mk-h b{font-size:10.5px}.mk-p .mk-h span{font-size:9.5px;color:var(--mute)}
+.mk-pb{padding:6px 8px}.mk-pb canvas,.mk-pb svg{display:block;width:100%}
+.mk-cap{font-size:11.5px;line-height:1.5;padding:6px 10px 9px;border-top:1px dashed var(--line);color:#3b3934}.mk-cap b{color:var(--up)}.mk-cap i{font-style:normal;color:var(--dn);font-weight:700}
+.mk-go{display:inline-block;margin:0 10px 10px;font:700 11px var(--sans);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 10px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.mk-hr{display:grid;grid-template-columns:62px 1fr;gap:4px;align-items:center;margin-bottom:2px}
+.mk-hr>span{font-size:9.5px;color:var(--mute);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk-hc{display:flex;gap:2px;flex-wrap:wrap}.mk-hc i{font:700 8.5px/1.1 var(--mono);font-style:normal;padding:3px 2px;border-radius:3px;min-width:34px;text-align:center}
+@media (min-width:700px){.mk-w,.mk-p{max-width:520px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<script data-tick src="_tools/tick.js?v=b800f154"></script>
+<link data-vt rel="stylesheet" href="_tools/vt.css?v=e48f675d"><script data-vt src="_tools/vt.js?v=2e774d50"></script></head><body>
+<div class="mk-w">
+ <div class="mk-top"><div class="mk-h1">MUNG<i>·</i>DESK</div><div class="mk-kp" id="mk-kp"></div></div>
+ <div class="mk-asof" style="justify-content:space-between;margin:0 0 4px"><span style="display:flex;align-items:center;gap:4px"><a class="mk-home" href="index.html?v=202612271850">‹ 메인</a><i class="mk-live"></i><span id="mk-asof"></span></span><button class="mk-cmp" id="mk-cmp" type="button">⇆ 1주 전과 비교</button></div>
+ <div class="mk-tape"><div id="mk-tape"></div></div>
+ <div class="mk-th"><div class="t1"><b>오늘의 테마</b><em id="mk-thn"></em></div><p id="mk-thl"></p><div class="ch" id="mk-thc"></div></div>
+ <div class="mk-g">
+  <div class="mk-t mk-s6" role="button" data-p="ys"><div class="mk-h"><b>금리 지형 3D</b><span id="mk-3v"></span></div><canvas id="mk-ysm" height="118"></canvas></div>
+  <div class="mk-t mk-s4" role="button" data-p="hm"><div class="mk-h"><b>AI 사슬 온도 · 1개월</b><span id="mk-hv"></span></div><div class="mk-hg" id="mk-hg"></div></div>
+  <a class="mk-t mk-s2" href="p-value.html?v=202612271850"><div class="mk-h"><b>3관문</b><span id="mk-gv"></span></div><div class="mk-big" id="mk-gb"></div><div class="mk-nm" id="mk-gn"></div><div class="mk-1" id="mk-go"></div></a>
+  <a class="mk-t mk-s2" href="p-lights.html?v=202612271850"><div class="mk-h"><b>경고등</b><span id="mk-lv" class="mk-cv"></span></div><svg id="mk-lt" viewBox="0 0 120 54"></svg><div class="mk-1" id="mk-lo"></div></a>
+  <a class="mk-t mk-s2" href="p-brief.html?v=202612271850"><div class="mk-h"><b>공포탐욕</b><span id="mk-fv" class="mk-cv"></span></div><svg id="mk-fg" viewBox="0 0 120 54"></svg><div class="mk-1" id="mk-fo"></div></a>
+  <a class="mk-t mk-s2" href="p-opt.html?v=202612271850"><div class="mk-h"><b>VIX</b><span id="mk-vv" class="mk-cv"></span></div><svg id="mk-vt" viewBox="0 0 120 54"></svg><div class="mk-1" id="mk-vo"></div></a>
+  <div class="mk-t mk-s4" role="button" data-p="nc"><div class="mk-h"><b>돈줄 × 네오클라우드</b><span id="mk-nv" class="mk-cv"></span></div><svg id="mk-nc" viewBox="0 0 250 84"></svg><div class="mk-1" id="mk-no"></div></div>
+  <a class="mk-t mk-s2" href="p-targets.html?v=202612271850"><div class="mk-h"><b>목표주가 7일</b><span id="mk-tv"></span></div><svg id="mk-tg" viewBox="0 0 120 58"></svg><div class="mk-1" id="mk-to"></div></a>
+  <a class="mk-t mk-s2" href="p-lights.html?v=202612271850"><div class="mk-h"><b>반도체 낙폭</b><span id="mk-sv" class="mk-cv mk-d"></span></div><svg id="mk-sx" viewBox="0 0 120 54"></svg><div class="mk-1" id="mk-so"></div></a>
+  <a class="mk-t mk-s2" href="p-fx.html?v=202612271850"><div class="mk-h"><b>원·달러</b><span id="mk-xv" class="mk-cv"></span></div><svg id="mk-fx" viewBox="0 0 120 54"></svg><div class="mk-1" id="mk-xo"></div></a>
+  <a class="mk-t mk-s2" href="p-earn.html?v=202612271850"><div class="mk-h"><b>실적 AI</b><span id="mk-ev"></span></div><div class="mk-big" id="mk-eb"></div><div class="mk-1" id="mk-eo"></div></a>
+  <a class="mk-t mk-s2" href="p-short.html?v=202612271850"><div class="mk-h"><b>공매도</b><span>몰림</span></div><div class="mk-sh" id="mk-sh"></div></a>
+  <a class="mk-t mk-s2" href="p-econ.html?v=202612271850"><div class="mk-h"><b>경제지표</b><span id="mk-ecv"></span></div><div class="mk-ec" id="mk-ec"></div></a>
+  <a class="mk-t mk-s2" href="p-lights.html?v=202612271850"><div class="mk-h"><b>유가 WTI</b><span id="mk-ov" class="mk-cv"></span></div><svg id="mk-ol" viewBox="0 0 120 54"></svg><div class="mk-1" id="mk-oo"></div></a>
+ </div>
+ <div class="mk-bar" style="padding-right:52px"><span id="mk-nx" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></span><span style="white-space:nowrap">⤢ 크게 · › 이동</span></div>
+</div>
+<div class="mk-ov" id="mk-ovl">
+ <div class="mk-p" data-k="ys"><div class="mk-h"><b>미 국채 금리 지형 · 2016 → 지금</b><span>월말 · 재무부 공식</span></div><div class="mk-pb"><canvas id="mk-ysb" height="260"></canvas>
+  <div style="font:700 10px var(--mono);color:var(--mute);margin:8px 2px 0">만기별 금리 곡선 비교</div><svg id="mk-yc" viewBox="0 0 400 132"></svg></div><div class="mk-cap" id="mk-ysc"></div><a class="mk-go" href="p-bond.html?v=202612271850">채권 온도계 ›</a></div>
+ <div class="mk-p" data-k="hm"><div class="mk-h"><b>AI 사슬 · 종목별 1개월 등락</b><span>빨강 오름 · 파랑 내림</span></div><div class="mk-pb" id="mk-hmb"></div><div class="mk-cap" id="mk-hmc"></div><a class="mk-go" href="p-prices.html?v=202612271850">시세 보드 ›</a></div>
+ <div class="mk-p" data-k="nc"><div class="mk-h"><b>돈줄(신용 스프레드) × 네오클라우드</b><span>최근 180거래일</span></div><div class="mk-pb"><svg id="mk-ncb" viewBox="0 0 360 170"></svg></div><div class="mk-cap" id="mk-ncc"></div><a class="mk-go" href="p-neo.html?v=202612271850">네오클라우드 ›</a></div>
+</div>
+<button class="mk-x" id="mk-x" type="button">✕ 닫기</button>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+fetch('d/desk.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(draw).catch(function(e){$('mk-asof').textContent='자료를 불러오지 못했습니다'});
+function draw(D){
+var sg=function(v,d){return (v>=0?'+':'')+(+v).toFixed(d==null?1:d)};
+var last=D.surf[D.surf.length-1][1],y10=last[7];
+$('mk-asof').textContent=D.asof||'';
+var kpHTML=function(cmp){var P=D.prev||{};var q=D.qqq||{c:0};
+ return '<div><b class="'+(q.c>=0?'mk-u':'mk-d')+'">'+sg(q.c)+'%</b><small>나스닥 1개월</small></div>'+
+ '<div><b>'+(cmp&&P.y10?'<i>'+P.y10.toFixed(2)+'→</i>':'')+y10.toFixed(2)+'%</b><small>미 10년물</small></div>'+
+ '<div><b>'+(cmp&&P.fng!=null?'<i>'+(+P.fng).toFixed(0)+'→</i>':'')+(+D.fng.score).toFixed(0)+'</b><small>공포·탐욕</small></div>'};
+$('mk-kp').innerHTML=kpHTML(false);
+// 숫자 차오르기(처음 0.9초만)
+[].forEach.call(document.querySelectorAll('#mk-kp b'),function(b){var t=b.textContent,m=t.match(/[-+]?\d+(\.\d+)?/);if(!m)return;var v=+m[0],dec=m[1]?m[1].length-1:0,t0=performance.now();
+ function f(n){var p=Math.min(1,(n-t0)/900),e=1-Math.pow(1-p,3);b.textContent=t.replace(m[0],(m[0][0]=='+'&&v>=0?'+':'')+(v*e).toFixed(dec));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)});
+// 종목 띠
+$('mk-tape').innerHTML=(function(t){return t+t})(D.tape.map(function(x){return '<span>'+x[0]+' <b class="'+(x[2]>=0?'mk-u':'mk-d')+'">'+(x[2]>=0?'▲':'▼')+Math.abs(x[2]).toFixed(1)+'%</b></span>'}).join('')+'<span style="color:#9a958b">· 1개월 등락</span>');
+// 테마
+$('mk-thn').textContent=D.theme.name||'';$('mk-thl').textContent=D.theme.line||D.issue||'';
+$('mk-thc').innerHTML=(D.theme.chips||[]).map(function(c){return '<span>'+c[0]+' <b class="'+c[2]+'">'+c[1]+'</b></span>'}).join('');
+
+/* ---- 3D 금리 지형 ---- */
+var ST=[[0,[214,228,247]],[1,[160,196,240]],[2.5,[250,226,160]],[4,[244,166,60]],[5.5,[205,90,30]]];
+function col(z,a){var A=ST[0],B=ST[ST.length-1];for(var i=0;i<ST.length-1;i++)if(z>=ST[i][0]&&z<=ST[i+1][0]){A=ST[i];B=ST[i+1];break}
+ var f=B[0]==A[0]?0:Math.min(1,Math.max(0,(z-A[0])/(B[0]-A[0])));return 'rgba('+A[1].map(function(v,i){return Math.round(v+(B[1][i]-v)*f)})+','+(a==null?1:a)+')'}
+var S=D.surf.slice(-131),NT=S.length,KEY=[0,3,7,9];
+var isInv=function(s){return s[1][0]>s[1][7]+0.05};
+var runs=[];(function(){var r=null;S.forEach(function(s,t){var v=isInv(s);if(v&&r==null)r=t;if((!v||t==NT-1)&&r!=null){if(t-r>=2)runs.push([r,t]);r=null}})})();
+var mono=function(s){return '700 '+s+'px IBM Plex Mono,monospace'},sans=function(s){return '700 '+s+'px -apple-system,"Apple SD Gothic Neo",sans-serif'};
+function draw3D(cv,H,mini){
+ var W=cv.clientWidth||360;cv.width=W*2;cv.height=H*2;cv.style.height=H+'px';var c=cv.getContext('2d');c.setTransform(2,0,0,2,0,0);
+ var L0=mini?10:22,R0=mini?132:128,B0=mini?22:46,DX=W*0.030,DY=H*(mini?0.04:0.035),ZS=H*(mini?0.072:0.06);
+ var Q=function(x,t,z){return [L0+t*((W-L0-R0)/(NT-1))+x*DX,H-B0-x*DY-z*ZS]};
+ var ln=function(a,b){c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.stroke()};
+ c.lineWidth=.6;c.strokeStyle='#ebe7de';
+ S.forEach(function(s,t){if(s[0].slice(5,7)=='01'){var a=Q(0,t,0),b=Q(9,t,0),d=Q(9,t,6);c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.lineTo(d[0],d[1]);c.stroke()}});
+ [2,4,6].forEach(function(z){ln(Q(9,0,z),Q(9,NT-1,z));if(!mini){var p=Q(9,0,z);c.fillStyle='#a8a296';c.font=mono(8.5);c.fillText(z+'%',p[0]-20,p[1]+3)}});
+ for(var x=8;x>=0;x--){for(var t=0;t<NT-1;t++){var A=S[t][1],B=S[t+1][1],z=(A[x]+A[x+1]+B[x]+B[x+1])/4,p=[Q(x,t,A[x]),Q(x+1,t,A[x+1]),Q(x+1,t+1,B[x+1]),Q(x,t+1,B[x])];
+   c.beginPath();c.moveTo(p[0][0],p[0][1]);for(var i=1;i<4;i++)c.lineTo(p[i][0],p[i][1]);c.closePath();c.fillStyle=col(z,.97);c.fill();c.strokeStyle=col(z,.97);c.lineWidth=.5;c.stroke()}
+  if(KEY.indexOf(x)>=0){c.strokeStyle=x==0?'rgba(28,27,24,.8)':'rgba(70,55,30,.4)';c.lineWidth=x==0?1.3:.8;c.beginPath();S.forEach(function(s,t){var p=Q(x,t,s[1][x]);t?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.stroke()}}
+ c.strokeStyle='rgba(70,55,30,.5)';c.lineWidth=.8;c.beginPath();S.forEach(function(s,t){var p=Q(9,t,s[1][9]);t?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.stroke();
+ var Lt=S[NT-1][1];c.strokeStyle='#1c1b18';c.lineWidth=2.2;c.beginPath();Lt.forEach(function(z,x){var p=Q(x,NT-1,z);x?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1])});c.stroke();
+ KEY.forEach(function(m){var p=Q(m,NT-1,Lt[m]);c.fillStyle='#1c1b18';c.beginPath();c.arc(p[0],p[1],2.3,0,7);c.fill();c.font=mono(mini?9:9.5);var lb=D.mats[m]+' '+Lt[m].toFixed(2);
+  if(m==9&&!mini){c.textAlign='right';c.fillText(lb,p[0]-6,p[1]-7);c.textAlign='left'}else c.fillText(lb,p[0]+5,p[1]+(m==9?-1:3))});
+ var X=function(t){return Q(0,t,0)[0]};
+ [['2020-04','제로금리','#1c1b18'],['2023-07','역전 최대','#c62828'],[S[NT-1][0].slice(0,7),'지금','#1c1b18']].forEach(function(e){var t=-1;for(var i=0;i<NT;i++)if(S[i][0].slice(0,7)>=e[0]){t=i;break}if(t<0)return;var x=X(t);
+  c.setLineDash([2,2]);c.strokeStyle=e[2];c.lineWidth=.9;c.beginPath();c.moveTo(x,H-B0);c.lineTo(x,mini?16:19);c.stroke();c.setLineDash([]);
+  c.font=sans(mini?8.5:9.5);var w=c.measureText(e[1]).width+8,x0=Math.min(Math.max(2,x-w/2),W-w-2);c.fillStyle=e[2];c.beginPath();if(c.roundRect)c.roundRect(x0,mini?2:4,w,mini?13:14,7);else c.rect(x0,mini?2:4,w,mini?13:14);c.fill();c.fillStyle='#fff';c.fillText(e[1],x0+4,mini?12:14.5)});
+ runs.forEach(function(r){c.fillStyle='rgba(198,40,40,.85)';c.fillRect(X(r[0]),H-B0+(mini?4:17),X(r[1])-X(r[0]),mini?3:4)});
+ var lr=runs.reduce(function(m,x){return !m||x[1]-x[0]>m[1]-m[0]?x:m},null);
+ if(mini){if(lr){c.fillStyle='#c62828';c.font=sans(8.5);c.fillText('역전',X(lr[0])+2,H-B0+16)}return {Q:Q,W:W,H:H,B0:B0}}
+ S.forEach(function(s,t){if(s[0].slice(5,7)=='01'&&+s[0].slice(0,4)%2==0){c.fillStyle='#77736b';c.font=mono(9);c.fillText(s[0].slice(0,4),X(t)-12,H-B0+13)}});
+ if(lr){c.fillStyle='#c62828';c.font=sans(9);c.fillText('역전',X(lr[0])+3,H-B0+31)}
+ c.fillStyle='#9a958b';c.font=sans(9);c.fillText('앞줄 3개월물 → 뒷줄 30년물',W-150,H-4);
+}
+$('mk-3v').textContent='10Y '+y10.toFixed(2)+'%';
+// 펼쳐지기 + 스캐너(그림판만 다시 그림 — 페이지 글자는 안 바뀜)
+(function(){var cv=$('mk-ysm'),G=draw3D(cv,118,true),off=document.createElement('canvas');off.width=cv.width;off.height=cv.height;off.getContext('2d').drawImage(cv,0,0);
+ var c=cv.getContext('2d'),W=cv.width,H=cv.height,t0=performance.now(),run=true,vis=true;
+ if(window.IntersectionObserver)new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+ var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(still)return;
+ function fr(n){if(!run)return;if(!vis||document.hidden){requestAnimationFrame(fr);return}var el=n-t0;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,W,H);
+  if(el<1400){var p=1-Math.pow(1-el/1400,3);c.save();c.beginPath();c.rect(0,0,W*p,H);c.clip();c.drawImage(off,0,0);c.restore();requestAnimationFrame(fr);return}
+  c.drawImage(off,0,0);var per=9000;if(el-1400>per*3){run=false;return}
+  var ph=((el-1400)%per)/per,t=Math.min(NT-1,Math.floor(ph*NT)),s=S[t];c.setTransform(2,0,0,2,0,0);
+  c.strokeStyle='rgba(28,27,24,.55)';c.lineWidth=1.4;c.beginPath();for(var x=0;x<10;x++){var q=G.Q(x,t,s[1][x]);x?c.lineTo(q[0],q[1]):c.moveTo(q[0],q[1])}c.stroke();
+  [0,7].forEach(function(x){var q=G.Q(x,t,s[1][x]);c.fillStyle=x==0?'#1d5fa8':'#c2410c';c.beginPath();c.arc(q[0],q[1],2.6,0,7);c.fill()});
+  var iv=isInv(s),lab=s[0].slice(0,7).replace('-','.')+'  3M '+s[1][0].toFixed(2)+' · 10Y '+s[1][7].toFixed(2)+(iv?'  역전':'');
+  c.font='700 9px IBM Plex Mono,monospace';var w=c.measureText(lab).width+10,bx=G.Q(0,t,0)[0],lx=Math.min(Math.max(4,bx-w/2),W/2-w-4),ly=G.H-G.B0+4;
+  c.fillStyle=iv?'#c62828':'#1c1b18';c.beginPath();if(c.roundRect)c.roundRect(lx,ly,w,14,7);else c.rect(lx,ly,w,14);c.fill();c.fillStyle='#fff';c.fillText(lab,lx+5,ly+10);requestAnimationFrame(fr)}
+ requestAnimationFrame(fr);cv.parentElement.addEventListener('pointerdown',function(){if(!run){run=true;t0=performance.now()-1400;requestAnimationFrame(fr)}},{passive:true});
+})();
+
+/* ---- 작은 선 그림 ---- */
+function sl(svg,pts,o){var W=o.w||120,H=o.h||54,xs=pts.map(function(p){return p[0]}),ys=pts.map(function(p){return p[1]}),x0=Math.min.apply(0,xs),x1=Math.max.apply(0,xs),y0=o.y0!=null?o.y0:Math.min.apply(0,ys),y1=o.y1!=null?o.y1:Math.max.apply(0,ys);
+ var X=function(x){return 4+(x-x0)/(x1-x0||1)*(W-8)},Y=function(y){return H-4-(y-y0)/(y1-y0||1)*(H-10)},g='';
+ for(var i=0;i<3;i++){var yy=6+i*(H-10)/2;g+='<line x1="4" x2="'+(W-4)+'" y1="'+yy+'" y2="'+yy+'" stroke="#efebe3"/>'}
+ (o.bands||[]).forEach(function(b){g+='<rect x="4" width="'+(W-8)+'" y="'+Y(b[1])+'" height="'+(Y(b[0])-Y(b[1]))+'" fill="'+b[2]+'"/>'});
+ var d=pts.map(function(p,i){return (i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)}).join(' ');
+ g+='<path class="mk-fa" d="'+d+' L'+X(x1)+' '+(H-4)+' L'+X(x0)+' '+(H-4)+'Z" fill="'+o.fill+'"/><path class="mk-dr" pathLength="1" d="'+d+'" fill="none" stroke="'+o.c+'" stroke-width="1.6"/>';
+ var lp=pts[pts.length-1];g+='<circle class="mk-fa" cx="'+X(lp[0])+'" cy="'+Y(lp[1])+'" r="2.2" fill="'+o.c+'"/>'+(o.extra?o.extra(Y):'');svg.innerHTML=g}
+var hc=function(v){var a=Math.min(Math.abs(v)/25,1);return v>=0?'rgba(198,40,40,'+(.12+a*.78)+')':'rgba(29,95,168,'+(.12+a*.78)+')'};
+
+/* ---- 사슬 온도 ---- */
+var SN={'연산칩 (GPU·CPU)':'연산칩','맞춤형 칩':'맞춤칩','메모리·저장장치':'메모리','파운드리':'파운드리','설계 소프트웨어':'설계SW','반도체 장비·후공정':'장비','광통신':'광통신','연결·네트워크':'네트워크','서버':'서버','전력·냉각·발전':'전력·냉각','전력반도체':'전력칩','전력 인프라 시공':'전력시공','네오클라우드':'네오클라','빅테크':'빅테크','소프트웨어·보안':'SW·보안'};
+var av=Object.keys(D.cat).map(function(k){var a=D.cat[k];return [k,a.reduce(function(s,x){return s+x[2]},0)/a.length]});
+$('mk-hg').innerHTML=av.slice(0,15).map(function(x,j){return '<i style="animation-delay:'+j*45+'ms;background:'+hc(x[1])+';color:'+(Math.abs(x[1])>12?'#fff':'#1c1b18')+'">'+(SN[x[0]]||x[0])+'<em>'+sg(x[1],0)+'%</em></i>'}).join('');
+var all=[];Object.keys(D.cat).forEach(function(k){all=all.concat(D.cat[k])});$('mk-hv').textContent=all.filter(function(x){return x[2]>0}).length+'/'+all.length+' 상승';
+var best=av.reduce(function(m,x){return x[1]>m[1]?x:m}),worst=av.reduce(function(m,x){return x[1]<m[1]?x:m});
+$('mk-hmb').innerHTML=Object.keys(D.cat).map(function(k){return '<div class="mk-hr"><span>'+k+'</span><div class="mk-hc">'+D.cat[k].map(function(x){return '<i title="'+x[1]+'" style="background:'+hc(x[2])+';color:'+(Math.abs(x[2])>12?'#fff':'#1c1b18')+'">'+x[0].replace(/\..*/,'').slice(0,5)+'<br>'+sg(x[2],0)+'</i>'}).join('')+'</div></div>'}).join('');
+$('mk-hmc').innerHTML='한 달 동안 <b>'+best[0]+'</b>(평균 '+sg(best[1])+'%)이 가장 셌고, <i>'+worst[0]+'</i>(평균 '+sg(worst[1])+'%)이 가장 약했습니다. '+all.length+'종목 중 '+all.filter(function(x){return x[2]>0}).length+'종목이 올랐습니다.';
+
+/* ---- 3관문 ---- */
+var G=D.gates;$('mk-gv').textContent='/'+G.n;$('mk-gb').innerHTML='<span style="color:var(--good)">'+G.all.length+'</span><small>곳 통과</small>';
+$('mk-gn').innerHTML=G.all.slice(0,4).map(function(x){return '<span>'+x[0]+'</span>'}).join('');$('mk-go').textContent='사슬·재무 '+G.two+' · 멈춤 '+G.stop;
+
+/* ---- 경고등(3판 점수) ---- */
+var LG=D.lights,bands=LG.bands||[[0,'평온'],[2,'주의'],[3,'경계'],[4.4,'긴장'],[5.8,'위험']];
+var bc=function(v){return v>=5.8?'#b42318':v>=4.4?'#c62828':v>=3?'#d97706':v>=2?'#e3b341':'#cbbf9f'};
+(function(){var h=LG.hist||[],mx=Math.max(6,Math.max.apply(0,h.map(function(x){return x[1]}))),bw=112/Math.max(1,h.length),g='';
+ g+='<line x1="4" x2="116" y1="'+(50-3/mx*46)+'" y2="'+(50-3/mx*46)+'" stroke="#d97706" stroke-dasharray="2 2" stroke-width=".7"/>';
+ h.forEach(function(x,i){var hh=x[1]/mx*46;g+='<rect class="mk-gr" style="animation-delay:'+i*25+'ms" x="'+(4+i*bw+.4)+'" y="'+(50-hh)+'" width="'+(bw-.8)+'" height="'+hh+'" rx="1" fill="'+bc(x[1])+'"/>'});$('mk-lt').innerHTML=g})();
+$('mk-lv').textContent=(LG.score!=null?LG.score.toFixed(1):'–')+' '+(LG.stage||'');$('mk-lo').textContent=(LG.head||'').replace(/^시장 전체는\s*/,'').slice(0,40)||'30일 점수';
+
+/* ---- 공포탐욕·VIX·원달러·유가·반도체 ---- */
+var fh=(D.fng.hist||[]).map(function(x,i){return [i,x.score]});
+sl($('mk-fg'),fh,{y0:0,y1:100,c:'#d97706',fill:'rgba(217,119,6,.12)',bands:[[0,25,'rgba(29,95,168,.08)'],[75,100,'rgba(198,40,40,.07)']]});
+var fgw=function(v){return v<25?'극단 공포':v<45?'공포':v<55?'보통':v<75?'탐욕':'극단 탐욕'};
+$('mk-fv').textContent=(+D.fng.score).toFixed(0)+' '+fgw(D.fng.score);$('mk-fo').textContent=fh.length?'2주 전 '+fh[0][1].toFixed(0)+'('+fgw(fh[0][1])+')':'';
+var T=D.term||{},vx=(D.vix||{}).close;
+sl($('mk-vt'),[[0,T.vix9d],[1,vx],[2,T.vix3m]].filter(function(p){return p[1]!=null}),{y0:8,y1:Math.max(24,(T.vix3m||0)+2,(vx||0)+2),c:'#1d5fa8',fill:'rgba(29,95,168,.10)'});
+$('mk-vv').textContent=vx!=null?vx.toFixed(2):'–';$('mk-vo').textContent=(T.vix9d!=null&&T.vix3m!=null)?(T.vix9d<T.vix3m?'단기<장기 · 평온 쪽':'단기>장기 · 겁먹은 쪽'):'';
+var kr=D.krw.map(function(x,i){return [i,x[1]]}),kv=kr.map(function(x){return x[1]}),kc=kv[kv.length-1];
+sl($('mk-fx'),kr,{c:'#5b574f',fill:'rgba(91,87,79,.10)'});$('mk-xv').textContent=kc.toFixed(0)+'원';$('mk-xo').textContent='90일 범위 '+Math.round((kc-Math.min.apply(0,kv))/(Math.max.apply(0,kv)-Math.min.apply(0,kv)||1)*100)+'% 자리';
+var ol=D.oil.map(function(x,i){return [i,x[1]]}),ov=ol.map(function(x){return x[1]});
+sl($('mk-ol'),ol,{c:'#3b3934',fill:'rgba(59,57,52,.10)'});$('mk-ov').textContent='$'+ov[ov.length-1].toFixed(1);$('mk-oo').textContent='90일 '+Math.min.apply(0,ov).toFixed(0)+'~'+Math.max.apply(0,ov).toFixed(0)+'달러';
+var sx=D.sox.map(function(x,i){return [i,-x[1]]});
+sl($('mk-sx'),sx,{y0:Math.min(-45,Math.min.apply(0,sx.map(function(x){return x[1]}))-2),y1:0,c:'#1d5fa8',fill:'rgba(29,95,168,.10)',extra:function(Y){return '<line x1="4" x2="116" y1="'+Y(-15)+'" y2="'+Y(-15)+'" stroke="#c62828" stroke-dasharray="2 2"/>'}});
+$('mk-sv').textContent=(sx.length?sx[sx.length-1][1].toFixed(1):'–')+'%';$('mk-so').textContent='1년 고점 대비 · 점선 −15%';
+
+/* ---- 돈줄 × 네오클라우드 ---- */
+function ncDraw(svg,W,H,big){var B=D.neo,n=B.length;if(n<2){svg.innerHTML='';return}var X=function(i){return (big?30:4)+i*((W-(big?72:40))/(n-1))};
+ var hy=B.map(function(b){return b[2]}),nb=B.map(function(b){return b[1]}),h0=Math.min.apply(0,hy)-.05,h1=Math.max.apply(0,hy)+.05,n0=Math.min.apply(0,nb)*.92,n1=Math.max.apply(0,nb)*1.03;
+ var bot=H-(big?30:8),Yh=function(v){return 6+(h1-v)/(h1-h0)*(bot-6)},Yn=function(v){return 6+(n1-v)/(n1-n0)*(bot-6)},g='';
+ for(var i=0;i<3;i++){var y=6+i*(bot-6)/2;g+='<line x1="'+X(0)+'" x2="'+X(n-1)+'" y1="'+y+'" y2="'+y+'" stroke="#efebe3"/>'}
+ var dN=B.map(function(b,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Yn(b[1]).toFixed(1)}).join(' '),dH=B.map(function(b,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Yh(b[2]).toFixed(1)}).join(' ');
+ g+='<path class="mk-fa" d="'+dN+' L'+X(n-1)+' '+bot+' L'+X(0)+' '+bot+'Z" fill="rgba(29,95,168,.10)"/><path class="mk-dr" pathLength="1" d="'+dN+'" fill="none" stroke="#1d5fa8" stroke-width="1.7"/><path class="mk-dr" pathLength="1" style="animation-delay:.6s" d="'+dH+'" fill="none" stroke="#c62828" stroke-width="1.7"/>';
+ var li=n-1,fs=big?9.5:8.5;g+='<circle cx="'+X(li)+'" cy="'+Yh(hy[li])+'" r="2.2" fill="#c62828"/><circle cx="'+X(li)+'" cy="'+Yn(nb[li])+'" r="2.2" fill="#1d5fa8"/>';
+ g+='<text x="'+(X(li)+4)+'" y="'+(Yh(hy[li])+3)+'" font-size="'+fs+'" font-weight="700" fill="#c62828" font-family="IBM Plex Mono">'+hy[li].toFixed(2)+'%</text><text x="'+(X(li)+4)+'" y="'+(Yn(nb[li])+3)+'" font-size="'+fs+'" font-weight="700" fill="#1d5fa8" font-family="IBM Plex Mono">'+sg(nb[li]-100,0)+'%</text>';
+ if(big){[0,Math.floor(n/2),n-1].forEach(function(i){g+='<text x="'+X(i)+'" y="'+(bot+11)+'" font-size="8.5" fill="#9a958b" text-anchor="'+(i==0?'start':i==n-1?'end':'middle')+'" font-family="IBM Plex Mono">'+B[i][0].slice(5).replace('-','.')+'</text>'})}
+ g+='<text x="'+(big?30:6)+'" y="'+(H-1)+'" font-size="'+(big?9.5:7.5)+'" fill="#c62828" font-weight="700">━ 신용 스프레드(하이일드)</text><text x="'+(big?190:96)+'" y="'+(H-1)+'" font-size="'+(big?9.5:7.5)+'" fill="#1d5fa8" font-weight="700">━ 네오클라우드 3곳 평균</text>';
+ svg.innerHTML=g;return {hy:hy,nb:nb}}
+var NC=ncDraw($('mk-nc'),250,84,false);
+if(NC){var hl=NC.hy.length-1;$('mk-nv').textContent='상관 '+(D.neocorr!=null?D.neocorr:'–');
+ $('mk-no').textContent='스프레드 '+NC.hy[0].toFixed(2)+'→'+NC.hy[hl].toFixed(2)+'% · 네오클라우드 '+sg(NC.nb[hl]-100,0)+'% · 빚으로 GPU 사는 구조';
+ $('mk-ncc').innerHTML='신용 스프레드(하이일드 회사채 금리 − 국채 금리)는 <b>돈 빌리기가 얼마나 어려운지</b>를 보여 줍니다. 네오클라우드(코어위브·네비우스·아이렌)는 GPU를 빚으로 사서 빌려주는 사업이라, 스프레드가 오르면 <b>새로 빌리는 이자와 갈아타는 비용이 바로 늘어납니다</b>.<br>최근 '+NC.hy.length+'거래일 동안 스프레드가 '+NC.hy[0].toFixed(2)+'%에서 '+NC.hy[hl].toFixed(2)+'%로 움직이는 사이 네오클라우드 평균은 '+sg(NC.nb[hl]-100,0)+'%였습니다. 주간 움직임 상관계수는 '+(D.neocorr!=null?D.neocorr:'–')+'로, '+(D.neocorr!=null&&D.neocorr<-0.3?'<i>스프레드가 오르는 주에 주가가 내리는 쪽으로 꽤 뚜렷하게 엇갈립니다.</i>':'뚜렷한 관계는 아직 약합니다.')}
+
+/* ---- 목표주가·실적·공매도·경제지표 ---- */
+if(D.tg){var tg=D.tg,mx=Math.max(1,tg.up,tg.dn),w=function(v){return v/mx*70};
+ $('mk-tg').innerHTML='<text x="4" y="22" font-size="9.5" font-weight="700" fill="#c62828">상향</text><rect class="mk-hb" x="30" y="12" width="'+w(tg.up)+'" height="12" rx="3" fill="#c62828"/><text x="'+(33+w(tg.up))+'" y="22" font-size="9.5" font-weight="700" font-family="IBM Plex Mono">'+tg.up+'</text><text x="4" y="48" font-size="9.5" font-weight="700" fill="#1d5fa8">하향</text><rect class="mk-hb" style="animation-delay:.2s" x="30" y="38" width="'+w(tg.dn)+'" height="12" rx="3" fill="#1d5fa8"/><text x="'+(33+w(tg.dn))+'" y="48" font-size="9.5" font-weight="700" font-family="IBM Plex Mono">'+tg.dn+'</text>';
+ $('mk-tv').textContent=tg.n+'건';$('mk-to').textContent=(tg.dn>tg.up?'하향 우세':tg.up>tg.dn?'상향 우세':'팽팽')+(tg.top?' · '+tg.top+'↑ 최다':'')}
+var gd=D.earn.filter(function(e){return e[2]=='호재'}).length;$('mk-ev').textContent=D.earn.length+'곳';
+$('mk-eb').innerHTML='<span style="color:var(--good)">'+gd+'</span><small>/'+D.earn.length+' 호재</small>';$('mk-eo').textContent=D.earn.slice(0,2).map(function(e){return e[0]}).join('·');
+(function(){var s=D.shortline||'',m=s.match(/(\d+)곳/),names=(s.split('/')[0]||'').split('·').slice(1).map(function(x){return x.trim()}).filter(Boolean).slice(0,3),tail=(s.split('/')[1]||'').trim();
+ $('mk-sh').innerHTML='<b>'+(m?m[1]:'–')+'</b>곳<br>'+names.join('·')+(tail?'<br><span style="color:var(--dn);font-weight:700">'+tail.replace('줄어드는 중','↓')+'</span>':'')})();
+(function(){var E=D.econ||[];if(!E.length)return;$('mk-ecv').textContent=E[0].per.slice(5)+'월'+(E.some(function(e){return e.cons!=null})?' · 예상比':'');
+ $('mk-ec').innerHTML=E.map(function(e){var ref=e.cons!=null?e.cons:e.prev,up=e.v>ref,eq=e.v==ref,v=e.u=='%'?(+e.v).toFixed(1):e.v;return '<span>'+e.k+'</span><b>'+v+e.u+'</b><span class="'+(eq?'':up?'mk-u':'mk-d')+'">'+(eq?'=':up?'▲':'▼')+'</span>'}).join('')})();
+(function(){var c=(D.cal||'').split(' / '),nx=c.length>1?c[c.length-1]:c[0].replace(/^오늘[^·]*·\s*/,'');$('mk-nx').innerHTML='다음 ▸ <b>'+nx.replace(/^\s*아시아\s*/,'').trim()+'</b>'})();
+
+/* ---- 크게 보기 ---- */
+var drawn={};
+function big(k){if(drawn[k])return;drawn[k]=1;
+ if(k=='ys'){draw3D($('mk-ysb'),260,false);var pick=function(m){var r=S.filter(function(s){return s[0].slice(0,7)<=m});return r[r.length-1]};
+  var now=S[NT-1],ya=pick((+now[0].slice(0,4)-1)+now[0].slice(4,7)),iv=pick('2023-07'),Ls=[[iv,'#c62828','2023.7 역전'],[ya,'#a8a296','1년 전'],[now,'#1c1b18','지금']];
+  var Xc=function(i){return 30+i*(300/9)},lo=Math.floor(Math.min.apply(0,Ls.map(function(l){return Math.min.apply(0,l[0][1])}))),hi=Math.ceil(Math.max.apply(0,Ls.map(function(l){return Math.max.apply(0,l[0][1])}))),Yc=function(v){return 110-(v-lo)/(hi-lo||1)*90},g='';
+  for(var v=lo;v<=hi;v++)g+='<line x1="30" x2="330" y1="'+Yc(v)+'" y2="'+Yc(v)+'" stroke="#efebe3"/><text x="24" y="'+(Yc(v)+3)+'" font-size="9" text-anchor="end" fill="#a8a296">'+v+'%</text>';
+  D.mats.forEach(function(m,i){if([0,3,5,7,9].indexOf(i)>=0)g+='<text x="'+Xc(i)+'" y="126" font-size="9" text-anchor="middle" fill="#77736b">'+m+'</text>'});
+  Ls.forEach(function(l,k){var d=l[0][1].map(function(v,i){return (i?'L':'M')+Xc(i).toFixed(1)+' '+Yc(v).toFixed(1)}).join(' ');g+='<path d="'+d+'" fill="none" stroke="'+l[1]+'" stroke-width="'+(k==2?2.4:1.6)+'"'+(k==1?' stroke-dasharray="3 3"':'')+'/><text x="'+(Xc(9)+4)+'" y="'+(Yc(l[0][1][9])+3)+'" font-size="9.5" font-weight="700" fill="'+l[1]+'">'+l[2]+'</text>'});
+  $('mk-yc').innerHTML=g;var nl=now[1];
+  $('mk-ysc').innerHTML=(isInv(now)?'<b>지금은 단기 금리가 장기보다 높은 역전 모양</b>입니다':'<b>지금은 곡선이 오른쪽 위로 오르는 정상 모양</b>입니다')+'(3개월 '+nl[0].toFixed(2)+'% → 30년 '+nl[9].toFixed(2)+'%). 시간축 아래 빨간 띠는 단기 금리가 장기보다 높았던 <b>역전</b> 기간으로, 지난 10년 '+D.inv[1].toLocaleString()+'일 중 '+D.inv[0]+'일이었습니다. 10년물은 1년 전 '+ya[1][7].toFixed(2)+'%에서 지금 '+nl[7].toFixed(2)+'%입니다.'}
+ if(k=='nc')ncDraw($('mk-ncb'),360,170,true)}
+var ovl=$('mk-ovl');
+[].forEach.call(document.querySelectorAll('.mk-t[data-p]'),function(t){t.addEventListener('click',function(){var k=t.getAttribute('data-p');ovl.classList.add('on');[].forEach.call(ovl.children,function(p){p.classList.toggle('on',p.getAttribute('data-k')==k)});ovl.scrollTop=0;requestAnimationFrame(function(){big(k)});try{history.pushState({mk:1},'')}catch(e){}})});
+function close(){ovl.classList.remove('on')}
+$('mk-x').addEventListener('click',function(){close();try{if(history.state&&history.state.mk)history.back()}catch(e){}});
+window.addEventListener('popstate',close);
+
+/* ---- 1주 전과 비교 ---- */
+var P=D.prev||{},N={score:LG.score,fng:D.fng.score,vix:vx,hy:NC?NC.hy[NC.hy.length-1]:null,sox:D.sox.length?D.sox[D.sox.length-1][1]:null,krw:kc,oil:ov[ov.length-1]};
+var CM=[['mk-lv',function(v){return (+v).toFixed(1)+'점'},'score'],['mk-fv',function(v){return (+v).toFixed(0)},'fng'],['mk-vv',function(v){return (+v).toFixed(2)},'vix'],['mk-nv',function(v){return 'HY '+(+v).toFixed(2)+'%'},'hy'],['mk-sv',function(v){return '−'+(+v).toFixed(1)+'%'},'sox'],['mk-xv',function(v){return (+v).toFixed(0)+'원'},'krw'],['mk-ov',function(v){return '$'+(+v).toFixed(1)},'oil']];
+var orig={};CM.forEach(function(c){orig[c[0]]=$(c[0]).innerHTML});
+$('mk-cmp').addEventListener('click',function(){var on=document.body.classList.toggle('mk-c');
+ CM.forEach(function(c){var p=P[c[2]],n=N[c[2]];$(c[0]).innerHTML=on&&p!=null&&n!=null?'<i>'+c[1](p)+'→</i>'+c[1](n):orig[c[0]]});
+ $('mk-kp').innerHTML=kpHTML(on);this.textContent=on?'✓ 1주 전과 비교 중':'⇆ 1주 전과 비교'});
+}
+})();
+</script>
+<link data-hero rel="stylesheet" href="_tools/hero.css?v=ed67bad7">
+<script data-hero src="_tools/hero.js?v=daf04e3e"></script>
+<script data-hero-fix src="_tools/herofix.js?v=0e3d58b5"></script>
+<link data-hero2 rel="stylesheet" href="_tools/hero2.css?v=6f1456d8">
+<script data-hero2 src="_tools/hero2.js?v=4d6ebe99"></script>
+<link data-headui rel="stylesheet" href="_tools/headui.css?v=3b65af25"><script data-headui src="_tools/headui.js?v=927b277e"></script></body></html>

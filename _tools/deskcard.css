@@ -1,0 +1,8 @@
+/* 오늘의 데스크 바로 가기(사용자 2026-12-27) — 메인 맨 위 */
+html body .mm-dk-card{display:flex;align-items:center;gap:9px;margin:0 0 8px;padding:9px 14px;background:#1c1b18;border-radius:14px;box-shadow:0 3px 0 #c9bfa8;text-decoration:none;color:#fff;font:800 14.5px/1.3 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}
+html body .mm-dk-card:active{transform:translateY(2px);box-shadow:0 1px 0 #c9bfa8}
+html body .mm-dk-card .ic{font-size:18px}
+html body .mm-dk-card .t{flex:1;min-width:0;display:flex;flex-direction:column}
+html body .mm-dk-card .t b{font-weight:900;color:#fff}
+html body .mm-dk-card .s{font-size:11.5px;font-weight:700;color:#f4c56a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .mm-dk-card .go{flex:none;color:#f4c56a;font-size:13px;font-weight:800}
