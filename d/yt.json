@@ -4,6 +4,14 @@
  "channel_url": "https://www.youtube.com/@멍뭉터미널",
  "items": [
   {
+   "id": "Zc3YT7CNZM8",
+   "title": "연말 나스닥은 괜찮은데, 반도체는 솔직히 모르겠습니다 | 미국증시 전망",
+   "published": "2026-12-27T14:41:58+00:00",
+   "url": "https://www.youtube.com/watch?v=Zc3YT7CNZM8",
+   "short": false,
+   "thumb": "https://i.ytimg.com/vi/Zc3YT7CNZM8/mqdefault.jpg"
+  },
+  {
    "id": "FgKVlYkir8A",
    "title": "청문회 끝나자 엔비디아 급등, 마이크론은 셀 더 뉴스? | 반도체 이틀 15% 지금 자리",
    "published": "2026-12-18T02:23:51+00:00",
@@ -42,14 +50,6 @@
    "url": "https://www.youtube.com/watch?v=WI3TOzfynQg",
    "short": false,
    "thumb": "https://i.ytimg.com/vi/WI3TOzfynQg/mqdefault.jpg"
-  },
-  {
-   "id": "PfOmEVFJ6rg",
-   "title": "금리 올리고, 브로드컴 +245%, 엔비디아 보고서까지… 그런데 왜 또 빠질까 | 미국증시 시황",
-   "published": "2026-12-10T09:15:52+00:00",
-   "url": "https://www.youtube.com/watch?v=PfOmEVFJ6rg",
-   "short": false,
-   "thumb": "https://i.ytimg.com/vi/PfOmEVFJ6rg/mqdefault.jpg"
   }
  ]
 }
