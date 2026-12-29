@@ -1,0 +1,665 @@
+{
+ "req": "12/30(수) 05:30 KST 1차 수집 — 12/28(월) 15:35 ET ~ 12/29(화) 15:39 ET 뉴욕장(장 마감 직전 기준): 알파벳 제미나이 모델 코드 도난 첫 중대 사이버사고 SEC 공시·FBI 수사·사이버보안주 강세, 7년물 입찰 부진·10년물 5.06%·달러인덱스 2025년 3월 이후 최고·금·은 하락, 쿠바 공습 후속(유엔 공방·USA투데이 비밀협상 보도), 개별주식 무기한 선물 법원 중단, AWS B200 임대가 인상·구글 칩 생산량·도이체방크 AI 데이터센터 135GW·골드만 AI 지출 1.8조 달러·메모리 투자 축소, 엔비디아 약세 — 영향력 있는 계정만, 루머·익명·밈 제외 (12/29 장후 주요 AI 밸류체인 실적 발표 없음)",
+ "at": "2026-12-30T05:41:11+09:00",
+ "by": "그록봇",
+ "posts": [
+  {
+   "author": "The White House",
+   "handle": "@WhiteHouse",
+   "role": "백악관 공식 계정",
+   "time_et": "2026-12-29 13:01",
+   "text": "“I know the truth hurts. I will not be lectured as Ambassador of the United States from a serial human rights abusing, international law flouting regime.” - @USAmbUN Mike Waltz’s response to Cuban Ambassador 🎯 https://t.co/kl6eCVMfrk",
+   "ko": "마이크 왈츠 주유엔 미국대사가 쿠바 대사에게 '인권 침해 정권에게 훈계받지 않겠다'고 반박했다고 백악관이 전했습니다.",
+   "url": "https://x.com/WhiteHouse/status/2137972373274116418",
+   "media": [
+    "https://pbs.twimg.com/media/HauSrcZXoAAQawa.jpg"
+   ],
+   "media_note": "영상(미리보기 이미지 주소)",
+   "views": 224087,
+   "likes": 10961
+  },
+  {
+   "author": "The White House",
+   "handle": "@WhiteHouse",
+   "role": "백악관 공식 계정",
+   "time_et": "2026-12-29 13:54",
+   "text": "Unlike other leaders, President Trump won't sit back while hostile regimes have weapons that could potentially harm Americans just 90 miles from our shores.\n\nHe will address the things that others wouldn't. @SecRubio https://t.co/RZMnrNp6H1",
+   "ko": "백악관은 트럼프 대통령이 미국 해안 90마일 거리의 적대 정권 무기를 좌시하지 않는다고 강조했습니다(쿠바 공습 관련).",
+   "url": "https://x.com/WhiteHouse/status/2137985629778829777",
+   "media": [
+    "https://pbs.twimg.com/media/HaummOzXYAEoUJ7.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 98612,
+   "likes": 2691
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 11:14",
+   "text": "BREAKING: Alphabet, $GOOGL, says a hacker stole code from two of its Gemini AI models over Christmas, its first-ever SEC filing for a material cybersecurity incident.\n\nThe attacker used an employee credential to copy code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
+   "ko": "알파벳이 성탄절 연휴 중 해커가 제미나이 AI 모델 2종의 코드를 훔쳤다고 사상 첫 '중대 사이버 보안 사고' SEC 공시를 냈습니다.",
+   "url": "https://x.com/unusual_whales/status/2137945383317979537",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 261705,
+   "likes": 2350
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 12:38",
+   "text": "The Trump administration pressed Cuba to give up control of ports, land and other state-owned industries in exchange for sanctions relief, per a year-long USA Today investigation.\n\n\"It's more than extortion: It's submission,\" said one high-level Cuban official.",
+   "ko": "USA투데이 조사에 따르면 트럼프 행정부가 제재 완화 대가로 쿠바에 항만·토지·국영산업 통제권 포기를 압박했습니다.",
+   "url": "https://x.com/unusual_whales/status/2137966376170217927",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 118298,
+   "likes": 1684
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 14:17",
+   "text": "\"Secret talks collapsed after Cuba rejected U.S. demands for billions in assets. Then Trump sent F-35s,\" per USA Today",
+   "ko": "USA투데이: 쿠바가 수십억 달러 자산 요구를 거부해 비밀 협상이 결렬된 뒤 트럼프가 F-35를 보냈습니다.",
+   "url": "https://x.com/unusual_whales/status/2137991290193350887",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 126826,
+   "likes": 1199
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 11:37",
+   "text": "Russian oil sold at a record discount to global benchmarks, with some trading for less than $50 a barrel, per Bloomberg",
+   "ko": "블룸버그: 러시아산 원유가 사상 최대 할인폭으로 팔리며 일부는 배럴당 50달러 아래에 거래됐습니다.",
+   "url": "https://x.com/unusual_whales/status/2137951024979866099",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 103089,
+   "likes": 499
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 14:39",
+   "text": "BREAKING: A federal judge has halted single-stock perpetual futures in the US, finding the CFTC likely acted unlawfully in approving them",
+   "ko": "미국 연방 판사가 CFTC 승인이 위법 소지가 있다며 개별 주식 무기한(perpetual) 선물 거래를 중단시켰습니다.",
+   "url": "https://x.com/unusual_whales/status/2137996926364914073",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 101000,
+   "likes": 477
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 12:57",
+   "text": "Vanguard expects the AI complex to generate about two-thirds of all US earnings growth next year.\n\nAI companies make up 39% of the US stock market, per Vanguard. In Europe, they're just 14% of the market and 11% of expected earnings growth.",
+   "ko": "뱅가드는 내년 미국 이익 성장의 약 3분의 2를 AI 관련 기업이 만들 것으로 봅니다(AI 기업은 미국 시총의 39%).",
+   "url": "https://x.com/unusual_whales/status/2137971157500297459",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 83201,
+   "likes": 221
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 13:37",
+   "text": "Chinese stock markets were hit by an \"absolutely brutal\" tech sell-off in 2026, per FT.\n\nShanghai's Star 50 tech index has dropped nearly 40% this year, the worst-performing major tech index in the world, per Bloomberg data.",
+   "ko": "FT: 2026년 중국 증시는 기술주 '폭락'을 겪었고 상하이 스타50 지수는 올해 약 40% 하락했습니다.",
+   "url": "https://x.com/unusual_whales/status/2137981224014737434",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 85348,
+   "likes": 205
+  },
+  {
+   "author": "unusual_whales",
+   "handle": "@unusual_whales",
+   "role": "시장·옵션 뉴스 계정 Unusual Whales",
+   "time_et": "2026-12-29 15:14",
+   "text": "Nvidia, $NVDA, is down 1.4% today at $139.84, after jumping above $143 at the open.\n\nGamma exposure on NVDA has slid with it. GEX is now $281M, down from about $440M after the open. https://t.co/6kowVfPovI",
+   "ko": "엔비디아가 장초반 143달러를 넘었다가 139.84달러로 1.4% 하락 중이며 감마 노출(GEX)도 줄었습니다.",
+   "url": "https://x.com/unusual_whales/status/2138005694569939400",
+   "media": [
+    "https://pbs.twimg.com/media/Hau411jakAAqDDZ.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 52012,
+   "likes": 91
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 사이트 제로헤지",
+   "time_et": "2026-12-29 13:05",
+   "text": "Very ugly final auction of 2026\n\n7 Year high yield 4.985%, WI 4.970%, 1.5bps tail\n\nIndirects tumble to 50.5%, lowest since Feb 2021",
+   "ko": "2026년 마지막 7년물 국채 입찰이 낙찰금리 4.985%로 1.5bp 테일, 해외 수요(Indirect) 50.5%로 2021년 2월 이후 최저였습니다.",
+   "url": "https://x.com/zerohedge/status/2137973202420932887",
+   "media": [
+    "https://pbs.twimg.com/media/HaubQSCXUAA6w6f.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 61516,
+   "likes": 226
+  },
+  {
+   "author": "zerohedge",
+   "handle": "@zerohedge",
+   "role": "금융 뉴스 사이트 제로헤지",
+   "time_et": "2026-12-29 13:27",
+   "text": "Terrible 7 Year Auction Closes Out 2026: Biggest Tail In 3 Years, Lowest Foreign Demand Since 2021 https://t.co/g151WVLmd0",
+   "ko": "제로헤지: 7년물 입찰이 3년 만에 가장 큰 테일·2021년 이후 최저 해외 수요로 2026년을 마감했습니다.",
+   "url": "https://x.com/zerohedge/status/2137978750255988933",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 57943,
+   "likes": 145
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "자본시장 리서치 뉴스레터",
+   "time_et": "2026-12-29 13:15",
+   "text": "BREAKING: The effective interest rate on outstanding US mortgages is up to 4.36%, its highest since 2011.\n\nThis figure has surged +1.05 percentage points since Q1 2022.\n\nCurrently, ~27% of borrowers pay interest rates above 6.00%, the highest proportion in 13 years.\n\nAt the same time, ~14% carry mortgage rates between 5.01% and 6.00%, the highest proportion since 2015.\n\n~26% have mortgage rates between 3.01% and 4.00%, the lowest proportion since 2014, while ~20% have rates below 3.00%, the lowest proportion since 2021.\n\nThe mortgage lock-in effect is gradually fading.",
+   "ko": "미국 기존 주택담보대출 실효 금리가 4.36%로 2011년 이후 최고, 6% 넘는 금리를 내는 차입자 비중은 약 27%입니다.",
+   "url": "https://x.com/KobeissiLetter/status/2137975927619330253",
+   "media": [
+    "https://pbs.twimg.com/media/Hat7fQ4XgAAtHa5.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 116300,
+   "likes": 622
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "자본시장 리서치 뉴스레터",
+   "time_et": "2026-12-29 12:01",
+   "text": "Gold prices are heading into one of their strongest seasonal periods of the year:\n\nSince 1985, gold prices have gained +1.76% on average in January, their 2nd-strongest month of the year.\n\nGold prices have finished January higher in ~55% of years over this period.\n\nJuly has been https://t.co/bjLtueWapt",
+   "ko": "1985년 이후 금값은 1월 평균 +1.76% 올라 연중 두 번째로 강한 달이었습니다(계절성 차트).",
+   "url": "https://x.com/KobeissiLetter/status/2137957065553531081",
+   "media": [
+    "https://pbs.twimg.com/media/HauDdaCWoAADqGz.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 107177,
+   "likes": 528
+  },
+  {
+   "author": "The Kobeissi Letter",
+   "handle": "@KobeissiLetter",
+   "role": "자본시장 리서치 뉴스레터",
+   "time_et": "2026-12-29 15:21",
+   "text": "BREAKING: Spot gold prices extend losses to fall below $3,550/oz and silver falls below $41/oz as US Treasury yields push higher.\n\nMarkets are bracing for more rate hikes in 2027. https://t.co/mWxihnxYIo",
+   "ko": "국채 금리 상승에 금 현물이 온스당 3,550달러, 은이 41달러 아래로 밀렸고 시장은 2027년 추가 금리 인상을 대비합니다.",
+   "url": "https://x.com/KobeissiLetter/status/2138007412506234990",
+   "media": [
+    "https://pbs.twimg.com/media/Hau6FKtXUAAMDZe.png",
+    "https://pbs.twimg.com/media/Hau6TCMWgAApREr.png"
+   ],
+   "media_note": "이미지/차트, 이미지/차트",
+   "views": 50124,
+   "likes": 354
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스 계정 Wall St Engine",
+   "time_et": "2026-12-29 13:57",
+   "text": "Amazon is RAISING the price to rent $NVDA’s B200 AI chip for the fifth straight time, up 10% to $15.63 an hour starting Jan. 7, nearly double what AWS charged for the same Nvidia chip in May 2025. https://t.co/uXRRZ34rat",
+   "ko": "아마존 AWS가 엔비디아 B200 임대 가격을 다섯 번째로 10% 올려 1월 7일부터 시간당 15.63달러를 받습니다.",
+   "url": "https://x.com/wallstengine/status/2137986263693263028",
+   "media": [
+    "https://pbs.twimg.com/media/HaumQ28bUAAt5A9.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 42674,
+   "likes": 656
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스 계정 Wall St Engine",
+   "time_et": "2026-12-29 12:23",
+   "text": "$GOOGL expects its AI chip production volume to reach Nvidia's level in 2027, per Reuters.\n\nThat's not the same computing power, fwiw. $NVDA leads by up to 2.5x per chip.\n\nIts Rubin GPU is rated at 50 petaflops for AI inference vs. about 20 for Google's top chip, the TPU 8i Max. https://t.co/ZXLDhGXZ3T",
+   "ko": "로이터: 구글은 2027년 자체 AI 칩 생산량이 엔비디아 수준에 이를 것으로 예상합니다(칩당 성능은 엔비디아가 최대 2.5배 우위).",
+   "url": "https://x.com/wallstengine/status/2137962685853741281",
+   "media": [
+    "https://pbs.twimg.com/media/HauQqeiaoAA43ne.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 35431,
+   "likes": 407
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스 계정 Wall St Engine",
+   "time_et": "2026-12-29 11:19",
+   "text": "Deutsche Bank expects AI data centers to hit 135 gigawatts by 2028, up from about 52 this year. Here's how much the biggest operators would have in 2028:\n\n• Microsoft: 20 GW\n• Amazon: 20\n• Google: 19\n• Meta: 19\n• SpaceX: 16\n• Oracle: 10\n• Alibaba: 10\n• CoreWeave: 4 GW",
+   "ko": "도이체방크는 AI 데이터센터 용량이 올해 약 52GW에서 2028년 135GW로 늘 것으로 봅니다(회사별 전망 포함).",
+   "url": "https://x.com/wallstengine/status/2137946591055278091",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 34921,
+   "likes": 219
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스 계정 Wall St Engine",
+   "time_et": "2026-12-29 13:26",
+   "text": "For the first time in 34 years, the U.S. imported more from Taiwan 🇹🇼 than from China.\n\nImports from Taiwan rose 66.8% YoY to $293B in the 12 months through October 2026.\n\nImports of computer equipment, including AI servers, jumped 130% to $152B. Chip imports rose 79% to $21B. https://t.co/A4j2jadmFa",
+   "ko": "34년 만에 처음으로 미국의 대만 수입이 중국 수입보다 많아졌고, AI 서버 등 컴퓨터 장비 수입은 130% 늘었습니다.",
+   "url": "https://x.com/wallstengine/status/2137978627690254565",
+   "media": [
+    "https://pbs.twimg.com/media/HaueIm5bwAE99Jm.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 18693,
+   "likes": 145
+  },
+  {
+   "author": "Wall St Engine",
+   "handle": "@wallstengine",
+   "role": "월가 뉴스 계정 Wall St Engine",
+   "time_et": "2026-12-29 11:48",
+   "text": "$HPE CEO SAYS THERE'S NO AI BUBBLE BUT \"THE QUESTION IS: IS THERE AN INFINITE AMOUNT OF CAPITAL?\"",
+   "ko": "HPE CEO는 AI 버블은 없다면서도 '자본이 무한한가'가 문제라고 말했습니다.",
+   "url": "https://x.com/wallstengine/status/2137953816096211050",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 26306,
+   "likes": 108
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 07:57",
+   "text": "Goldman Sachs said it sees Power and Equipment as \n\n\"one of the most durable scarcities we see, and one we seek to own across public and private equity\" https://t.co/lpjK1Wt70o https://t.co/30z4llShJQ",
+   "ko": "골드만삭스는 전력·장비를 '가장 오래갈 희소성' 중 하나로 보고 상장·비상장 모두에서 보유하겠다고 밝혔습니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137895668387549360",
+   "media": [
+    "https://pbs.twimg.com/media/HatUv0cW8AAwl5Y.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 87122,
+   "likes": 596
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 07:47",
+   "text": "Goldman Sachs Asset Management says it has cut its memory chip investments going into 2027.\n\nWe expect DRAM \"to roughly double over the next two to three years as Chinese supply comes online. Where capacity can ramp fast, whether in China or in new US projects, supply catches up with demand faster than the market expects. We have therefore cut memory exposure going into 2027.\"",
+   "ko": "골드만삭스자산운용은 중국 공급 확대로 D램 공급이 2~3년 내 약 두 배가 될 것으로 보고 2027년 메모리 칩 투자를 줄였습니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137893271946829839",
+   "media": [
+    "https://pbs.twimg.com/media/HatQvUmWgAAiJwZ.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 126519,
+   "likes": 321
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 06:50",
+   "text": "The NASDAQ 100 is on pace to close 2026 with DOUBLE DIGIT returns\n\nThere are now just 3 trading days left in 2026 https://t.co/IRoTFJ0Qe7",
+   "ko": "나스닥100은 2026년을 두 자릿수 수익률로 마칠 전망이며, 올해 거래일은 3일 남았습니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137878929985896929",
+   "media": [
+    "https://pbs.twimg.com/media/HatFcAWW0AAmxb4.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 34420,
+   "likes": 364
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-28 20:44",
+   "text": "Nvidia $NVDA CEO Jensen Huang just filed for his donation of 622,000 shares of NVDA stock to the Jensen and Lori Huang foundation\n\nHuang also donated 311,000 shares to a \"donor advised fund https://t.co/l9OaamfFIL",
+   "ko": "젠슨 황 엔비디아 CEO가 엔비디아 주식 62.2만 주를 재단에, 31.1만 주를 기부자조언기금에 기부한다고 신고했습니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137726397435035719",
+   "media": [
+    "https://pbs.twimg.com/media/Haq6027XoAAi_Fk.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 45257,
+   "likes": 264
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 09:21",
+   "text": "The S&P 500 is on pace for its 4th year in a row being HIGHER\n\nThis is its longest annual winning streak since its 5 year winning streak between 2003 to 2007 https://t.co/ba6DWr0l6n",
+   "ko": "S&P500은 4년 연속 상승을 앞두고 있으며 2003~2007년 이후 최장 연간 상승 행진입니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137916891666813332",
+   "media": [
+    "https://pbs.twimg.com/media/HatoDuBXUAAhquq.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 32656,
+   "likes": 197
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 13:32",
+   "text": "Nvidia $NVDA took part in 139 startup deals in 2026, up from 67 in 2025 and 54 in 2024 https://t.co/nn8k73jaKJ",
+   "ko": "엔비디아는 2026년 스타트업 투자 139건에 참여해 2025년 67건, 2024년 54건보다 크게 늘었습니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137980021578903946",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 26306,
+   "likes": 148
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 12:03",
+   "text": "The 10-year Treasury yield is currently at 5.06%\n\nIf it stays above 5% through Thursday, it will be the first time the 10-year has ended a year there since 2001. https://t.co/SPZ1D8BbcP",
+   "ko": "미국 10년물 금리가 5.06%이며 목요일까지 5% 위를 지키면 2001년 이후 처음으로 5% 위에서 한 해를 마칩니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137957773887308250",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 24117,
+   "likes": 67
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 11:09",
+   "text": "All of these AI leaders will be testifying in front of Congress on February 9th\n\nSam Altman\nDario Amodei\nSundar Pichai\nMark Zuckerberg\nElon Musk https://t.co/7euJ5SvxaY https://t.co/SfbVl0ZDlV",
+   "ko": "샘 올트먼, 다리오 아모데이, 순다르 피차이, 마크 저커버그, 일론 머스크가 2월 9일 의회 청문회에 증인으로 나섭니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137944096555872424",
+   "media": [
+    "https://pbs.twimg.com/media/HauAxjTWoAAGnBs.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 26391,
+   "likes": 101
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 07:36",
+   "text": "Goldman Sachs recently said\n\nIt expects companies to spend $1.8 Trillion globally building out AI up from $1.1 Trillion in 2026\n\nGoldman said that growth is front-loaded and slows in 2028, but spending still rises. \n\n\"We estimate the largest hyperscalers are on track to spend roughly 115% of their operating cash flow on capex, so free cash flow turns negative and the funding gap moves into credit markets.\"",
+   "ko": "골드만삭스는 전 세계 AI 구축 지출이 2026년 1.1조 달러에서 1.8조 달러로 늘 것으로 예상합니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137890588267552866",
+   "media": [
+    "https://pbs.twimg.com/media/HatOshQWwAAbgWi.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 28795,
+   "likes": 92
+  },
+  {
+   "author": "Evan",
+   "handle": "@StockMKTNewz",
+   "role": "주식 시장 뉴스 계정",
+   "time_et": "2026-12-29 09:45",
+   "text": "The 30 year mortage rate in the United States is on pace to close a year above 7% for the first time since 2001",
+   "ko": "미국 30년 모기지 금리가 2001년 이후 처음으로 7% 위에서 한 해를 마감할 전망입니다.",
+   "url": "https://x.com/StockMKTNewz/status/2137922863881666928",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 57345,
+   "likes": 127
+  },
+  {
+   "author": "Reuters",
+   "handle": "@Reuters",
+   "role": "로이터 통신",
+   "time_et": "2026-12-29 12:50",
+   "text": "Google says hacker stole code of two Gemini AI models in data breach https://t.co/GOlJeVsrQr",
+   "ko": "로이터: 구글이 해커에게 제미나이 AI 모델 2종의 코드를 도난당했다고 밝혔습니다.",
+   "url": "https://x.com/Reuters/status/2137969442566840817",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 67310,
+   "likes": 223
+  },
+  {
+   "author": "Reuters",
+   "handle": "@Reuters",
+   "role": "로이터 통신",
+   "time_et": "2026-12-29 14:22",
+   "text": "Representatives of Russia and China to the UN condemned the US strikes on Cuba, urging a stop to military action and the economic blockade of the island at the UNSC meeting convened following the attack https://t.co/zcVEyzRZWx https://t.co/qnOBqnc4Gz",
+   "ko": "러시아·중국 유엔 대표가 안보리 회의에서 미국의 쿠바 공습을 규탄하고 군사행동·봉쇄 중단을 촉구했습니다.",
+   "url": "https://x.com/Reuters/status/2137992549042458703",
+   "media": [
+    "https://pbs.twimg.com/amplify_video_thumb/2137985458093297664/img/PWhsdaEZvrfKu9fB.jpg"
+   ],
+   "media_note": "영상(미리보기 이미지 주소)",
+   "views": 33172,
+   "likes": 51
+  },
+  {
+   "author": "Reuters",
+   "handle": "@Reuters",
+   "role": "로이터 통신",
+   "time_et": "2026-12-29 13:20",
+   "text": "Tanker attacked off Iraq, another in Hormuz, UKMTO says https://t.co/G3dcmpaMZt",
+   "ko": "영국해사무역기구(UKMTO): 이라크 앞바다와 호르무즈에서 유조선이 공격받았습니다.",
+   "url": "https://x.com/Reuters/status/2137977012471955594",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 34305,
+   "likes": 35
+  },
+  {
+   "author": "The Transcript",
+   "handle": "@TheTranscript_",
+   "role": "실적 발표·콘퍼런스 발언 요약 계정",
+   "time_et": "2026-12-28 16:48",
+   "text": "$CRWD CEO George Kurtz on revelations that $ANT Anthropic's Claude Desktop quietly scanned some users' computers for hardware, network & security information: https://t.co/W1QkEl06K0",
+   "ko": "크라우드스트라이크 CEO가 앤트로픽 클로드 데스크톱이 일부 사용자 PC 정보를 몰래 스캔했다는 보도에 대해 언급했습니다.",
+   "url": "https://x.com/TheTranscript_/status/2137666967440154681",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 45352,
+   "likes": 463
+  },
+  {
+   "author": "The Transcript",
+   "handle": "@TheTranscript_",
+   "role": "실적 발표·콘퍼런스 발언 요약 계정",
+   "time_et": "2026-12-28 17:00",
+   "text": "$AVGO Broadcom refuses to allocate chips to customers who cannot identify the specific data center where they will be deployed.\n\n“We even get the POs, but I don't schedule the POs. I say I ask the OEM or I ask the cloud provider or the hyperscaler which data center -- it's not which customer, which data center is this XPU or Tomahawk or DSP or laser going to get deployed in. And if they can't answer that question, you're not going to get the allocation.”",
+   "ko": "브로드컴은 칩이 배치될 구체적 데이터센터를 밝히지 못하는 고객에게는 칩을 배정하지 않는다고 말했습니다.",
+   "url": "https://x.com/TheTranscript_/status/2137669934360723504",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 26735,
+   "likes": 194
+  },
+  {
+   "author": "The Transcript",
+   "handle": "@TheTranscript_",
+   "role": "실적 발표·콘퍼런스 발언 요약 계정",
+   "time_et": "2026-12-28 19:00",
+   "text": "$AMD VP: AMD expects ~50% sequential data center revenue growth in Q4\n\n“The guidance that we gave back 1.5 months ago or so for the fourth quarter was the data center business to grow roughly 50% sequentially from Q3 to Q4 and the data center AI business to grow meaningfully faster than that underneath the covers. And that's -- and we're executing towards that.”",
+   "ko": "AMD 부사장: 4분기 데이터센터 매출이 전분기 대비 약 50% 성장할 것이라는 가이던스를 재확인했습니다.",
+   "url": "https://x.com/TheTranscript_/status/2137700134083576030",
+   "media": [
+    "https://pbs.twimg.com/media/Haqi8UvbEAAQy5P.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 15948,
+   "likes": 116
+  },
+  {
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "role": "I/O Fund 수석 기술 애널리스트",
+   "time_et": "2026-12-28 18:09",
+   "text": "Five years ago, Apple $AAPL generated nearly $118 billion in TTM operating income, or nearly 7X that of  Nvidia $NVDA and Micron $MU combined. \n\nNow, Nvidia and Micron generated $385.6 billion in TTM operating income, nearly 2.5X Apple's. https://t.co/mRp3JCVflU",
+   "ko": "5년 전 애플 영업이익은 엔비디아+마이크론 합계의 약 7배였지만 지금은 두 회사 합계 3,856억 달러로 애플의 약 2.5배입니다.",
+   "url": "https://x.com/Beth_Kindig/status/2137687462986096749",
+   "media": [
+    "https://pbs.twimg.com/media/HaqWegrXwAAEPA1.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 23972,
+   "likes": 266
+  },
+  {
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "role": "I/O Fund 수석 기술 애널리스트",
+   "time_et": "2026-12-29 11:49",
+   "text": "In FP8 precision, Nvidia’s $NVDA new Rubin GPU offers 3.5X the computing power as the GB300 and around 8.8X more than the H100. https://t.co/iCkBhtBmNe",
+   "ko": "엔비디아 루빈 GPU는 FP8 기준 GB300의 3.5배, H100의 약 8.8배 연산 성능입니다.",
+   "url": "https://x.com/Beth_Kindig/status/2137954072028418359",
+   "media": [
+    "https://pbs.twimg.com/media/HauGoL7XgAEjUKB.png"
+   ],
+   "media_note": "이미지/차트",
+   "views": 12787,
+   "likes": 106
+  },
+  {
+   "author": "Beth Kindig",
+   "handle": "@Beth_Kindig",
+   "role": "I/O Fund 수석 기술 애널리스트",
+   "time_et": "2026-12-28 16:16",
+   "text": "Morgan Stanley estimates that AI token spending at US enterprises could reach as much as $75 to $90 billion in 2027 in its bull case, roughly doubling YoY from an estimated $34-46 billion in 2026. \n\n$ANT $AMZN $GOOG $META https://t.co/hNAFjhxdq6",
+   "ko": "모건스탠리 강세 시나리오: 미국 기업의 AI 토큰 지출이 2027년 750억~900억 달러로 약 두 배가 될 수 있습니다.",
+   "url": "https://x.com/Beth_Kindig/status/2137659015786021149",
+   "media": [
+    "https://pbs.twimg.com/media/Hap9fIlXoAA3diF.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 18871,
+   "likes": 102
+  },
+  {
+   "author": "*Walter Bloomberg",
+   "handle": "@DeItaone",
+   "role": "월터 블룸버그(속보 헤드라인 계정)",
+   "time_et": "2026-12-29 12:57",
+   "text": "$ZN $TLT - TRADERS PLACE $9.4 MILLION BET ON U.S. TREASURY RALLY\n\nA trader purchased nearly 50,000 February 2027 call options on 10-year Treasury futures for approximately $9.4 million.\n\nThe 107 strike implies a potential 20-basis-point decline in 10-year yields by the January 22 expiration.\n\nOpen interest at that strike has surged to nearly 170,000 contracts, making it the fourth most popular option on 10-year futures.\n\nMeanwhile, a much larger bullish options structure established on December 17 has accumulated 580,000 to 1.2 million contracts across its strikes.\n\nTreasury futures were trading near 105.75, below the latest bullish strike.",
+   "ko": "한 트레이더가 약 940만 달러로 10년물 국채선물 2027년 2월 콜옵션 약 5만 계약을 사 국채 랠리에 베팅했습니다.",
+   "url": "https://x.com/DeItaone/status/2137971366670602245",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 104519,
+   "likes": 177
+  },
+  {
+   "author": "Barchart",
+   "handle": "@Barchart",
+   "role": "시장 데이터 업체 Barchart",
+   "time_et": "2026-12-29 15:29",
+   "text": "JUST IN 🚨: U.S. Dollar Index $DXY jumps to highest level since March 2025 📈 📈 https://t.co/pW3G1tHEvJ",
+   "ko": "달러인덱스가 2025년 3월 이후 최고치로 뛰었습니다.",
+   "url": "https://x.com/Barchart/status/2138009444994670639",
+   "media": [
+    "https://pbs.twimg.com/media/Hau8Qq_WcAA1Dmt.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 10180,
+   "likes": 114
+  },
+  {
+   "author": "TrendSpider",
+   "handle": "@TrendSpider",
+   "role": "차트 분석 플랫폼 TrendSpider",
+   "time_et": "2026-12-29 14:00",
+   "text": "Cyber stocks are ripping while Google's Gemini 4 breach hits headlines 🛡️\n\n🟢 Okta $OKTA +4%\n🟢 SentinelOne $S +3%\n🟢 CrowdStrike $CRWD +2%\n🟢 Palo Alto $PANW +2% https://t.co/ejLi4hNWza",
+   "ko": "구글 제미나이4 유출 보도 속에 옥타 +4%, 센티넬원 +3%, 크라우드스트라이크·팔로알토 +2% 등 사이버보안주가 강세입니다.",
+   "url": "https://x.com/TrendSpider/status/2137987022736277686",
+   "media": [
+    "https://pbs.twimg.com/media/HaukvshXkAAnkYP.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 23464,
+   "likes": 93
+  },
+  {
+   "author": "TrendSpider",
+   "handle": "@TrendSpider",
+   "role": "차트 분석 플랫폼 TrendSpider",
+   "time_et": "2026-12-29 12:00",
+   "text": "$IONQ surging +11% today on news it will join the S&P MidCap 400 👀 https://t.co/XTNSfLPYmg",
+   "ko": "아이온큐가 S&P 미드캡400 편입 소식에 11% 급등했습니다.",
+   "url": "https://x.com/TrendSpider/status/2137957019558539632",
+   "media": [
+    "https://pbs.twimg.com/media/HauMNoaXgAA2Sxb.jpg"
+   ],
+   "media_note": "이미지/차트",
+   "views": 26187,
+   "likes": 156
+  },
+  {
+   "author": "Jim Bianco",
+   "handle": "@biancoresearch",
+   "role": "비앙코리서치 대표 짐 비앙코",
+   "time_et": "2026-12-29 12:37",
+   "text": "1/6\n\nWhile fourth-quarter GDP at 0.8% looks weak (blue), it’s largely because net exports were lower. (Or, put another way, rising imports)\n\nThis is offset by strong fixed investment (AI buildout) and \"not weak\" consumer spending.  \n\n🧵\n@WarrenPies https://t.co/uo2KZm8Zdp https://t.co/jo3ynBZuTo",
+   "ko": "비앙코리서치: 4분기 GDP 0.8%는 약해 보이지만 순수출(수입 증가) 탓이며, AI 설비투자와 소비는 약하지 않습니다.",
+   "url": "https://x.com/biancoresearch/status/2137966193499869404",
+   "media": [
+    "https://pbs.twimg.com/media/HauSKKAWoAAP4dO.png"
+   ],
+   "media_note": "이미지/차트",
+   "views": 19501,
+   "likes": 57
+  },
+  {
+   "author": "Bloomberg",
+   "handle": "@business",
+   "role": "블룸버그 통신",
+   "time_et": "2026-12-29 13:12",
+   "text": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi, Coinbase and Kraken-owned Bitnomial https://t.co/1YynKckKYU",
+   "ko": "블룸버그: 뉴욕 연방 판사가 칼시·코인베이스·비트노미얼의 개별 주식 무기한 선물 거래를 일시 금지했습니다.",
+   "url": "https://x.com/business/status/2137974950594023884",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 29198,
+   "likes": 37
+  },
+  {
+   "author": "Financial Times",
+   "handle": "@FT",
+   "role": "파이낸셜타임스",
+   "time_et": "2026-12-29 14:41",
+   "text": "FBI investigates theft of Google’s state of the art AI model https://t.co/094iOR0r2x",
+   "ko": "FT: FBI가 구글 최첨단 AI 모델 도난 사건을 수사하고 있습니다.",
+   "url": "https://x.com/FT/status/2137997383917080877",
+   "media": [],
+   "media_note": "첨부 없음",
+   "views": 15391,
+   "likes": 35
+  }
+ ],
+ "pick": {
+  "index": 2,
+  "reason": [
+   "알파벳이 제미나이4 모델 2종의 코드 도난을 사상 첫 '중대 사이버 보안 사고'로 SEC에 공시한 건으로, AI 밸류체인 핵심 기업의 이날 최대 개별 뉴스입니다.",
+   "로이터·FT(FBI 수사) 보도와 사이버보안주 동반 강세(@TrendSpider)로 이어져 시황 영상 첫 장면으로 가장 적합합니다."
+  ]
+ }
+}
