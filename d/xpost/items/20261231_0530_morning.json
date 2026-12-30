@@ -1,0 +1,674 @@
+{
+  "req": "12/31(목) 05:30 KST 1차 수집 — 12/29(화) 15:39 ET ~ 12/30(수) 15:34 ET 뉴욕장(장 마감 직전 기준): 12월 FOMC 의사록 매파적(거의 모든 위원 추가 인상 지지·2명 50bp 검토), S&P500·다우 데드크로스, 달러인덱스 107·국채금리 하락·은 연간 -40%, 머스크-앤트로픽 사용 중단 논란 해명·하원 민주당 AI CEO 청문회 소환, 브로드컴-오라클 157억 달러 대출, 마이크론 8일 연속 하락·오라클 연간 -40%, 메모리 설비투자 비중 전망, 사이버보안주 신고가, 쿠바·이란 지정학 — 영향력 있는 계정만, 루머·익명·밈 제외 (12/30 장후 주요 AI 밸류체인 실적 발표 없음)",
+  "at": "2026-12-31T05:36:32+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The White House",
+      "handle": "@WhiteHouse",
+      "role": "백악관 공식 계정",
+      "time_et": "2026-12-30 09:04",
+      "text": "\"The Shield of the Americas is the first-ever alliance of its kind to protect our supply chains, defend critical infrastructure, secure essential resources, drive communism out of our hemisphere... crush common threats, and ensure there is never a foothold for foreign adversaries https://t.co/m0zb6sRNcp",
+      "ko": "트럼프 행정부가 공급망·핵심 인프라·자원 보호를 위한 첫 미주 동맹 '미주 방패(Shield of the Americas)'를 소개했습니다.",
+      "url": "https://x.com/WhiteHouse/status/2138274960380420579",
+      "media": [
+        "https://pbs.twimg.com/media/HaytczWXwAAMkhl.jpg",
+        "https://pbs.twimg.com/media/HaytczWW8AAkZhA.jpg",
+        "https://pbs.twimg.com/media/HaytczlWkAAgTEm.jpg",
+        "https://pbs.twimg.com/media/HaytczmWYAAf6uS.jpg"
+      ],
+      "media_note": "첨부 이미지 4장(차트·사진)",
+      "views": 305876,
+      "likes": 14082
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-30 13:18",
+      "text": "*MUSK: TO BE CLEAR, ANTHROPIC DIDN'T CUT US OFF, I CUT THEM OFF\n*MUSK: DISPUTE WITH ANTHROPIC WAS RESOLVED RAPIDLY\n*MUSK: RELATIONSHIP WITH ANTHROPIC IS 'VERY POSITIVE'\n*MUSK: TESLA SIGNED USAGE DEAL WITH ANTHROPIC LAST WEEK https://t.co/3sm5UB8EtX",
+      "ko": "머스크가 '앤트로픽이 우리를 끊은 게 아니라 내가 끊었다, 분쟁은 빠르게 해결됐고 관계는 매우 긍정적'이라고 밝혔다는 속보입니다.",
+      "url": "https://x.com/zerohedge/status/2138339000528109998",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 200451,
+      "likes": 2667
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-29 15:46",
+      "text": "JUST IN 🚨: S&P 500 $SPY forms Death Cross ☠️ for the first time since April 2025! The last one marked the bottom 👀 https://t.co/SYVz6HU5oI",
+      "ko": "S&P500(SPY)에 2025년 4월 이후 처음 데드크로스가 나타났고, 지난번 데드크로스는 바닥이었다고 전했습니다.",
+      "url": "https://x.com/Barchart/status/2138013822472356318",
+      "media": [
+        "https://pbs.twimg.com/media/HavAPdpXMAAEHKY.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 240948,
+      "likes": 1914
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-29 16:16",
+      "text": "Gold https://t.co/mKbUhwImiE",
+      "ko": "금 가격 차트를 올렸습니다(본문은 'Gold' 한 단어).",
+      "url": "https://x.com/Barchart/status/2138021435993887061",
+      "media": [
+        "https://pbs.twimg.com/media/HavHKoSXoAAqkSP.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 111124,
+      "likes": 1600
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-30 14:17",
+      "text": "BREAKING: The Fed's December meeting minutes show that \"almost all\" Fed officials believe further interest rate hikes will likely be appropriate in 2027.\n\nAdditionally, two Fed officials saw merit in raising rates by 50 basis points at the December meeting, rather than 25 basis points.\n\nThe Fed remains concerned about elevated inflation heading into 2027.",
+      "ko": "12월 FOMC 의사록에서 거의 모든 위원이 2027년 추가 금리 인상이 적절할 것으로 봤고, 2명은 50bp 인상을 고려했다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138353830999851290",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 147476,
+      "likes": 1486
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식 시장 뉴스 계정",
+      "time_et": "2026-12-30 13:21",
+      "text": "ELON MUSK JUST POSTED THIS:\n\n\"I was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off.\"\n\n\"The dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.\"",
+      "ko": "머스크가 '오염된 데이터' 분쟁으로 스페이스X·테슬라의 앤트로픽 사용을 자신이 잠시 끊었다가 며칠 만에 복구했다고 쓴 글을 전했습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2138339608811258126",
+      "media": [
+        "https://pbs.twimg.com/media/HazoaoLXQAAHDz0.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 104652,
+      "likes": 1185
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 뉴스 계정 Unusual Whales",
+      "time_et": "2026-12-30 13:38",
+      "text": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them, per CBS",
+      "ko": "연방 판사가 월가 회사들이 월 10만 달러를 내고 트럼프의 트루스소셜 시장 관련 글을 먼저 받는 것이 위헌 소지가 크다고 봤다고 CBS를 인용해 전했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138343976596103333",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 114323,
+      "likes": 1149
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-29 18:31",
+      "text": "Silver - Uh Oh 🚨 👀 https://t.co/5dNh0ihNGE",
+      "ko": "은 가격 차트를 올리며 경고 신호라고 표시했습니다.",
+      "url": "https://x.com/Barchart/status/2138055326926569719",
+      "media": [
+        "https://pbs.twimg.com/media/Havl_WIW8AAw2Qd.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 94519,
+      "likes": 1059
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-29 17:00",
+      "text": "🚨 S&P 500 $SPY DEATH CROSS \n\nThe last one marked almost the exact bottom in April 2025 👀\nhttps://t.co/3mWiSXjycs https://t.co/nGnLLxzvEG",
+      "ko": "S&P500 데드크로스 차트를 올리며 지난번은 2025년 4월 바닥과 거의 일치했다고 전했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138032323157233966",
+      "media": [
+        "https://pbs.twimg.com/media/HavIhMZXcAA1Ebr.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 105737,
+      "likes": 885
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 뉴스 계정 Unusual Whales",
+      "time_et": "2026-12-30 14:21",
+      "text": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February, per CNBC",
+      "ko": "하원 민주당이 머스크·아모데이·올트먼·저커버그를 2월 청문회 증인으로 부른다고 CNBC를 인용해 전했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138354906360889514",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 87556,
+      "likes": 567
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 뉴스 계정 Wall St Engine",
+      "time_et": "2026-12-30 14:01",
+      "text": "FED MINUTES: ALMOST ALL OFFICIALS SAY MORE RATE HIKES WILL LIKELY BE NEEDED & A COUPLE SAW MERIT IN A BIGGER 50 BPS HIKE THIS MONTH",
+      "ko": "FOMC 의사록: 거의 모든 위원이 추가 인상이 필요할 것으로 봤고, 일부는 12월 50bp 인상도 검토했다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2138349734566010898",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 73470,
+      "likes": 516
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-30 14:02",
+      "text": "🚨 BREAKING: December FOMC minutes reveal a decidedly hawkish Fed.\n\n• Almost all officials see further rate hikes as likely appropriate\n• Two officials considered a 50 bps hike in December\n• Two officials see potential for hikes larger than 25 bps if inflation fails to cool\n• https://t.co/zmZpBnzwU3",
+      "ko": "12월 FOMC 의사록이 확실히 매파적이었다며 핵심 내용을 요약한 차트를 올렸습니다.",
+      "url": "https://x.com/TrendSpider/status/2138349956083671282",
+      "media": [
+        "https://pbs.twimg.com/media/Hazxy_YWMAAgAQz.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 74358,
+      "likes": 502
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-30 05:58",
+      "text": "Traders are loading up on call options in anticipation of a stock market rally to start the new year, says Susquehanna 📈 🤑 🥳 https://t.co/CvioucnpsL",
+      "ko": "서스퀘하나에 따르면 새해 초 증시 반등을 기대한 콜옵션 매수가 늘고 있다고 전했습니다.",
+      "url": "https://x.com/Barchart/status/2138228293501321436",
+      "media": [
+        "https://pbs.twimg.com/media/HayDTWbWMAA7qej.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 39770,
+      "likes": 411
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-30 10:00",
+      "text": "Cybersecurity stocks showing no signs of slowing down 🔥\n\n$CRWD $NET $PANW $HACK https://t.co/9mlOugftt6",
+      "ko": "사이버보안주(CRWD·NET·PANW·HACK)가 계속 강세라는 차트를 올렸습니다.",
+      "url": "https://x.com/TrendSpider/status/2138289025723314275",
+      "media": [
+        "https://pbs.twimg.com/media/Hay3iAXXkAAAF2w.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 45210,
+      "likes": 409
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-30 14:00",
+      "text": "*FED: ALL PARTICIPANTS SUPPORTED RAISING RATES AT DEC. MEETING\n\n*FED: ALMOST ALL SAID FURTHER RATE INCREASES LIKELY APPROPRIATE",
+      "ko": "FOMC 의사록: 12월 회의에서 모든 참석자가 금리 인상을 지지했고, 거의 모두가 추가 인상이 적절하다고 봤다는 속보입니다.",
+      "url": "https://x.com/zerohedge/status/2138349593175769590",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 112191,
+      "likes": 388
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-29 23:56",
+      "text": "Wall Street 2027 Price Targets for the S&P 500 🚨 https://t.co/VHeGFCbkO9",
+      "ko": "월가 주요 기관들의 2027년 S&P500 목표치 표를 올렸습니다.",
+      "url": "https://x.com/Barchart/status/2138137089766048149",
+      "media": [
+        "https://pbs.twimg.com/media/HawwWl3WMAAcANc.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 54714,
+      "likes": 349
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 뉴스 계정 Wall St Engine",
+      "time_et": "2026-12-30 13:02",
+      "text": "Micron $MU is on pace for its 8th down day in a row, which would be its longest losing streak since November 2015. https://t.co/E6Z1JrZUmk",
+      "ko": "마이크론(MU)이 8거래일 연속 하락할 기세로, 2015년 11월 이후 최장 연속 하락이라고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138334941712928891",
+      "media": [
+        "https://pbs.twimg.com/media/HazkSe5bIAAeR8z.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 30607,
+      "likes": 308
+    },
+    {
+      "author": "Federal Reserve",
+      "handle": "@federalreserve",
+      "role": "미국 연방준비제도 공식 계정",
+      "time_et": "2026-12-30 14:01",
+      "text": "We have posted the minutes from the #FOMC meeting held December 8-9, 2026: https://t.co/SK9GLGbkK6",
+      "ko": "연준이 12월 8~9일 FOMC 회의 의사록을 공개했다고 알렸습니다.",
+      "url": "https://x.com/federalreserve/status/2138349777398256080",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 75742,
+      "likes": 288
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 뉴스 계정 Wall St Engine",
+      "time_et": "2026-12-30 13:45",
+      "text": "HACKERS TRIED & FAILED TO BREAK INTO ANTHROPIC $ANT AROUND THE SAME TIME AS THE GOOGLE BREACH - Reuters",
+      "ko": "구글 해킹과 비슷한 시기에 해커들이 앤트로픽 침투를 시도했으나 실패했다고 로이터를 인용해 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138345854822207622",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 53980,
+      "likes": 272
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-30 13:00",
+      "text": "Despite a turbulent year, the Volatility Index is set to finish almost unchanged:\n\nThe Volatility Index, VIX, is up +0.88 points since the beginning of 2026, on track for its smallest annual move in either direction since 2006.\n\nThis would also mark only the 6th time on record https://t.co/OHSQCANjZE",
+      "ko": "변동성지수(VIX)가 올해 +0.88포인트로 2006년 이후 가장 작은 연간 변동으로 끝날 전망이라고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138334311870771257",
+      "media": [
+        "https://pbs.twimg.com/media/Hay6FYaXkAAmrwp.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 89793,
+      "likes": 263
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-29 19:00",
+      "text": "The S&P 500 $SPY is just two sessions from its 4th straight green year, its longest annual winning streak since 2007... 📈 https://t.co/7WMvWswaTs",
+      "ko": "S&P500이 4년 연속 상승 마감까지 두 거래일 남았고, 2007년 이후 최장 연속 상승이라고 전했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138062517956223342",
+      "media": [
+        "https://pbs.twimg.com/media/HavmwYCWQAE66mG.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 39871,
+      "likes": 252
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-29 20:00",
+      "text": "AI cyberattacks got traders buying Xerox like it's 1999... 👀 \n\n$XRX seeing its highest trading volume ever https://t.co/V513bCjwzH",
+      "ko": "AI 사이버공격 우려로 제록스(XRX) 거래량이 사상 최대를 기록했다고 전했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138077620361470208",
+      "media": [
+        "https://pbs.twimg.com/media/HavoLUQWMAAlgYo.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 49450,
+      "likes": 237
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "월가 뉴스 계정 Wall St Engine",
+      "time_et": "2026-12-30 13:20",
+      "text": "ELON MUSK SAYS TESLA $TSLA SIGNED A LONG-TERM AGREEMENT TO USE ANTHROPIC'S $ANT AI LAST WEEK & THE RELATIONSHIP IS \"VERY POSITIVE\"",
+      "ko": "머스크가 테슬라가 지난주 앤트로픽 AI 장기 사용 계약을 맺었고 관계가 '매우 긍정적'이라고 말했다는 속보입니다.",
+      "url": "https://x.com/wallstengine/status/2138339513793745224",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 21886,
+      "likes": 219
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-29 18:00",
+      "text": "Oracle $ORCL is down ~40% in 2026 with two trading days left...\n\nOn pace for its worst year since 2001. 😬 https://t.co/NAxa3kZlp9",
+      "ko": "오라클(ORCL)이 올해 약 40% 하락해 2001년 이후 최악의 해가 될 기세라고 전했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138047428230046175",
+      "media": [
+        "https://pbs.twimg.com/media/HavdbGcXQAAal0n.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 38528,
+      "likes": 212
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-30 14:43",
+      "text": "U.S. Dollar Index $DXY hits 107 for the first time since March 2025 📈 📈 https://t.co/RhvfirPd6D",
+      "ko": "달러인덱스(DXY)가 2025년 3월 이후 처음 107에 도달했다고 전했습니다.",
+      "url": "https://x.com/Barchart/status/2138360370347569497",
+      "media": [
+        "https://pbs.twimg.com/media/Haz7bHhWcAAdN1v.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 18418,
+      "likes": 211
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-29 20:00",
+      "text": "Dow Jones Industrials $DJIA forms a Death Cross ☠️ for the first time since April 2025! The last one marked a bottom 👀 https://t.co/J1fl9vOz7T",
+      "ko": "다우지수에도 2025년 4월 이후 처음 데드크로스가 나타났다고 전했습니다.",
+      "url": "https://x.com/Barchart/status/2138077763487621124",
+      "media": [
+        "https://pbs.twimg.com/media/Hav6ZVtXEAA8mRF.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 34043,
+      "likes": 210
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-30 15:13",
+      "text": "*THERE'S A TRUMP CABINET-LEVEL MEETING ON IRAN TODAY: CBS",
+      "ko": "오늘 트럼프 내각급 이란 관련 회의가 열린다고 CBS를 인용해 전했습니다.",
+      "url": "https://x.com/zerohedge/status/2138367853833376135",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 35902,
+      "likes": 209
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O Fund 수석 기술 애널리스트",
+      "time_et": "2026-12-30 11:25",
+      "text": "Memory could account for 60% to 65% share of global hyperscaler capex in 2028, per Deloitte, up from just 10% to 15% in 2025. \n\n$MU $NVDA $AMD $SKHY https://t.co/It5dlKpOdu",
+      "ko": "딜로이트에 따르면 2028년 하이퍼스케일러 설비투자에서 메모리 비중이 60~65%로, 2025년 10~15%에서 크게 늘 수 있다고 전했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2138310417344585878",
+      "media": [
+        "https://pbs.twimg.com/media/HazN903XgAA2gs1.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 17304,
+      "likes": 200
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-30 14:12",
+      "text": "FOMC Minutes analysis\n\nThe December minutes score +15.4 on the ZH Hawk-Dove Meter, up from +10.7 in October. That is the third most hawkish of the 40 releases since January 2022, behind only September '26 (+18.4) and March '22 (+17.9). The outright \"Dove\" bucket is zero.\n\nWhat changed since October\n\nThe split is gone: \"all\" participants backed the 25bp hike to 4.00%-4.25%, and the vote was 12-0 after October's 10-2.\n\n50bp made it into the text: \"a couple\" saw some merit in a 50bp hike at this meeting. \"A couple\" also said hikes larger than 25bp could become appropriate if inflation doesn't improve. October had neither.\n\nMore hikes are still the baseline: \"almost all\" said further increases would likely be appropriate, the same wording as October. \"Some\" raised their rate path from the September dots.\n\nThe \"yields are doing our work\" argument faded: \"many\" said tighter financial conditions weren't restraining demand. Of those who commented, none saw conditions as restrictive overall. \"Several\" still saw them cooling demand. \n\nInflation: \"most\" said progress toward 2% had stalled, and \"almost all\" saw the risks tilted to the upside.\n\nJobs: \"several\" said they took little signal from November's payroll decline.",
+      "ko": "제로헤지 매파·비둘기파 지수로 12월 의사록이 +15.4점, 2022년 이후 40번 중 세 번째로 매파적이었다고 분석했습니다.",
+      "url": "https://x.com/zerohedge/status/2138352581931843883",
+      "media": [
+        "https://pbs.twimg.com/media/Haz0S_MWYAAvlmd.jpg",
+        "https://pbs.twimg.com/media/Haz0TtEWsAAKLHj.png",
+        "https://pbs.twimg.com/media/Haz0U4tXoAAQbrD.jpg",
+        "https://pbs.twimg.com/media/Haz0VdVWgAEKQNB.jpg"
+      ],
+      "media_note": "첨부 이미지 4장(차트·사진)",
+      "views": 73424,
+      "likes": 199
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-29 22:02",
+      "text": "U.S. Companies are raising capital through share sales at the fastest pace in nearly 35 years (relative to market cap) 🚨 https://t.co/DTzYR0M2ig",
+      "ko": "미국 기업들의 주식 발행 자금 조달 속도가 시가총액 대비 약 35년 만에 가장 빠르다고 전했습니다.",
+      "url": "https://x.com/Barchart/status/2138108441298129345",
+      "media": [
+        "https://pbs.twimg.com/media/HawWTCSWEAAn2do.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 36776,
+      "likes": 193
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 뉴스 계정 Unusual Whales",
+      "time_et": "2026-12-30 14:29",
+      "text": "Broadcom, $AVGO, is lending Oracle, $ORCL, up to $15.7 billion so Oracle can buy AI chips that Broadcom makes for OpenAI, per The Information.\n\nHere's how the loop works:\n\n1. OpenAI designs custom AI chips, called Jalapeño, with Broadcom\n\n2. Broadcom lends Oracle up to $15.7 billion, at 5.5% interest, to buy those chips\n\n3. Oracle puts the chips in data centers and leases the computing power to OpenAI\n\n4. OpenAI pays Oracle for that computing power\n\n5. Oracle uses that money to pay back Broadcom",
+      "ko": "디인포메이션에 따르면 브로드컴이 오라클에 최대 157억 달러를 빌려줘 오픈AI용 브로드컴 칩을 사게 하는 구조라고 전했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138356698125672639",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 73435,
+      "likes": 185
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "세미애널리시스(반도체·AI 리서치)",
+      "time_et": "2026-12-30 11:02",
+      "text": "There’s been a lot of talk about a tit-for-tat trade war between the US and China. Critical minerals are one of China’s clearest points of leverage. The US Department of the Interior lists 60 of them, and we added China’s share of mining and processing for each. (1/5)🧵 https://t.co/nZ8WaamnG8",
+      "ko": "미중 무역 갈등에서 중국의 핵심 지렛대인 핵심광물 60종의 중국 채굴·가공 점유율을 정리한 스레드 첫 글입니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2138304665435480133",
+      "media": [
+        "https://pbs.twimg.com/media/HazIwtEXgAA5WAo.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 29601,
+      "likes": 174
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "시장·옵션 뉴스 계정 Unusual Whales",
+      "time_et": "2026-12-30 14:46",
+      "text": "Trump posted a chart called \"The Cuba Rally?\" a day after striking Cuba: \"History suggests geopolitical shocks can create buying opportunities.\"\n\nIt shows stocks up 11.2% after Maduro's capture and 16.5% after the Iran war began, and projects +15% from here. https://t.co/9HYkrlxi0p",
+      "ko": "트럼프가 쿠바 공습 다음 날 '쿠바 랠리?' 차트를 올렸고, 지정학 충격 후 주가가 올랐던 사례와 +15% 전망을 담았다고 전했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138360991536832827",
+      "media": [
+        "https://pbs.twimg.com/media/Haz77-qacAAP1yq.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 64917,
+      "likes": 132
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-29 16:22",
+      "text": "BREAKING: A federal judge just blocked single-stock perpetuals on Coinbase $COIN, Kalshi and Bitnomial, giving the CFTC 7 days to halt trading.",
+      "ko": "연방 판사가 코인베이스·칼시·비트노미얼의 개별주식 무기한 선물을 막고 CFTC에 7일 내 거래 중단을 명령했다는 속보입니다.",
+      "url": "https://x.com/TrendSpider/status/2138022840037462516",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 47045,
+      "likes": 131
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-30 15:20",
+      "text": "BREAKING: The US Economic Surprise Index is down to 21.6 points, its lowest since August 2026.\n\nThis indicator compares actual economic data with market expectations, rising above 0 when data beats estimates and falling below 0 when data misses expectations.\n\nThe index has fallen -52.4 points over the last 7 weeks, its sharpest decline since August 2024.\n\nThis suggests economic data is beating expectations by a significantly smaller margin.\n\nMeanwhile, the Atlanta Fed revised its US Q4 2026 real GDP growth estimate down to +0.8% last week, from +1.5% on December 17th.\n\nThis estimate is now down -2.4 percentage points since November 17th.\n\nUS economic data remains extremely volatile.",
+      "ko": "미국 경제 서프라이즈 지수가 21.6으로 2026년 8월 이후 최저, 7주간 -52.4포인트 급락했다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138369585082409105",
+      "media": [
+        "https://pbs.twimg.com/media/Hay6tpBWgAAMcG0.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 41238,
+      "likes": 125
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-30 14:24",
+      "text": "*MOST TREASURY YIELDS FALL TO DAY'S LOWS AS OIL EXTENDS DECLINE",
+      "ko": "대부분의 미국 국채 금리가 유가 하락 확대와 함께 장중 최저로 내려왔다는 속보입니다.",
+      "url": "https://x.com/zerohedge/status/2138355667840979208",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 42848,
+      "likes": 111
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "실적 발표·콘퍼런스 발언 요약 계정",
+      "time_et": "2026-12-29 19:00",
+      "text": "$AMD VP: Both AMD's traditional server and AI accelerator businesses have more demand than available supply.\n\n“So basically doubling the server business and significantly growing faster than that in our AI business. And demand is more than supply in both sides of the data center business. So we're going and actively chasing supply.",
+      "ko": "AMD 부사장이 기존 서버와 AI 가속기 사업 모두 수요가 공급보다 많다고 말했다고 전했습니다.",
+      "url": "https://x.com/TheTranscript_/status/2138062516416843811",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 12727,
+      "likes": 77
+    },
+    {
+      "author": "The Transcript",
+      "handle": "@TheTranscript_",
+      "role": "실적 발표·콘퍼런스 발언 요약 계정",
+      "time_et": "2026-12-30 07:24",
+      "text": "$MSFT AI CEO: \"The scale of the compute gap is still hugely under-appreciated. The top 3 labs will spend at least 3-4 GW on training (that’s roughly $30-40B on annual running costs alone). This will cause an almost unimaginable leap in progress. They already have models trained https://t.co/3LEuhzLwso https://t.co/DsDs1T5WDr",
+      "ko": "마이크로소프트 AI CEO가 컴퓨팅 격차가 크게 과소평가돼 있고, 상위 3개 연구소가 학습에 최소 3~4GW를 쓸 것이라고 말했다고 전했습니다.",
+      "url": "https://x.com/TheTranscript_/status/2138249844708065340",
+      "media": [
+        "https://pbs.twimg.com/media/HayW5xqbsAA9L9r.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 18140,
+      "likes": 60
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-30 14:00",
+      "text": "Fermi Signs 605 MW Hyperscaler Lease Two Days Before Texas Tech Deadline https://t.co/UQOioAHNvW",
+      "ko": "페르미(Fermi)가 텍사스공대 기한 이틀 전에 605MW 하이퍼스케일러 임대 계약을 맺었다고 전했습니다.",
+      "url": "https://x.com/zerohedge/status/2138349442151354470",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 43740,
+      "likes": 57
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식 시장 뉴스 계정",
+      "time_et": "2026-12-30 14:55",
+      "text": "Palo Alto $PANW stocks hit new ALL TIME HIGHS today https://t.co/i7dQ8Zgkmq",
+      "ko": "팔로알토(PANW) 주가가 오늘 사상 최고가를 기록했다고 전했습니다.",
+      "url": "https://x.com/StockMKTNewz/status/2138363284550000688",
+      "media": [
+        "https://pbs.twimg.com/media/Haz-DvBWoAAcOBG.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 15572,
+      "likes": 49
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-30 15:14",
+      "text": "Little change in Fed decision odds post FOMC Minutes: 25bps hike still 89% odds on favorite; no change at just 12%. https://t.co/vnSnuG80Ul https://t.co/ZUfA0KFMs0",
+      "ko": "FOMC 의사록 이후에도 다음 회의 25bp 인상 확률이 89%로 거의 변화가 없다고 전했습니다.",
+      "url": "https://x.com/zerohedge/status/2138368249045926065",
+      "media": [
+        "https://pbs.twimg.com/media/Ha0AAHGWgAAH_Uh.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 31628,
+      "likes": 37
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O Fund 수석 기술 애널리스트",
+      "time_et": "2026-12-30 13:46",
+      "text": "Meta $META is expected to have 5.3GW of internal capacity available for inference use cases in 2028, nearly doubling from 2.8 GW in 2026. \n\nCapacity allocated to Muse could reach 1.5GW, nearly quadrupling from 0.4GW this year, per Morgan Stanley.\n\n$GOOG $AVGO $NVDA",
+      "ko": "모건스탠리에 따르면 메타의 추론용 내부 용량이 2026년 2.8GW에서 2028년 5.3GW로 거의 두 배가 될 전망이라고 전했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2138346081536590172",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 9282,
+      "likes": 36
+    },
+    {
+      "author": "Evan",
+      "handle": "@StockMKTNewz",
+      "role": "주식 시장 뉴스 계정",
+      "time_et": "2026-12-30 15:23",
+      "text": "All these stocks hit new 52 WEEK HIGHS at some point today\n\nPalantir $PLTR \nPalo Alto Networks $PANW \nCloudflare $NET \nArista Networks $ANET\nVisa $V\nBlackBerry $BB\nSentinelOne $S\nCisco $CSCO\nNetskope $NTSK\nGen Digital $GEN\nRubrik $RBRK\nSailPoint $SAIL\nOkta $OKTA\nFortinet $FTNT\nTenable $TENB\nZscaler $ZS\nJFrog $FROG\nCheck Point Software $CHKP\nCommvault $CVLT\nQualys $QLYS\nThermo Fisher Scientific $TMO\nTalen Energy $TLN\nHinge Health $HNGE\nHaemonetics $HAE\nTarga Resources $TRGP\nVerisign $VRSN\nPTC $PTC\nMotorola Solutions $MSI\nPembina Pipeline $PBA\nBeOne Medicines $ONC\nChunghwa Telecom $CHT\nCoca-Cola Consolidated $COKE\nCopa Holdings $CPA",
+      "ko": "팔란티어·팔로알토·클라우드플레어·아리스타·시스코 등 오늘 52주 신고가를 찍은 종목 목록입니다.",
+      "url": "https://x.com/StockMKTNewz/status/2138370507703828650",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 8865,
+      "likes": 29
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 TrendSpider",
+      "time_et": "2026-12-30 15:00",
+      "text": "2026 in one scoreboard 👀\n\n🟢 Oil +50%\n🟢 S&P Equal Weight $SPXEW +14%\n🟢 US Dollar $DXY +9%\n🟢 Nasdaq $QQQ +8%\n🔴 Gold -18%\n🔴 Silver -40% (worst year ever) https://t.co/SHxi6147mG",
+      "ko": "2026년 성적표: 유가 +50%, 달러 +9%, 나스닥 +8%, 금 -18%, 은 -40%(사상 최악)라고 정리했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138364507588014320",
+      "media": [
+        "https://pbs.twimg.com/media/HazxPGVXUAAGS19.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 13768,
+      "likes": 29
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "로이터 통신",
+      "time_et": "2026-12-30 14:49",
+      "text": "US stocks stumbled as of Wednesday afternoon, as uncertainty surrounding the durability of the AI trade resurfaced after a report that SpaceX ‌engineers covertly used Anthropic's AI models, while investors digested minutes from the Fed's latest meeting https://t.co/xqRx5X5JSF",
+      "ko": "AI 거래 지속성 우려(스페이스X 엔지니어의 앤트로픽 모델 사용 보도)와 연준 의사록 소화로 미국 증시가 수요일 오후 약세라고 전했습니다.",
+      "url": "https://x.com/Reuters/status/2138361868225757293",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 25196,
+      "likes": 19
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "세미애널리시스(반도체·AI 리서치)",
+      "time_et": "2026-12-30 15:17",
+      "text": "Would you take the over on Anthropic at $4 trillion in 2027?\n\n\"I think there's gonna be a lot of new capabilities unlocked next year that people are not ready for.\"\n\nAndrew, Joey (@SaasquatchC) and Sagar join Jordan (@JordanNanos) for the Year-End Special to unpack vibe coded AAA games by August, the $4.75 trillion line on Anthropic, why AI lives in memory, how high DRAM margins stay, and one word each for 2027.",
+      "ko": "세미애널리시스 연말 특집에서 2027년 앤트로픽 기업가치 4조 달러 이상 가능성 등을 다뤘다고 소개했습니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2138368895815729451",
+      "media": [
+        "https://pbs.twimg.com/ext_tw_video_thumb/2138368859560087552/pu/img/ni6Zx7cmQ6EkC3sZ.jpg"
+      ],
+      "media_note": "영상(미리보기 이미지 주소)",
+      "views": 5359,
+      "likes": 19
+    }
+  ],
+  "pick": {
+    "index": 11,
+    "reason": [
+      "12월 FOMC 의사록에서 거의 모든 위원이 추가 금리 인상을 지지하고 2명은 50bp 인상까지 검토한 것으로 나와, 이날 금리·달러·증시 흐름의 가장 큰 재료입니다.",
+      "트렌드스파이더 글은 의사록 핵심을 요약 이미지와 함께 담아 시황 영상 첫 장면으로 쓰기 좋습니다."
+    ]
+  }
+}
