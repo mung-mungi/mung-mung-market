@@ -1,0 +1,666 @@
+{
+  "req": "1/1(금) 05:30 KST 1차 수집 — 12/30(수) 15:35 ET ~ 12/31(목) 15:40 ET 뉴욕장(2026년 마지막 거래일, 장 마감 직전 기준): 트럼프 이란 공습 검토 보도로 유가 6% 급등·10년물 5.2%(1999년 이후 최고 연말)·나스닥100 -1.6%, S&P500 4개월 연속 하락·산타랠리 실패 위기, 연준 2027년 추가 인상 신호, 구리 15% 관세 급등, 중국차 금지법·캐나다차 관세 시한, 쿠바·이란 지정학, 마이크론 9일 연속 하락·네오클라우드 급락·PC 메모리 가격 정체, SK하이닉스 HBM4E 양산, 앤트로픽·데이터독 보안 이슈, 스타클라우드 우주 데이터센터 승인 — 영향력 있는 계정만, 루머·익명·밈 제외 (12/30·12/31 장후 AI 밸류체인 실적 관련 게시물 없음, 1/1 미국 증시 휴장)",
+  "at": "2027-01-01T05:40:01+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 09:35",
+      "text": "BREAKING: The US 10Y Note Yield surges to 5.18%, its highest level since October 14th, amid reports that President Trump is preparing to bomb Iran.\n\nOil prices are now up over +5% on the day and trading above $80/barrel. https://t.co/uVdOKD1NbS",
+      "ko": "트럼프 대통령의 이란 폭격 준비 보도로 미국 10년물 국채금리가 10월 14일 이후 최고인 5.18%로 뛰고 유가는 5% 넘게 올라 배럴당 80달러를 넘었다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138645104214614144",
+      "media": [
+        "https://pbs.twimg.com/media/Ha3-IYqXsAAwPYy.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 340649,
+      "likes": 3829
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 05:10",
+      "text": "BREAKING: US oil prices surge +6%, rising above $80/barrel, amid concerns that President Trump is preparing to bomb Iran. https://t.co/vNAQNevYQN",
+      "ko": "트럼프 대통령의 이란 폭격 준비 우려로 미국 유가가 6% 급등해 배럴당 80달러를 넘었다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138578526458843603",
+      "media": [
+        "https://pbs.twimg.com/media/Ha3B1CqXEAA0OiR.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 218156,
+      "likes": 2254
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 11:49",
+      "text": "BREAKING: The Nasdaq 100 extends losses to over -1.6% on the day as oil prices and yields surge on headlines that President Trump is preparing to attack Iran. https://t.co/I4eUXve2nv",
+      "ko": "트럼프 대통령의 이란 공격 준비 보도로 유가·금리가 급등하며 나스닥100 낙폭이 1.6%를 넘었다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138678820970336490",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4ae-FWsAAc08u.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 145102,
+      "likes": 1764
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 11:29",
+      "text": "The S&P 500 is down 1.2% on the last trading day of 2026, on track for its second-worst final trading day of any year since 1928.\n\nThe worst final days:\n\n1996: -1.74%\n2026: -1.2% so far\n2001: -1.11%\n2000: -1.04%\n2014: -1.03% https://t.co/uyg8fIhL6V https://t.co/FpnlLVkWS4",
+      "ko": "2026년 마지막 거래일 S&P500이 1.2% 하락 중으로, 1928년 이후 연말 마지막 거래일 기준 두 번째로 나쁜 흐름이라고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138673942097441030",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4Ym63bkAA4JJC.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 31946,
+      "likes": 139
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-30 16:05",
+      "text": "BREAKING: The S&P 500 closes the day down -0.9%, erasing -$600 billion worth of market cap amid year-end profit-taking. https://t.co/afyYhrB8BY",
+      "ko": "12/30 S&P500이 연말 차익실현 속에 0.9% 하락 마감하며 시가총액 약 6,000억 달러가 사라졌다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138380891735081305",
+      "media": [
+        "https://pbs.twimg.com/media/Ha0OFm4XsAA7l8v.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 173054,
+      "likes": 1845
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2026-12-30 17:00",
+      "text": "The S&P 500 $SPY just turned red for December... \n\nOne session left from its 4th straight losing month, the longest streak since September 2011. \n\nWhat happened next?\n\nAn 80% rally over the following three years. https://t.co/IThEQMdTib",
+      "ko": "S&P500(SPY)이 12월 들어 하락 전환해 한 거래일만 남기고 2011년 9월 이후 최장인 4개월 연속 하락을 앞두고 있다고 했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138394701623640449",
+      "media": [
+        "https://pbs.twimg.com/media/Ha0U6f0WgAAQK5N.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 48970,
+      "likes": 411
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-30 16:09",
+      "text": "JUST IN 🚨 : S&P 500 $SPX now on track to miss the Santa Rally for the 4th consecutive year — the longest streak in history 👀 https://t.co/TQCg8NTPOP",
+      "ko": "S&P500이 4년 연속 산타랠리를 놓칠 처지로, 역대 최장 기록이라고 전했습니다.",
+      "url": "https://x.com/Barchart/status/2138381879933821126",
+      "media": [
+        "https://pbs.twimg.com/media/Ha0O_OeX0AAds05.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 49187,
+      "likes": 565
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 08:21",
+      "text": "The S&P 500 has fallen on the last trading day of the year 5 years in a row. That's the longest streak on record going back to 1928. https://t.co/12WVlcAORS",
+      "ko": "S&P500은 연말 마지막 거래일에 5년 연속 하락했고, 1928년 이후 최장 기록이라고 했습니다.",
+      "url": "https://x.com/wallstengine/status/2138626560559325544",
+      "media": [
+        "https://pbs.twimg.com/media/Ha3tdXmboAAt17K.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 41433,
+      "likes": 184
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-31 11:27",
+      "text": "The S&P 500 is one bad day away from its first four-month losing streak since 1941.\n\nBTIG's Jonathan Krinsky says a close below 7,344 today would mark four straight monthly declines, from September through December.",
+      "ko": "BTIG 조너선 크린스키는 S&P500이 오늘 7,344 아래로 마감하면 9~12월 4개월 연속 하락으로 1941년 이후 처음이라고 했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138673284308976036",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 100513,
+      "likes": 430
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 14:45",
+      "text": "THE 🇺🇸 10-YEAR TREASURY YIELD ENDS 2026 AT 5.2%, THE HIGHEST LEVEL TO END A YEAR SINCE 1999 https://t.co/wACkmpowgN",
+      "ko": "미국 10년물 국채금리가 2026년을 5.2%로 마쳐, 1999년 이후 가장 높은 연말 수준이라고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138723313337971194",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5FcTeasAAyVVe.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 13409,
+      "likes": 83
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2026-12-31 09:39",
+      "text": "FED SIGNALS MORE RATE HIKES IN 2027 AS INFLATION REMAINS STICKY\n\nNearly all Fed officials expect further monetary tightening in 2027, with core PCE inflation still elevated at 3.4%.\n\nPrediction market odds for the number of hikes in 2027:\n🔸 Exactly 1 hike — 26%\n🔸 Exactly 2 hikes — 31%\n🔸 Exactly 3 hikes — 23%\n\nSome policymakers are even prepared to consider hikes larger than 25bps if inflation fails to improve.\n\nThe S&P 500 fell nearly 1% following the Fed minutes.",
+      "ko": "연준 위원 거의 전원이 2027년 추가 긴축을 예상하며 근원 PCE 물가가 3.4%로 여전히 높고, 예측시장의 2027년 인상 횟수 확률(1회 26%, 2회 31%, 3회 23%)을 전했습니다.",
+      "url": "https://x.com/DeItaone/status/2138646330532643209",
+      "media": [
+        "https://pbs.twimg.com/media/Ha3_ekEWUAAGc5W.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 112603,
+      "likes": 345
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 08:31",
+      "text": "US 🇺🇸 JOBLESS CLAIMS DATA:\n\nInitial Claims: 188K (Est. 190K, Prior 182K)\nContinuing Claims: 1.637M (Est. 1.679M, Prior 1.638M)",
+      "ko": "미국 신규 실업수당 청구 18.8만 건(예상 19만, 이전 18.2만), 연속 청구 163.7만 건(예상 167.9만)이라고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138628997642846571",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 38686,
+      "likes": 143
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2026-12-31 12:01",
+      "text": "U.S. MORTGAGE RATES CLIMB TO 7.25%\n\n🔸 30-year fixed rate: 7.25% (7.21% last week, 6.15% a year ago)\n🔸 15-year fixed rate: 6.63% (6.59% last week, 5.44% a year ago)\nBoth mortgage rates increased by 4 basis points this week. https://t.co/n4xwgX7NSo",
+      "ko": "미국 30년 고정 모기지 금리가 7.25%(전주 7.21%, 1년 전 6.15%), 15년 고정은 6.63%로 올랐다고 전했습니다.",
+      "url": "https://x.com/DeItaone/status/2138681876546273530",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 94063,
+      "likes": 256
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장전략가",
+      "time_et": "2026-12-31 14:50",
+      "text": "The 30-Year Mortgage Rate in the US ends the year at 7.3%, its highest year-end level since 1999. https://t.co/EUKRhnyqdN",
+      "ko": "미국 30년 모기지 금리가 7.3%로 한 해를 마쳐 1999년 이후 가장 높은 연말 수준이라고 했습니다.",
+      "url": "https://x.com/charliebilello/status/2138724387679502461",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5GFGuXUAE3Ed8.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 14470,
+      "likes": 135
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-31 03:22",
+      "text": "JUST IN 🚨: U.S. Dollar Index $DXY jumps to highest level since March 2025 📈 💲 https://t.co/dJmEtqGyUY",
+      "ko": "달러인덱스(DXY)가 2025년 3월 이후 최고치로 뛰었다고 차트와 함께 전했습니다.",
+      "url": "https://x.com/Barchart/status/2138551263025389581",
+      "media": [
+        "https://pbs.twimg.com/media/Ha2pCn5XgAA4nHQ.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 39312,
+      "likes": 571
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-30 20:49",
+      "text": "US consumer spending is being materially inflated by rising prices:\n\nUS Personal Consumption Expenditures (PCE) increased +53.2% since December 2019, to a record $22.6 trillion in November.\n\nThis translates into an annualized growth rate of +6.4% over this period.\n\nMeanwhile, inflation-adjusted PCE increased just +20.3%, to a record $17.0 trillion, equivalent to annualized growth of +2.7%.\n\nAs a result, the gap between nominal and real consumption growth is up to 32.9 percentage points, with nominal spending increasing 2.6x faster.\n\nBy comparison, during the previous 6-year period ending December 2019, nominal PCE increased +27.4%, while real PCE grew +17.8%.\n\nIn other words, a substantial portion of the recent increase in consumer spending reflects higher prices rather than additional real consumption.\n\nInflation is accounting for most of the growth in consumer spending.",
+      "ko": "미국 개인소비지출(PCE)이 2019년 12월 이후 53.2% 늘어 11월 22.6조 달러로 사상 최대지만, 물가를 뺀 실질 증가는 20.3%에 그쳐 소비가 물가로 부풀려지고 있다고 했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138452343993627050",
+      "media": [
+        "https://pbs.twimg.com/media/HaoozQNXMAAXhp_.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 175512,
+      "likes": 1429
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 06:03",
+      "text": "BREAKING: Copper futures surge more than +15% after President Trump imposes a 15% tariff on imports of refined copper.\n\nThe tariff on refined copper will rise to 30% in 2028. https://t.co/KqrUrmzZgC",
+      "ko": "트럼프 대통령이 정제 구리 수입에 15% 관세를 부과하자(2028년 30%로 인상) 구리 선물이 15% 넘게 급등했다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138591747974517081",
+      "media": [
+        "https://pbs.twimg.com/media/Ha3CaqEWgAErzHy.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 247970,
+      "likes": 2064
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 12:46",
+      "text": "BREAKING: The Strategic Petroleum Reserve (SPR) fell -3.7 million barrels last week, to 255.7 million barrels, the lowest level on record.\n\nThis marks the 5th consecutive weekly decline of at least -3.0 million barrels, totaling -17.7 million barrels.\n\nThe SPR has now declined in 39 of the last 40 weeks, down by a total of -159.3 million barrels.\n\nFor the full year 2026, the SPR was drawn down by -157.5 million barrels, or -38%.\n\nThis is more than double the amount added back to the SPR during the entire refill period between August 2023 and December 2025.\n\nThe SPR is now -65%, or -470.9 million barrels below its 2010 all-time high of 726.6 million barrels.\n\nThe US is set to begin 2027 with its lowest strategic oil reserves on record.",
+      "ko": "미국 전략비축유(SPR)가 지난주 370만 배럴 줄어 2억 5,570만 배럴로 사상 최저이며, 최근 40주 중 39주 감소했다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138693165465182365",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4aYnxW0AAUEaF.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 112302,
+      "likes": 802
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-30 19:29",
+      "text": "BREAKING: Bitcoin surges above $50,000 as $230 million worth of levered positions are liquidated in 60 minutes. https://t.co/ADvipsB5pm",
+      "ko": "비트코인이 5만 달러를 넘어 급등하며 60분 만에 레버리지 포지션 2억 3천만 달러가 청산됐다고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138432352967598203",
+      "media": [
+        "https://pbs.twimg.com/media/Ha085EdWUAA-55b.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 235681,
+      "likes": 3876
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-30 22:18",
+      "text": "BREAKING: President Trump has signed legislation banning Chinese cars from the US through at least 2042, per Reuters.\n\nThe legislation also authorizes the US Commerce Department to extend the ban indefinitely, potentially keeping Chinese automakers out of the US market for an entire generation.\n\nThe ban will expand to include Chinese heavy-duty trucks and buses by 2032.",
+      "ko": "트럼프 대통령이 최소 2042년까지 중국산 자동차의 미국 판매를 금지하는 법안에 서명했다고 로이터를 인용해 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138474834686324784",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 503231,
+      "likes": 3730
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 13:11",
+      "text": "TRUMP'S DEADLINE TO DOUBLE TARIFFS ON CANADIAN 🇨🇦 CARS TO 50% IS MIDNIGHT TONIGHT & THERE'S STILL NO DEAL, PER THE FT",
+      "ko": "캐나다산 자동차 관세를 50%로 두 배 올리는 트럼프 대통령의 시한이 오늘 자정인데 아직 합의가 없다고 FT를 인용해 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138699587787587946",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 23112,
+      "likes": 133
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2026-12-31 12:56",
+      "text": "TRUMP TO AXIOS: \"WE HAVEN'T MADE A DECISION\" ON NEW IRAN STRIKES",
+      "ko": "트럼프 대통령이 악시오스에 이란 추가 공습에 대해 '아직 결정하지 않았다'고 말했다는 속보입니다.",
+      "url": "https://x.com/DeItaone/status/2138695781251244509",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 106445,
+      "likes": 444
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-31 13:34",
+      "text": "BREAKING: Iran will unleash a \"painful\" wider war across the Middle East if the US launches a fresh attack, a senior Iranian security source told CNN, as President Trump weighs renewed strikes.",
+      "ko": "이란 고위 안보 소식통이 CNN에 미국이 새로 공격하면 중동 전역에 '고통스러운' 확전을 벌이겠다고 말했다고 전했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138705246205419666",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 94047,
+      "likes": 572
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-31 12:13",
+      "text": "BREAKING: US intelligence has not found that Cuba is developing missiles that can hit the US, contradicting President Trump's justification for the strikes, per Reuters.\n\nTrump said he struck a covert program building \"menacing missiles.\" The photos released showed no missiles.",
+      "ko": "미 정보당국은 쿠바가 미국을 타격할 미사일을 개발한다는 증거를 찾지 못해 트럼프 대통령의 공습 명분과 어긋난다고 로이터를 인용해 전했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138684860550238288",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 183064,
+      "likes": 3101
+    },
+    {
+      "author": "The White House",
+      "handle": "@WhiteHouse",
+      "role": "백악관 공식 계정",
+      "time_et": "2026-12-31 14:22",
+      "text": "If you do not control your own territory, you cannot have security.\n\nWith his action in Cuba, President Trump has declared once and for all that the United States will not allow anyone off our shores to threaten our territory or our people.\n\n@StephenM ⤵️ https://t.co/AfVKo2kaJz",
+      "ko": "트럼프 대통령의 쿠바 조치는 미국 영토와 국민을 위협하는 것을 허용하지 않겠다는 선언이라는 백악관 입장입니다.",
+      "url": "https://x.com/WhiteHouse/status/2138717531829358971",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138717175296692224/img/dEmdq0iHXtiYHtlj.jpg"
+      ],
+      "media_note": "첨부 1개(영상은 미리보기 이미지 주소)",
+      "views": 95207,
+      "likes": 3209
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 10:33",
+      "text": "CHINA'S 🇨🇳 XI SOFTENS HIS TONE ON TAIWAN 🇹🇼 IN NEW YEAR SPEECH: \n\nDROPS LAST YEAR'S \"UNSTOPPABLE\" & CALLS FOR \"PEACEFUL DEVELOPMENT\" OF TIES & REUNIFICATION https://t.co/t0THgdpWiD",
+      "ko": "시진핑 주석이 신년사에서 대만 관련 '막을 수 없다'는 표현을 빼고 '평화적 발전'을 언급하며 어조를 누그러뜨렸다고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138659714150138090",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138659641542561792/img/wQ1OW_P4yaqYXPrx.jpg"
+      ],
+      "media_note": "첨부 1개(영상은 미리보기 이미지 주소)",
+      "views": 58946,
+      "likes": 300
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 10:24",
+      "text": "Chinese 🇨🇳 President Xi Jinping in his New Year speech today:\n\nOn AI: \"AI is now developing rapidly. Our own intelligent computing clusters are springing up, and large models are being iterated and improved.\"\n\nOn robots & medicine: he calls AI, robots & innovative medicines https://t.co/OlQI2SX6fi",
+      "ko": "시진핑 주석이 신년사에서 중국의 AI 컴퓨팅 클러스터와 대형 모델이 빠르게 발전하고 있다고 언급했다고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138657598241132757",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138657019838304257/img/PIBa8zVkzvKEAOKU.jpg"
+      ],
+      "media_note": "첨부 1개(영상은 미리보기 이미지 주소)",
+      "views": 68322,
+      "likes": 349
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2026-12-30 19:00",
+      "text": "AI neocloud stocks got hit hard today 🩸\n\n🔴 TeraWulf $WULF -7.5%\n🔴 IREN $IREN -10%\n🔴 CoreWeave $CRWV -5% https://t.co/6iLrwUWLbu",
+      "ko": "12/30 AI 네오클라우드 주식이 급락했다고 전했습니다: 테라울프 -7.5%, 아이렌 -10%, 코어위브 -5%.",
+      "url": "https://x.com/TrendSpider/status/2138424912544944383",
+      "media": [
+        "https://pbs.twimg.com/media/Ha01IM1WsAAiAsq.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 47741,
+      "likes": 220
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2026-12-30 16:01",
+      "text": "Micron $MU just closed lower for an 8th consecutive day, its worst losing streak since 2015 🩸 https://t.co/7RhThz7A3N",
+      "ko": "마이크론(MU)이 8거래일 연속 하락 마감해 2015년 이후 최장 연속 하락이라고 했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138379982267449818",
+      "media": [
+        "https://pbs.twimg.com/media/Ha0NPTMWEAA6iCK.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 51466,
+      "likes": 502
+    },
+    {
+      "author": "zerohedge",
+      "handle": "@zerohedge",
+      "role": "금융 뉴스 사이트 제로헤지",
+      "time_et": "2026-12-31 12:03",
+      "text": "MU ties longest ever losing streak, down 9 days https://t.co/SnPafuHRfy",
+      "ko": "마이크론이 9거래일 연속 하락해 역대 최장 연속 하락 기록과 같아졌다고 전했습니다.",
+      "url": "https://x.com/zerohedge/status/2138682477560377599",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4gU0_WoAAs1WS.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 58846,
+      "likes": 174
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체 리서치 업체 세미애널리시스",
+      "time_et": "2026-12-31 11:00",
+      "text": "Micron changed its wording on ID2, its second Idaho fab. The October 9 10-K said “initial wafer output by late calendar 2028,” while the December 18 10-Q says “reach cleanroom readiness in late calendar 2028.” (1/3)🧵 https://t.co/GW0xDAig1D",
+      "ko": "마이크론이 아이다호 두 번째 공장(ID2) 일정 문구를 10월 '2028년 말 첫 웨이퍼 생산'에서 12월 '2028년 말 클린룸 준비 완료'로 바꿨다고 지적했습니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2138666613092044998",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4R83BXwAEWakX.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 22797,
+      "likes": 97
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 08:15",
+      "text": "PC memory prices didn't rise in December for the first time in 9 months. TrendForce now sees PC memory prices up only 0% to 5% next quarter, not 3% to 8%. https://t.co/BbgCEew6EL",
+      "ko": "PC 메모리 가격이 9개월 만에 처음으로 12월에 오르지 않았고, 트렌드포스는 다음 분기 상승률 전망을 3~8%에서 0~5%로 낮췄다고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138625012307575216",
+      "media": [
+        "https://pbs.twimg.com/media/Ha3sGZjakAAn63q.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 34148,
+      "likes": 218
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 테크 애널리스트",
+      "time_et": "2026-12-31 11:36",
+      "text": "SK Hynix $SKHY has started mass production of its 8-hi HBM4e ahead of schedule and ahead of the reported March launch for Samsung. \n\nSK Hynix says the new HBM4e delivers industry-leading speeds surpassing 16Gbps per pin while improving power efficiency by more than 20%.\n\n$MU $NVDA",
+      "ko": "SK하이닉스가 8단 HBM4E 양산을 예정보다 빨리, 삼성의 3월 출시 전망보다 앞서 시작했다고 전했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2138675557130702994",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 11069,
+      "likes": 99
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2026-12-30 20:30",
+      "text": "Are you buying Nvidia $NVDA at the 200-week moving average? \n\nThird time its visited in a decade... https://t.co/ypnuasG3MX",
+      "ko": "엔비디아(NVDA)가 10년 사이 세 번째로 200주 이동평균선까지 내려왔다고 차트로 보여줬습니다.",
+      "url": "https://x.com/TrendSpider/status/2138447549463740508",
+      "media": [
+        "https://pbs.twimg.com/media/Ha03_kLWoAAmDll.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 95747,
+      "likes": 1138
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 테크 애널리스트",
+      "time_et": "2026-12-31 14:33",
+      "text": "Nvidia $NVDA is trading at a 13.9X forward P/E multiple, one-third that of Walmart's $WMT 42.5X multiple. https://t.co/jSo16qGOdo",
+      "ko": "엔비디아의 12개월 선행 주가수익비율(PER)이 13.9배로 월마트(42.5배)의 3분의 1 수준이라고 했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2138720310367342926",
+      "media": [
+        "https://pbs.twimg.com/media/Ha49N5YWsAAlTwO.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 7483,
+      "likes": 119
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 14:32",
+      "text": "Nvidia was a favorite retail stock in 2026:\n\nRetail investors bought +$19.0 billion worth of Nvidia, $NVDA, stock in 2026 as of December 11th, making it their most-purchased stock for the 2nd consecutive year.\n\nThis is more than the +$18.2 billion in purchases across the next 9 most-bought stocks combined.\n\nBy comparison, the next 40 stocks attracted +$16.0 billion in retail purchases.\n\nMeanwhile, retail investors bought +$3.9 billion in SpaceX, $SPCX, and Anthropic, $ANT, following their IPOs this year.\n\nOverall, $4 of every $5 invested by retail investors in this year's 50 most-bought stocks went toward companies that were also among last year's top 50.\n\nRetail investors continue to favor established market leaders.",
+      "ko": "개인투자자가 2026년(12/11 기준) 엔비디아를 190억 달러어치 순매수해 2년 연속 가장 많이 산 종목이라고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138719931944374573",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5CcYlWcAEG8U1.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 71279,
+      "likes": 257
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 10:38",
+      "text": "$ANT -6%\n\nFollowing a report that Claude's desktop app was sending the titles of users' private chats to an outside fraud detection company.\n\nNote: Up to 303 million more Anthropic shares can also be sold starting Tuesday as another lockup ends. https://t.co/tjOXJyNFL8",
+      "ko": "클로드 데스크톱 앱이 사용자 대화 제목을 외부 사기탐지 업체로 보냈다는 보도로 앤트로픽(ANT)이 6% 하락했고, 화요일부터 최대 3억 300만 주 보호예수가 풀린다고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138661079320531083",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4M1SXaUAAjlzk.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 45894,
+      "likes": 545
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 14:23",
+      "text": "OpenAI's coding app Codex has been copying users' unfinished code to OpenAI's servers since June, even for users who turned data collection off.\n\nIt happened every time a user sent Codex a message.\n\nOpenAI says it was a bug, the feature is now off & the data was never used. https://t.co/rhxPg6fIMc",
+      "ko": "오픈AI 코딩 앱 코덱스가 6월부터 데이터 수집을 끈 사용자 코드까지 서버로 복사해 왔고, 오픈AI는 버그였으며 데이터는 쓰지 않았다고 밝혔다고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138717595855683587",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4-_F7aEAEMPMI.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 16095,
+      "likes": 133
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 11:53",
+      "text": "The FCC just approved Nvidia-backed startup Starcloud to operate up to 88,000 data center satellites in space.\n\nEach one is planned to carry at least 72 $NVDA AI chips. That's over 6.3 million chips if all get built\n\nIt already has an Nvidia H100 in orbit & plans to start in 2028 https://t.co/KIqUaTFuDq",
+      "ko": "미 연방통신위원회(FCC)가 엔비디아가 투자한 스타클라우드에 최대 8만 8천 기의 우주 데이터센터 위성 운영을 승인했다고 전했습니다(위성당 엔비디아 AI 칩 72개 이상).",
+      "url": "https://x.com/wallstengine/status/2138680039910826436",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4cSwRaAAA25vp.png",
+        "https://pbs.twimg.com/media/Ha4cSpzakAAnHKF.png"
+      ],
+      "media_note": "첨부 이미지 2장(차트·사진)",
+      "views": 30557,
+      "likes": 361
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 12:46",
+      "text": "$DDOG -4%\n\nFollowing a report that hackers broke into one of Datadog's systems this week & accessed a partner company's data & the keys that connect its software, per The Information. https://t.co/v7JPKrxzCd",
+      "ko": "해커가 데이터독 시스템에 침입해 협력사 데이터와 연결 키에 접근했다는 디 인포메이션 보도로 데이터독(DDOG)이 4% 하락했다고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138693362941386816",
+      "media": [
+        "https://pbs.twimg.com/media/Ha4qRXnaEAAI9QO.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 19838,
+      "likes": 77
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 11:29",
+      "text": "Cybersecurity stocks are having a historic year:\n\nSo far in 2026, the cybersecurity ETFs, $BUG, and $HACK are up +116.3%, and +101.6%, respectively, and are trading at their all-time highs.\n\nThe Cybersecurity and Tech ETF, $IHAK, is up +84.7%, also at its all-time high.\n\nSince the April 2026 low, $BUG, $HACK and $IHAK, are up +182.7%, +127.7%, and +111.8%, respectively.\n\nMeanwhile, $BUG has attracted +$1.2 billion in inflows so far in December, on track for its largest monthly inflow on record.\n\nThis brings its annual inflow up to a record +$2.2 billion, or +892% more than for the full year 2025.\n\nThe cybersecurity trade is thriving.",
+      "ko": "사이버보안 ETF BUG·HACK이 2026년 각각 116.3%, 101.6% 올라 사상 최고가라고 전했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138673787688333543",
+      "media": [
+        "https://pbs.twimg.com/media/Ha39LVuWkAA1hPG.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 121324,
+      "likes": 655
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 테크 애널리스트",
+      "time_et": "2026-12-31 11:18",
+      "text": "Oracle $ORCL has arranged to borrow up to $15.7 billion from Broadcom $AVGO to purchase OpenAI's custom Jalapeño accelerators, and under the deal it could buy the chips and lease them back to OpenAI, per The Information. \n\nConfused yet?",
+      "ko": "오라클이 오픈AI 맞춤 칩(할라피뇨) 구매를 위해 브로드컴에서 최대 157억 달러를 빌리기로 했다고 디 인포메이션을 인용해 전했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2138671146858066425",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 11464,
+      "likes": 54
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 테크 애널리스트",
+      "time_et": "2026-12-30 16:07",
+      "text": "Broadcom $AVGO is supplying Google's TPUs through 2031, with chip-to-chip interconnect and high-speed SerDes. Optical interconnects are also key to scaling pod size 4.5X to 1,152 TPUs.\n\nWith this, Google $GOOG is offering a design where each GB of HBM goes further by offloading some of the workload's latency and bandwidth to high-quality interconnects and distributing it with software.\n\nIn this case, networking can even improve memory utilization, which reduces the amount of HBM required per workload. \n\nSee which optical and networking names made our Q4 Top 20 AI Stocks list: https://t.co/ic1OJKIMZz",
+      "ko": "브로드컴이 2031년까지 구글 TPU를 공급하며, 광 인터커넥트로 TPU 포드 규모를 1,152개로 4.5배 키운다고 설명했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2138381463351386372",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 18740,
+      "likes": 142
+    },
+    {
+      "author": "Elon Musk",
+      "handle": "@elonmusk",
+      "role": "테슬라·스페이스X·xAI CEO",
+      "time_et": "2026-12-30 20:01",
+      "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what",
+      "ko": "새 그록 모델이 일부 테슬라·스페이스X 실무 엔지니어링 벤치마크에서 공개된 모든 최첨단 모델을 넘어서 '그록 5'로 부르며 일부 사용자에게 베타를 열었다고 밝혔습니다.",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 6857703,
+      "likes": 75488
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 11:51",
+      "text": "Tesla just unveiled Optimus Gen 3 and says everything the $TSLA humanoid robots do in the video is autonomous, with no human controlling them. https://t.co/0hDOJUMbgv",
+      "ko": "테슬라가 옵티머스 3세대를 공개하며 영상 속 동작은 모두 사람 조종 없이 자율로 한 것이라고 밝혔다고 전했습니다.",
+      "url": "https://x.com/wallstengine/status/2138679484706590840",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138678934216781825/img/tfYqSlaHaZczb6Ax.jpg"
+      ],
+      "media_note": "첨부 1개(영상은 미리보기 이미지 주소)",
+      "views": 68929,
+      "likes": 515
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "트럼프 대통령의 이란 공습 준비 보도 하나로 10년물 금리 5.18%·유가 80달러 돌파·나스닥 하락이 한꺼번에 나온 2026년 마지막 거래일의 핵심 재료입니다.",
+      "코베시 레터 글은 금리·유가·지정학을 한 문장에 담고 차트가 있어 시황 영상 첫 장면으로 쓰기 좋습니다."
+    ]
+  }
+}
