@@ -1,0 +1,670 @@
+{
+  "req": "1/2(토) 05:30 KST 1차 수집 — 12/31(목) 15:40 ET ~ 1/1(금) 15:30 ET 신정 휴장 기간(2027년 1월 1일 신정으로 미국 증시는 정규장 휴장, 장후 AI 밸류체인 실적 발표 없음, 월요일 1/4 거래 재개): 트럼프 이란 대규모 전투 작전 재개 검토, 캐나다산 자동차 관세 35% 인상, 대중 반도체 수출 규제 법안, 미·중 무역 갈등, 2026년 연말 마감 및 주요 자산·업종 성과, 연준 추가 금리 인상 전망, 비트코인·금 약세, 한국 수출 1조 달러, AI 서버·메모리·그록 5, AI 규제, 다음 일정 — 영향력 있는 계정만, 루머·익명·밈 제외",
+  "at": "2027-01-02T05:34:00+09:00",
+  "by": "그록봇",
+  "posts": [
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2027-01-01 13:01",
+      "text": "BREAKING: President Trump is weighing the resumption of “major combat operations” against Iran, per Axios.\n\nTrump has discussed Iran with Israeli Prime Minister Gadi Eisenkot and is expected to meet with his national security team today to consider renewed military action.\n\nIsrael is reportedly on high alert, while the UK has temporarily withdrawn its embassy staff from Iran.",
+      "ko": "액시오스는 트럼프 대통령이 이란에 대한 대규모 전투 작전 재개를 검토 중이며, 이스라엘은 경계 태세를 높이고 영국은 이란 주재 대사관 직원을 일시 철수시켰다고 보도했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2139059473717096913",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 207339,
+      "likes": 1783
+    },
+    {
+      "author": "Bloomberg",
+      "handle": "@business",
+      "role": "글로벌 금융 뉴스(블룸버그)",
+      "time_et": "2026-12-31 21:30",
+      "text": "President Donald Trump said there was “nothing imminent” planned when asked about the possibility of fresh US strikes on Iran, amid heightened fears of a new round of fighting in the Middle East. https://t.co/3U7o8hQvt8",
+      "ko": "트럼프 대통령은 중동 긴장 속에서 새로운 이란 공격 계획은 임박한 것이 없다고 밝혔습니다.",
+      "url": "https://x.com/business/status/2138825092079485400",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 34529,
+      "likes": 67
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2027-01-01 13:08",
+      "text": "UK FOREIGN OFFICE: UK STAFF IN IRAN HAVE BEEN TEMPORARILY WITHDRAWN DUE TO THE SECURITY SITUATION",
+      "ko": "영국 외무부는 치안 상황 때문에 이란에 주재하던 영국 직원을 일시적으로 철수시켰다고 밝혔습니다.",
+      "url": "https://x.com/DeItaone/status/2139061184003219920",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 94309,
+      "likes": 204
+    },
+    {
+      "author": "First Squawk",
+      "handle": "@FirstSquawk",
+      "role": "글로벌 금융 뉴스 속보 서비스(퍼스트 스쿼크)",
+      "time_et": "2027-01-01 06:09",
+      "text": "IRAN'S REVOLUTIONARY GUARDS WILL CONDUCT SECURITY AND MILITARY DRILLS IN TEHRAN FROM JANUARY 6-9, MARKING ONE YEAR SINCE THE ISLAMIC REPUBLIC'S VIOLENT RESPONSE TO NATIONWIDE PROTESTS.",
+      "ko": "이란 혁명수비대는 전국적 시위에 대한 강경 진압 1주년을 맞아 1월 6~9일 테헤란에서 치안·군사 훈련을 실시합니다.",
+      "url": "https://x.com/FirstSquawk/status/2138955792133025874",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 28281,
+      "likes": 116
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 18:15",
+      "text": "BREAKING: President Trump is raising tariffs on Canadian vehicles and auto parts to 35%, effective January 4th.\n\nTrump and Canadian Prime Minister Mark Carney spoke this week, but negotiations on a broader trade truce remain \"stuck,\" per WSJ.\n\nThe US-Canada trade war is ramping up again.",
+      "ko": "트럼프 대통령은 1월 4일부터 캐나다산 자동차와 부품에 대한 관세를 35%로 올리며, 양국의 더 광범위한 무역 휴전 협상은 교착 상태입니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138775979669467498",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 312456,
+      "likes": 2306
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2026-12-31 18:03",
+      "text": "CARNEY: CANADA IS CAREFULLY REVIEWING THESE NEW U.S. TARIFFS AND, IF THEY ARE IMPLEMENTED, WE WILL NOT HESITATE TO TAKE APPROPRIATE ACTIONS TO PROTECT CANADIAN WORKERS AND BUSINESSES",
+      "ko": "카니 캐나다 총리는 새로운 미국 관세가 시행되면 캐나다 노동자와 기업을 보호하기 위한 적절한 조치를 주저하지 않겠다고 밝혔습니다.",
+      "url": "https://x.com/DeItaone/status/2138773064150311311",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 149158,
+      "likes": 846
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2027-01-01 09:33",
+      "text": "$NVDA  $AMD  $AVGO  $ASML  - NEW US CHIP CURBS ON CHINA SET TO BECOME LAW\n\nSweeping US restrictions on advanced chip and chipmaking equipment exports to China are expected to become law Friday without Trump's signature, Reuters reports.\n\nThe legislation could hurt semiconductor sales and slow China's AI development.\n\nBeijing has warned of countermeasures and is reportedly considering an outright ban on rare-earth exports despite the six-month trade truce extension.",
+      "ko": "로이터는 중국에 대한 미국의 광범위한 첨단 반도체·제조장비 수출 제한이 트럼프 대통령의 서명 없이 금요일 법률로 성립할 전망이며, 중국은 희토류 수출 전면 금지까지 검토 중이라고 보도했습니다.",
+      "url": "https://x.com/DeItaone/status/2139007174122606810",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 135239,
+      "likes": 363
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2027-01-01 00:54",
+      "text": "CHINA 🇨🇳 SAYS IT WILL ANNOUNCE COUNTERMEASURES TO THE NEW US LAW BANNING CHINESE CARS",
+      "ko": "중국은 중국산 자동차를 금지하는 새로운 미국 법에 대한 대응 조치를 발표하겠다고 밝혔습니다.",
+      "url": "https://x.com/wallstengine/status/2138876513638613427",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 40413,
+      "likes": 285
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2027-01-01 10:44",
+      "text": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES\n\nUS intelligence agencies briefed Congress on Cuba’s drone program but did not assess an imminent threat before Trump ordered military strikes, AP reports.\n\nCuba has since severed remaining diplomatic ties with Washington, ordered US diplomats to leave Havana and accused the US of violating international law.",
+      "ko": "AP는 미국 정보기관이 트럼프 대통령의 쿠바 공습 전에 임박한 위협이 있다고 판단하지 않았으며, 쿠바는 이후 남은 외교 관계를 끊고 미국 외교관에게 출국을 명령했다고 보도했습니다.",
+      "url": "https://x.com/DeItaone/status/2139024949423546632",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 103295,
+      "likes": 261
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 18:52",
+      "text": "BREAKING: President Trump announces he has signed an order implementing the Communist Control Act of 1954.\n\nTrump says the order aims to prevent “extremist organizations” operating within the US from “illegally conspiring” with Cuba or seeking to “overthrow” the US government. https://t.co/NKjOcJVgYm",
+      "ko": "트럼프 대통령은 미국 내 극단주의 조직이 쿠바와 불법적으로 공모하거나 미국 정부를 전복하려는 것을 막기 위해 1954년 공산주의 통제법을 시행하는 명령에 서명했다고 발표했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138785323576611166",
+      "media": [
+        "https://pbs.twimg.com/media/Ha596opWMAAoJXT.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 553081,
+      "likes": 5501
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2027-01-01 11:50",
+      "text": "🇨🇳CHINA CUTS U.S. DOLLAR WEIGHTING IN YUAN CURRENCY BASKET\n\nThe euro overtakes the U.S. dollar as the largest currency in China's CFETS yuan basket, effective January 1, 2027.\n\nCurrency weighting changes\n🔸 Euro: 18.375% (17.862% prior)\n🔸 U.S. dollar: 15.946% (18.307% prior)\n\nOther adjustments\n🔸 Increased weighting for the Japanese yen, South Korean won and Hong Kong dollar.\n🔸 Changes are part of a routine annual review based on trade flows.",
+      "ko": "2027년 1월 1일부터 중국의 위안화 바스켓에서 달러 비중이 18.307%에서 15.946%로 줄고 유로화가 최대 비중 통화가 됐으며, 중국은 무역 흐름에 따른 정기 조정이라고 설명했습니다.",
+      "url": "https://x.com/DeItaone/status/2139041579599814718",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 123981,
+      "likes": 469
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2027-01-01 10:08",
+      "text": "BREAKING: The US Dollar's proportion of the global central bank reserves fell -0.5 percentage points in Q3 2026, to 56.3%, its lowest since 1995.\n\nThis figure has dropped -8.4 percentage points since 2016 and is on track for its 10th consecutive annual decline.\n\nFor perspective, the US Dollar accounted for ~85.0% of global reserves in the 1970s.\n\nBy comparison, the euro represents 20.6%, the Japanese Yen 5.5%, and the Chinese yuan 2.1% of global reserves.\n\nMeanwhile, total foreign exchange reserves held by central banks worldwide fell -$142 billion in Q3 2026, to $13.06 trillion, but remained near an all-time high.\n\nThis decline was driven mainly by US-Japan currency intervention to defend the Yen.\n\nCentral banks are gradually diversifying away from the US Dollar.",
+      "ko": "2026년 3분기 세계 중앙은행 외환보유액에서 달러 비중은 56.3%로 0.5%포인트 하락해 1995년 이후 최저치를 기록했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2139016030361977140",
+      "media": [
+        "https://pbs.twimg.com/media/Ha9PvmCXoAArccf.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 143643,
+      "likes": 893
+    },
+    {
+      "author": "*Walter Bloomberg",
+      "handle": "@DeItaone",
+      "role": "시장 속보 계정(월터 블룸버그)",
+      "time_et": "2027-01-01 12:43",
+      "text": "$NVDA  $MSFT  $GOOGL  $META  - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT\n\nIncoming House Speaker Hakeem Jeffries has called on AI companies to pause the development of advanced AI models until sufficient safety measures are established, the Financial Times reports.\n\nDemocrats are set to take control of both chambers of Congress on Sunday, following the release of their 10-point AI regulatory plan in December.\n\nJeffries also expressed concerns over a potential AI market bubble and its economic consequences.",
+      "ko": "차기 하원의장 하킴 제프리스는 충분한 안전 조치가 마련될 때까지 AI 기업들이 첨단 AI 개발을 중단하라고 요구했으며, 민주당은 일요일 미 의회 양원을 장악할 예정입니다.",
+      "url": "https://x.com/DeItaone/status/2139054956338352440",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 98799,
+      "likes": 211
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2026-12-31 16:00",
+      "text": "BREAKING: The S&P 500 officially closes its final trading day of 2026, ending the year up +6.1%.\n\n2026 marks the S&P 500’s fourth-straight annual gain. https://t.co/0TXm9EG01T",
+      "ko": "S&P 500은 2026년 마지막 거래일을 마감하며 연간 6.1% 상승, 4년 연속 연간 상승을 기록했습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2138742071691506101",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5WlDYXoAARdjy.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 224959,
+      "likes": 2913
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장전략가",
+      "time_et": "2026-12-31 17:15",
+      "text": "The S&P 500 closed out the year with negative returns in September (-0.5%), October (-0.9%), November (-3.1%), and December (-1.1%).\n\nGoing back to the inception of the index in 1957, we've never seen 4 straight down months to end a year. We've never even seen 3 straight. https://t.co/dEoMcuUoIn",
+      "ko": "S&P 500은 9월부터 12월까지 4개월 연속 하락하며 해를 마쳤고, 1957년 지수 출범 이후 연말에 이처럼 하락이 이어진 적은 없었습니다.",
+      "url": "https://x.com/charliebilello/status/2138761038682108289",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5ngs0XYAII1uy.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 75609,
+      "likes": 868
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 16:36",
+      "text": "That’s a wrap on 2026 for U.S. markets. Here’s how major assets performed this year 👇\n\nOil: +48% (best year since 2021)\nChip stocks: +32%\nNasdaq 100: +8%\nCopper: +7%\nS&P 500: +6% (4th straight winning year)\nDow: +3%\nGold: -17% (worst year since 2013)\nSilver: -40% (worst year since 1981)\nBitcoin: -44% (worst year since 2022)\n\nU.S. markets are closed Friday for New Year’s Day.\n\nTrading resumes Monday.",
+      "ko": "2026년에는 유가가 48% 오르고 반도체주가 32% 상승한 반면 비트코인은 44%, 금은 17% 하락했으며, 미국 증시는 새해 첫날 휴장하고 월요일에 거래를 재개합니다.",
+      "url": "https://x.com/wallstengine/status/2138751237957071061",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 29433,
+      "likes": 176
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 18:56",
+      "text": "How every S&P 500 sector did in 2026:\n\nEnergy: +40%\nHealthcare: +16%\nTech: +13%\nConsumer staples: +13%\nReal estate: +8%\nMaterials: +8%\nIndustrials: +7%\nFinancials: flat\nUtilities: flat\nConsumer discretionary: -2%\nCommunication: -3% https://t.co/iUNk1QS9Ug",
+      "ko": "2026년 S&P 500 업종 중 에너지가 40%로 가장 많이 올랐고 헬스케어가 16%, 기술주가 13% 상승했으며 경기소비재와 커뮤니케이션은 하락했습니다.",
+      "url": "https://x.com/wallstengine/status/2138786369161793758",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5-3a2XgAAM5n7.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 37218,
+      "likes": 239
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2027-01-01 07:29",
+      "text": "World stock markets in 2026:\n\n🇹🇼 Taiwan: +34%\n🇰🇷 South Korea: +23%\n🇯🇵 Japan: +21%\n🇮🇹 Italy: +15%\n🇪🇸 Spain: +13%\n🇨🇦 Canada: +11%\n🇬🇧 UK: +10%\n🇩🇪 Germany: +9%\n🇺🇸 US: +6%\n🇧🇷 Brazil: +4%\n🇦🇺 Australia: +3%\n🇫🇷 France: +3%\n🇮🇳 India: -3%\n🇨🇳 China: -9%\n🇭🇰 Hong Kong: -11%\n🇷🇺 Russia: -21%\n🇮🇩 Indonesia: -40%",
+      "ko": "2026년 세계 증시는 대만(+34%), 한국(+23%), 일본(+21%)이 강세를 보였고 중국(-9%), 러시아(-21%), 인도네시아(-40%)는 하락했습니다.",
+      "url": "https://x.com/wallstengine/status/2138975947999051864",
+      "media": [
+        "https://pbs.twimg.com/media/Ha8qa38agAANEEt.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 44214,
+      "likes": 360
+    },
+    {
+      "author": "Ryan Detrick, CMT",
+      "handle": "@RyanDetrick",
+      "role": "카슨그룹 수석 시장전략가(라이언 데트릭)",
+      "time_et": "2027-01-01 13:08",
+      "text": "Value beat growth by nearly 28%, the most since 2000\n\nBe aware that value beat growth for six years in a row after 2000 https://t.co/EeJOxTiPFz",
+      "ko": "가치주는 성장주를 28% 가까이 앞질러 2000년 이후 최대 격차를 기록했으며, 2000년 이후에도 가치주가 6년 연속 우위를 보였습니다.",
+      "url": "https://x.com/RyanDetrick/status/2139061166181625907",
+      "media": [
+        "https://pbs.twimg.com/media/Ha94yvdWkAA7RXJ.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 7991,
+      "likes": 83
+    },
+    {
+      "author": "Charlie Bilello",
+      "handle": "@charliebilello",
+      "role": "크리에이티브 플래닝 수석 시장전략가",
+      "time_et": "2026-12-31 17:45",
+      "text": "The US Bond Market has now been in a drawdown for 77 months, by far the longest in history. https://t.co/7C4ywqUHBs",
+      "ko": "미국 채권시장은 77개월째 고점 대비 하락 상태에 있으며, 이는 역사상 가장 긴 기간입니다.",
+      "url": "https://x.com/charliebilello/status/2138768515025010967",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5unRYWIAAcFjD.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 82816,
+      "likes": 533
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "글로벌 통신사(로이터)",
+      "time_et": "2026-12-31 17:45",
+      "text": "Traders expect three Fed rate hikes by June as inflation risks rise https://t.co/Hq2UG7Ou8x",
+      "ko": "인플레이션 위험이 커지면서 시장 참가자들은 6월까지 연준이 금리를 세 차례 인상할 것으로 예상하고 있습니다.",
+      "url": "https://x.com/Reuters/status/2138768487707291855",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 44771,
+      "likes": 71
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2027-01-01 14:01",
+      "text": "The US housing market in 2026:\n\nMortgage rates: about 6% in late winter, over 7% by fall\nMedian home price: record $442,800 in June, $409,400 by November\nExisting-home sales: slowest pace since 2010",
+      "ko": "2026년 미국 주택담보대출 금리는 늦겨울 약 6%에서 가을에 7% 이상으로 올랐고, 기존 주택 판매는 2010년 이후 가장 저조했습니다.",
+      "url": "https://x.com/unusual_whales/status/2139074427593568398",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 131765,
+      "likes": 553
+    },
+    {
+      "author": "The Kobeissi Letter",
+      "handle": "@KobeissiLetter",
+      "role": "자본시장 리서치 뉴스레터",
+      "time_et": "2027-01-01 11:09",
+      "text": "Bankruptcies among US restaurant franchisees are surging at an alarming pace:\n\nAt least 60 US restaurant franchisees have filed for Chapter 11 or Chapter 7 bankruptcy so far in 2026, the most since at least 2019.\n\nThis is more than double the figure recorded in 2023 and exceeds the combined total for 2021, 2022, and 2023.\n\nBy comparison, ~44 such bankruptcies were recorded during the 2020 pandemic.\n\nRising costs of food, labor, and rent, are behind the increase in bankruptcies, while higher borrowing costs are squeezing heavily indebted restaurant franchisees.\n\nFurthermore, higher menu prices are reducing customer traffic, and aggressive promotions are reducing margins.\n\nAll while franchise royalty payments are typically based on sales rather than profits, leaving franchisees paying fees even when their margins decline.\n\nThe US restaurant franchise industry is facing a crisis.",
+      "ko": "2026년 미국 외식 프랜차이즈 가맹점 사업자 최소 60곳이 파산 신청을 했으며, 식재료·인건비·임대료와 차입 비용 상승이 원인으로 꼽혔습니다.",
+      "url": "https://x.com/KobeissiLetter/status/2139031142598889711",
+      "media": [
+        "https://pbs.twimg.com/media/Ha9PxOZWEAEoDxS.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 139315,
+      "likes": 880
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2027-01-01 05:09",
+      "text": "A Chinese 🇨🇳 court just declared Evergrande's main property company BANKRUPT.\n\nCreditors say it owes them about $180 billion. It had $57 million in cash.\n\nEvergrande was once China's biggest property developer. Its founder went from Asia's richest man to life in prison.",
+      "ko": "중국 법원이 헝다의 주요 부동산 회사에 파산을 선언했으며, 채권자들은 약 1,800억 달러의 빚이 있다고 주장한 반면 보유 현금은 5,700만 달러였습니다.",
+      "url": "https://x.com/wallstengine/status/2138940653988118813",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 36231,
+      "likes": 382
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2026-12-31 17:30",
+      "text": "Gold just closed out its worst year since 2013...\n\nDown 18.6% in 2026 and ~36% below January's record high. $GLD https://t.co/RAX5d421Tt",
+      "ko": "금은 2026년 18.6% 하락해 2013년 이후 최악의 한 해를 보냈으며 1월 사상 최고치보다 약 36% 낮은 수준입니다.",
+      "url": "https://x.com/TrendSpider/status/2138764642629689766",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5pk2UW0AAbIjG.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 36440,
+      "likes": 278
+    },
+    {
+      "author": "Barchart",
+      "handle": "@Barchart",
+      "role": "시장 데이터 업체 Barchart",
+      "time_et": "2026-12-31 20:53",
+      "text": "Super El Nino sends Natural Gas plunging to its lowest price since August 2024 📉 📉 https://t.co/1lvEAa9dT1",
+      "ko": "슈퍼 엘니뇨의 영향으로 천연가스 가격이 2024년 8월 이후 최저치로 급락했습니다.",
+      "url": "https://x.com/Barchart/status/2138815799221502147",
+      "media": [
+        "https://pbs.twimg.com/media/Ha6Zoq6XcAAZiZD.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 44538,
+      "likes": 547
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2027-01-01 10:07",
+      "text": "Bitcoin just finished down 2 years in a row for the first time ever.\n\nIt fell 44% in 2026 to about $49,300 after falling 6% in 2025. https://t.co/VcuILbaBBR",
+      "ko": "비트코인은 2025년 6% 하락에 이어 2026년에도 44% 떨어져 약 49,300달러로 마치며 사상 처음으로 2년 연속 연간 하락했습니다.",
+      "url": "https://x.com/wallstengine/status/2139015568300683455",
+      "media": [
+        "https://pbs.twimg.com/media/Ha9PUjPXwAA9eWL.png"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 19667,
+      "likes": 84
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2027-01-01 13:08",
+      "text": "Michael Saylor's Strategy $MSTR added 182,500 Bitcoin in 2026 and now owns 855,000 coins... over 4% of all $BTC that will ever exist.\n\n Average cost: $75,340. Bitcoin sits near $49K. 😬 https://t.co/2xaIAQeRvy",
+      "ko": "마이클 세일러의 스트래티지는 2026년 비트코인 182,500개를 추가해 총 855,000개를 보유하고 있으며, 평균 매입가는 75,340달러인 반면 비트코인은 49,000달러 안팎입니다.",
+      "url": "https://x.com/TrendSpider/status/2139061100800819435",
+      "media": [
+        "https://pbs.twimg.com/media/Ha94uhiXcAAbq3n.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 25997,
+      "likes": 191
+    },
+    {
+      "author": "glassnode",
+      "handle": "@glassnode",
+      "role": "암호화폐 온체인 데이터 분석 업체 글래스노드",
+      "time_et": "2027-01-01 09:34",
+      "text": "Bitcoin ETFs ended 2026 as net sellers for the first time.\n\nBy October, they had recovered their summer outflows. Then bitcoin:native fell, and about $8 billion left the funds by the end of the year.\n\nIn 2024 and 2025, they were net buyers, taking in $54B. https://t.co/0ffbc9Veig",
+      "ko": "비트코인 ETF는 2026년 처음으로 연간 순유출을 기록했으며, 연말까지 약 80억 달러가 빠져나갔습니다.",
+      "url": "https://x.com/glassnode/status/2139007427840471105",
+      "media": [
+        "https://pbs.twimg.com/media/Ha9GXXXXIAAWLNK.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 20249,
+      "likes": 180
+    },
+    {
+      "author": "Coin Bureau",
+      "handle": "@coinbureau",
+      "role": "암호화폐·금융 분석 매체 코인뷰로",
+      "time_et": "2027-01-01 03:51",
+      "text": "🚨ALERT: 75% of Bitcoin's supply is now sitting at a LOSS, a record, after a 43% drop in 2026.\n\nThe figure excludes coins that haven't moved in over 10 years.\n\nAt its December low, Bitcoin was 67.6% below its all-time high\n\n-$291B in realized losses vs $152B in profits\n-Spot Bitcoin ETFs saw their first year of net outflows, about 130K BTC \n-Mining difficulty fell 14.6%, its first annual decline\n-$43.3B in futures liquidations\n\nYet on Dec. 28, the network hit a record 1.01 million daily transactions.",
+      "ko": "10년 이상 움직이지 않은 코인을 제외한 비트코인 공급량의 75%가 손실 상태로 사상 최고 비율이며, 2026년 채굴 난이도는 처음으로 연간 하락했습니다.",
+      "url": "https://x.com/coinbureau/status/2138921030160670755",
+      "media": [
+        "https://pbs.twimg.com/media/Ha75PxQXAAAEklg.png",
+        "https://pbs.twimg.com/media/Ha75PSRXAAAoyIX.png"
+      ],
+      "media_note": "첨부 이미지 2장(차트·사진)",
+      "views": 33138,
+      "likes": 336
+    },
+    {
+      "author": "Reuters",
+      "handle": "@Reuters",
+      "role": "글로벌 통신사(로이터)",
+      "time_et": "2027-01-01 08:45",
+      "text": "Binance Wallet suspends crypto relay services after security incident https://t.co/Z7sYZOnffu",
+      "ko": "바이낸스 월렛은 보안 사고 이후 암호화폐 중계 서비스를 중단했습니다.",
+      "url": "https://x.com/Reuters/status/2138994956027015370",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 77910,
+      "likes": 174
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2027-01-01 04:36",
+      "text": "South Korea 🇰🇷 became the 4th country to top $1 trillion in annual exports, joining China, the U.S. and Germany.\n\nExports rose 68% to $1.19T in 2026.\n\nChip exports more than tripled to a record $534B on AI demand. In December memory chip exports hit $68.4B, up 324% YoY & 20% MoM. https://t.co/zRJ3UOxm17",
+      "ko": "한국은 2026년 수출이 68% 늘어난 1조 1,900억 달러를 기록하며 네 번째 연간 수출 1조 달러 국가가 됐고, AI 수요로 반도체 수출은 사상 최대인 약 5,340억 달러를 기록했습니다.",
+      "url": "https://x.com/wallstengine/status/2138932410574344508",
+      "media": [
+        "https://pbs.twimg.com/media/Ha8Drp1akAAya7i.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 32610,
+      "likes": 291
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만 반도체·테크 기자(댄 니스테트)",
+      "time_et": "2027-01-01 02:39",
+      "text": "China produced 550.8 billion chips (ICs) in January–November 2026, up 22.2% year-on-year, media report, citing industry ministry (MIIT) data. Over the same time, profit at China’s large electronics manufacturers rose 103% to CN¥1.276 trillion (US$190.3B), on revenue up 21.8% to CN¥18.8 trillion (US$2.8T).\nhttps://t.co/GAu8siWn9h",
+      "ko": "중국의 2026년 1~11월 집적회로 생산량은 전년 동기 대비 22.2% 늘어난 5,508억 개였으며, 대형 전자제품 제조업체 이익은 103% 증가했습니다.",
+      "url": "https://x.com/dnystedt/status/2138902959400620155",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 4182,
+      "likes": 25
+    },
+    {
+      "author": "Beth Kindig",
+      "handle": "@Beth_Kindig",
+      "role": "I/O 펀드 수석 테크 애널리스트",
+      "time_et": "2027-01-01 15:21",
+      "text": "Evercore on server revenue in 2026 and 2027: \n\n“We’re raising our CY26/CY27 revenue forecasts to ~$764.9B/~$1.13T (+72%/+47% y/y) from ~$684.9B/~$996.9B previously, representing increases of ~$80B/~$131B.” \n\n$NVDA $AMD $DELL",
+      "ko": "에버코어는 2026년 서버 매출 전망을 6,849억 달러에서 7,649억 달러로, 2027년을 9,969억 달러에서 1조 1,300억 달러로 상향했습니다.",
+      "url": "https://x.com/Beth_Kindig/status/2139094743191597327",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 2997,
+      "likes": 20
+    },
+    {
+      "author": "TrendForce",
+      "handle": "@trendforce",
+      "role": "대만 기술 산업 시장조사업체 트렌드포스",
+      "time_et": "2027-01-01 11:04",
+      "text": "Samsung, SK Hynix to Skip NAND Capacity Expansion Next Year, Focus on Conversion Investment in AI High-Value Products.\n\n📰 News Source: https://t.co/gYEPnOp3rh https://t.co/iACfWbsdlz",
+      "ko": "트렌드포스는 삼성과 SK하이닉스가 내년 낸드 생산능력을 확대하지 않고 AI용 고부가 제품으로 전환하는 투자에 집중할 것이라고 전했습니다.",
+      "url": "https://x.com/trendforce/status/2139029896345100671",
+      "media": [
+        "https://pbs.twimg.com/ext_tw_video_thumb/2139029874035544064/pu/img/hoRgKjF60qNuJZTp.jpg"
+      ],
+      "media_note": "첨부 1개(영상은 미리보기 이미지 주소)",
+      "views": 3213,
+      "likes": 20
+    },
+    {
+      "author": "Dan Nystedt",
+      "handle": "@dnystedt",
+      "role": "대만 반도체·테크 기자(댄 니스테트)",
+      "time_et": "2027-01-01 02:39",
+      "text": "AMD told graphics card partners it will raise prices across the board for GPU and graphics memory (VRAM) bundles in January due to higher VRAM costs, with increases of over 20% expected for high-end models and about 10%–15% for models with 8GB or less, media report, adding this is AMD's 3rd hike in four months (Sep. & Nov.) and is steeper than the prior two. Prices of AMD’s current mainstream RX 9060 XT / RX 9070 graphics card spot prices are already 30%–50% above MSRP. $AMD $NVDA $INTC #Semiconductors https://t.co/a5tpeZix53",
+      "ko": "AMD는 그래픽 메모리 비용 상승으로 1월부터 GPU와 메모리 묶음 가격을 전반적으로 올리며, 고성능 제품은 20% 넘게 인상할 예정이라고 파트너사에 알렸습니다.",
+      "url": "https://x.com/dnystedt/status/2138902796481310821",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 8565,
+      "likes": 75
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2027-01-01 14:15",
+      "text": "Chip stocks ripped in 2026... except the king 👑\n\n🟢 SanDisk $SNDK +182%\n🟢 Micron $MU +138%\n🟢 AMD $AMD +118%\n🔴 Nvidia $NVDA -28% https://t.co/W9GpSdrfX9",
+      "ko": "2026년 샌디스크(+182%), 마이크론(+138%), AMD(+118%)는 급등했지만 엔비디아는 28% 하락했습니다.",
+      "url": "https://x.com/TrendSpider/status/2139077950570140039",
+      "media": [
+        "https://pbs.twimg.com/media/Ha97w4NW8AA3sSe.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 19552,
+      "likes": 80
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-31 20:11",
+      "text": "Nvidia, $NVDA, is trading at about the same price as two years ago.\n\nBut in that time, its trailing revenue has more than tripled to $361.8 billion, net income is up 3.6x to $226.3 billion and its P/E has fallen from 54x to under 15x.",
+      "ko": "엔비디아 주가는 2년 전과 비슷한 수준이지만 최근 12개월 매출은 3,618억 달러로 3배 이상 늘었고, 주가수익비율은 54배에서 15배 미만으로 낮아졌습니다.",
+      "url": "https://x.com/unusual_whales/status/2138805153000198521",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 270210,
+      "likes": 2242
+    },
+    {
+      "author": "TrendSpider",
+      "handle": "@TrendSpider",
+      "role": "차트 분석 플랫폼 트렌드스파이더",
+      "time_et": "2026-12-31 22:30",
+      "text": "Google finishes 2026 at its lowest P/E ratio EVER...\n\nIs this a no-brainer buy for 2027? \n$GOOG $GOOGL https://t.co/WBQNB54HF6",
+      "ko": "구글은 2026년을 역대 최저 주가수익비율로 마감했습니다.",
+      "url": "https://x.com/TrendSpider/status/2138840134493622683",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5yaeQWgAEtmE_.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 62049,
+      "likes": 784
+    },
+    {
+      "author": "Wall St Engine",
+      "handle": "@wallstengine",
+      "role": "시장 속보 계정 월스트엔진",
+      "time_et": "2026-12-31 15:57",
+      "text": "SPACEX LAUNCHES GROK 5, TRAINED ON 220K NVIDIA CHIPS IN ONLY 11 DAYS\n\nThe 1.8 trillion-parameter model was trained on 100 trillion tokens of data. It scored 94.8% on a test made from real problems SpaceX engineers had to solve to design reusable rockets. Grok 4.7 got 33.1%.\n\nHow it scores elsewhere:\n• 85.3% on TeslaBench, a new record. It tests if AI can do the job of a Tesla engineer working on car & Optimus software\n• 60 on the AA index, up from 34 for Grok 4.7\n• Beats GPT-6.3 Astra on analysis & financial reports at 55% lower cost\n\nWhat it did in early tests:\n• Rebuilt 45,000+ Manhattan buildings as a playable 3D city in one session by running 29,000 AI agents & writing 4.5 million lines of code\n• Turned 82 seconds of phone video into a full 3D copy of an office\n• Recreated a photo of a Starship booster in flight with the exhaust from all 33 engines\n\nWhat developers pay:\n• $2 per million tokens in & $6 out\n• 50% off during the beta with higher usage limits\n\nGrok 5 is in beta now & you have to apply to get in.",
+      "ko": "스페이스X는 엔비디아 칩 22만 개로 11일 동안 훈련한 1조 8,000억 개 매개변수 모델 그록 5를 베타 출시했습니다.",
+      "url": "https://x.com/wallstengine/status/2138741433305837682",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5VFCDbUAA2lFU.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 36302,
+      "likes": 409
+    },
+    {
+      "author": "SemiAnalysis",
+      "handle": "@SemiAnalysis_",
+      "role": "반도체 리서치 업체 세미애널리시스",
+      "time_et": "2026-12-31 16:04",
+      "text": "Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).\n\nIt scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus 5.6 costs $48.36.\n\nGrok 4.7 scored 3.9%. (1/6)🧵",
+      "ko": "세미애널리시스에 따르면 그록 5는 GDPx 평가에서 29.9%로 전체 3위를 기록했으며, 그록 4.7의 3.9%에서 크게 향상됐습니다.",
+      "url": "https://x.com/SemiAnalysis_/status/2138743159324660041",
+      "media": [
+        "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 446962,
+      "likes": 2795
+    },
+    {
+      "author": "Anthropic",
+      "handle": "@AnthropicAI",
+      "role": "AI 기업 앤트로픽 공식 계정",
+      "time_et": "2026-12-31 21:24",
+      "text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.\n\nHere's what you can expect from us over the next few days and weeks:\n\n- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.\n- We’re auditing all our vendor relationships right now, and will report any findings.\n- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.\n- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.\n\nIt’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.",
+      "ko": "앤트로픽 엔지니어링 책임자는 최근 공개된 두 건의 개인정보 보호 사건에 대해 사과하고, 외부 업체와의 관계 및 자체 데이터 수집 방식을 점검하겠다고 밝혔습니다.",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 5963448,
+      "likes": 12002
+    },
+    {
+      "author": "unusual_whales",
+      "handle": "@unusual_whales",
+      "role": "옵션 흐름·시장 뉴스 계정",
+      "time_et": "2026-12-31 16:20",
+      "text": "JUST IN: Virginia has declared a state of emergency over AI-fueled cyberattacks on state agencies and is activating its National Guard.\n\nGovernor Abigail Spanberger authorized up to $12 million in emergency funding after attacks hit state systems, including unemployment.",
+      "ko": "버지니아주는 주정부 기관을 겨냥한 AI 기반 사이버공격으로 비상사태를 선포하고 주방위군을 동원했으며, 최대 1,200만 달러의 긴급 자금을 승인했습니다.",
+      "url": "https://x.com/unusual_whales/status/2138747075806601310",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 348632,
+      "likes": 3407
+    },
+    {
+      "author": "CNBC",
+      "handle": "@CNBC",
+      "role": "미국 경제방송 CNBC",
+      "time_et": "2027-01-01 06:23",
+      "text": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 https://t.co/EFNvv87eOC",
+      "ko": "1월 1일부터 시행되는 뉴욕주 RAISE법에 따라 오픈AI, 앤트로픽, 구글, 메타 등 AI 기업이 규제를 받게 됩니다.",
+      "url": "https://x.com/CNBC/status/2138959171168948564",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 78544,
+      "likes": 496
+    },
+    {
+      "author": "Tom's Hardware",
+      "handle": "@tomshardware",
+      "role": "하드웨어·IT 전문 매체 톰스하드웨어",
+      "time_et": "2027-01-01 13:06",
+      "text": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers https://t.co/MD3qlfUNkt",
+      "ko": "중국은 대규모 언어모델 규제와 해외 AI 제공업체 규제, 외국의 제한 조치에 대한 보복을 담은 AI 법안 초안 전체를 공개했습니다.",
+      "url": "https://x.com/tomshardware/status/2139060589070815415",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 1485,
+      "likes": 5
+    },
+    {
+      "author": "The Information",
+      "handle": "@theinformation",
+      "role": "미국 기술 전문 매체 디 인포메이션",
+      "time_et": "2027-01-01 14:30",
+      "text": "U.S. life insurers held about $85 billion in AI-related debt as of June 30, up 24% from the end of 2025, according to Moody's.\n\nBut tracking which insurers own which AI deals is surprisingly difficult, and it just got harder after S&P cut journalists' access to a key dataset.\n\nFull story: https://t.co/q7UFiQStxc",
+      "ko": "무디스에 따르면 미국 생명보험사의 AI 관련 부채 보유액은 6월 30일 기준 약 850억 달러로 2025년 말보다 24% 늘었습니다.",
+      "url": "https://x.com/theinformation/status/2139081738173190393",
+      "media": [],
+      "media_note": "첨부 없음",
+      "views": 2481,
+      "likes": 1
+    },
+    {
+      "author": "Coin Bureau",
+      "handle": "@coinbureau",
+      "role": "암호화폐·금융 분석 매체 코인뷰로",
+      "time_et": "2026-12-31 16:30",
+      "text": "🚨 SAVE THIS: 7 dates in 2027 that could move crypto and the stock market.\n\n1. January 18: The GENIUS Act, America's first federal stablecoin law, takes effect\n\n2. January 27: The Fed decides on rates, and traders see an 85% chance of another HIKE\n\n3. January to March: The US is expected to hit its $41.1 TRILLION debt limit\n\n4. March 19: Funding runs out for most US government agencies\n\n5. As early as August: The US could run OUT of cash if Congress doesn't raise the debt limit\n\n6. By September 30: EU tax authorities must swap crypto users' data for the first time\n\n7. October 25: The UK's new crypto licensing rules begin",
+      "ko": "2027년 암호화폐와 주식시장에 영향을 줄 일정으로 1월 18일 미국 스테이블코인법 시행, 1월 27일 연준 금리 결정, 1~3월 미국 부채한도 도달 예상 등이 제시됐습니다.",
+      "url": "https://x.com/coinbureau/status/2138749540077572531",
+      "media": [
+        "https://pbs.twimg.com/media/Ha312cAbwAAksMZ.jpg"
+      ],
+      "media_note": "첨부 이미지 1장(차트·사진)",
+      "views": 75445,
+      "likes": 1115
+    }
+  ],
+  "pick": {
+    "index": 0,
+    "reason": [
+      "미국 증시가 신정으로 쉬는 동안 나온 트럼프 대통령의 이란 대규모 전투 작전 재개 검토 보도는 월요일 거래 재개 시 유가·금리·주식시장에 영향을 줄 수 있는 최대 지정학 변수입니다.",
+      "이스라엘의 경계 태세와 영국의 이란 대사관 직원 철수까지 한 게시물에 담겨 있어 시황 영상의 첫 장면으로 쓰기 좋습니다."
+    ]
+  }
+}
