@@ -12571,6 +12571,23 @@
   "time": "12:28"
  },
  {
+  "category": "이란 전쟁·유가",
+  "nasdaq_pct": null,
+  "mkt_note": "새해 휴장 — 장 없음",
+  "date": "2027-01-01",
+  "month": "2027-01",
+  "id": "e785",
+  "time": "18:00",
+  "status": "진행중",
+  "tier": "big",
+  "thread": "미국 공습 옵션",
+  "has_detail": true,
+  "title": "미국·이스라엘, 이란 대규모 공습 재개 — 트럼프 \"혁명수비대는 암, 없애야\"",
+  "summary": "트럼프 대통령은 1일 저녁 트루스소셜에서 미국이 이란을 \"미사일·공중·드론 공격\"으로 타격했다고 밝히고, 혁명수비대를 \"없애야 할 암\"이라고 불렀습니다(PBS·주이시인사이더). 이스라엘군은 작전명 '참된 동맹'으로 이란 중부·서부의 군 지휘부·미사일 발사장·방공망을 쳤다고 했고, AP는 브리핑받은 4명을 인용해 모즈타바 하메네이 최고지도자도 표적이었으나 생사는 확인되지 않았다고 전했습니다. 이란은 이스라엘로 탄도미사일을 여러 차례 쐈고 두바이에서도 폭발음이 들렸으며, 트럼프는 이란이 역내 에너지 시설을 치면 이란 에너지 부문을 파괴하겠다고 경고했습니다(AP). 7월 이후 가장 넓은 공격이라 새해 첫 거래(4일)에서 유가가 먼저 반응할 가능성이 크다고 봅니다(우리 판단).",
+  "source_url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+  "media": "PBS·AP·악시오스"
+ },
+ {
   "id": "e765",
   "date": "2027-01-01",
   "month": "2027-01",
@@ -12601,5 +12618,37 @@
   "tier": "small",
   "thread": "호르무즈 해상 충돌",
   "has_detail": false
+ },
+ {
+  "category": "이란 전쟁·유가",
+  "nasdaq_pct": null,
+  "mkt_note": "새해 휴장 — 장 없음",
+  "date": "2027-01-01",
+  "month": "2027-01",
+  "id": "e786",
+  "status": "진행중",
+  "tier": "small",
+  "thread": "이란 해협 협상",
+  "has_detail": false,
+  "title": "사우디 \"깊은 우려\" — 카타르·파키스탄 중재 재개 촉구, 3일 테헤란 회의는 불투명",
+  "summary": "사우디아라비아는 공습 직후 \"깊은 우려\"를 밝히고 외교로 돌아가 카타르·파키스탄이 중재를 다시 맡아야 한다고 했습니다(AP). 무함마드 빈살만 왕세자와 카타르 국왕은 트럼프 대통령과 통화해 대화를 촉구했고, 버넘 영국 총리도 군사 행동 외 대안을 검토하라고 요청했습니다(AP·LBC). 이란 매체는 3일(일) 5개국 외무장관을 맞는다고 했지만 참석을 확인한 나라는 없어 중재 일정이 흔들리는 흐름입니다(AP).",
+  "source_url": "https://uk.news.yahoo.com/us-israel-launch-strikes-iran-020440355.html",
+  "media": "AP·LBC"
+ },
+ {
+  "category": "이란 전쟁·유가",
+  "nasdaq_pct": null,
+  "mkt_note": "주말 — 장 없음",
+  "date": "2027-01-03",
+  "month": "2027-01",
+  "id": "e787",
+  "status": "예정",
+  "tier": "small",
+  "thread": "미국 공습 옵션",
+  "has_detail": false,
+  "title": "3일 민주당 의회 출범 — 이란 전쟁 제동 공언, 헤그세스 소환 예고",
+  "summary": "민주당이 상·하원을 장악한 새 의회가 3일(일) 출범하며, 민주당은 이란 전쟁 감독을 늘리고 대통령의 전쟁 권한을 묶겠다고 공언했습니다(AP). 새 상원 군사위원장은 헤그세스 국방장관을 불러 설명을 듣겠다는 계획입니다(AP). 공습이 의회 교체 이틀 전에 시작돼 전쟁권한 결의 표결이 다음 주 변수가 될 수 있습니다(우리 판단).",
+  "source_url": "https://www.opb.org/article/2027/01/01/here-s-where-things-stand-as-us-and-israel-attack-iran-again-and-tehran-responds/",
+  "media": "AP"
  }
 ]
